@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-11-29T12:36:49.377Z",
+  "updatedAt": "2026-11-29T13:13:46.408Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T12:36:49.377Z",
+          "fetchedAt": "2026-11-29T13:13:46.408Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T12:36:49.377Z",
+          "fetchedAt": "2026-11-29T13:13:46.408Z",
           "items": [
             {
               "lane": "2",
@@ -491,7 +491,7 @@
               "name": "Milka Sensations Cookies",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7d29fa3d86e242629a04df86d40a725e.png",
               "price": 3,
-              "stock": 0,
+              "stock": 1,
               "capacity": 5,
               "expired": false
             },
@@ -791,7 +791,7 @@
               "name": "Monster Viking Berry 0.5l inkl pfand.",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/71faada4b8714f6dad6e74fe5acb8e32.png",
               "price": 2.2,
-              "stock": 0,
+              "stock": 1,
               "capacity": 5,
               "expired": false
             },
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T12:36:49.377Z",
+          "fetchedAt": "2026-11-29T13:13:46.408Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T12:36:49.377Z",
+          "fetchedAt": "2026-11-29T13:13:46.408Z",
           "items": [
             {
               "lane": "2",
