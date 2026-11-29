@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-11-29T13:13:46.408Z",
+  "updatedAt": "2026-11-29T13:40:13.028Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T13:13:46.408Z",
+          "fetchedAt": "2026-11-29T13:40:13.028Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T13:13:46.408Z",
+          "fetchedAt": "2026-11-29T13:40:13.028Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T13:13:46.408Z",
+          "fetchedAt": "2026-11-29T13:40:13.028Z",
           "items": [
             {
               "lane": "1",
@@ -1125,7 +1125,7 @@
               "name": "Milka Tuc",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/9f88c5fa7ec044c8ab92300767c9608b.png",
               "price": 2.2,
-              "stock": 6,
+              "stock": 5,
               "capacity": 10,
               "expired": false
             },
@@ -1135,7 +1135,7 @@
               "name": "Milka Weiße Schokolade",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8730ca21a06e4d30a23705e419b12cca.png",
               "price": 2.2,
-              "stock": 6,
+              "stock": 5,
               "capacity": 10,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T13:13:46.408Z",
+          "fetchedAt": "2026-11-29T13:40:13.028Z",
           "items": [
             {
               "lane": "2",
