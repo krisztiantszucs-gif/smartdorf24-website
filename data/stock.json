@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-11-29T12:05:53.883Z",
+  "updatedAt": "2026-11-29T12:36:49.377Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,14 +21,14 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T12:05:53.883Z",
+          "fetchedAt": "2026-11-29T12:36:49.377Z",
           "items": [
             {
               "lane": "1",
               "level": 1,
               "name": "Choco Chip Cookies",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/369fe3b29e5f4559baee5414c67f4f14.jpeg",
-              "price": 1,
+              "price": 2,
               "stock": 0,
               "capacity": 3,
               "expired": false
@@ -198,7 +198,7 @@
               "level": 4,
               "name": "Nutella Go",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8a2713cdee2247cabb40c19263fec7f2.png",
-              "price": 0.95,
+              "price": 1.9,
               "stock": 3,
               "capacity": 5,
               "expired": false
@@ -348,7 +348,7 @@
               "level": 6,
               "name": "Vio Still 0.5l Wasser  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/0be3697fa5424cee97334b390dfe6f19.jpeg",
-              "price": 0.8,
+              "price": 1.6,
               "stock": 5,
               "capacity": 5,
               "expired": false
@@ -358,7 +358,7 @@
               "level": 6,
               "name": "Vio Medium 0.5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3b1a495a6d2d494ea3f0297bad302516.jpeg",
-              "price": 0.8,
+              "price": 1.6,
               "stock": 2,
               "capacity": 5,
               "expired": false
@@ -368,7 +368,7 @@
               "level": 6,
               "name": "Powerade Wild Cherry 0,5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/c58850aa0ecf40d9a3c1fbd61c2c2ed7.jpeg",
-              "price": 1.1,
+              "price": 2.2,
               "stock": 4,
               "capacity": 5,
               "expired": false
@@ -418,7 +418,7 @@
               "level": 6,
               "name": "Coca Cola Zero 0.5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/2dc8c497fed34b18a855ac24d0fd9164.jpeg",
-              "price": 1.1,
+              "price": 2.2,
               "stock": 5,
               "capacity": 5,
               "expired": false
@@ -428,7 +428,7 @@
               "level": 6,
               "name": "Coca Cola 0.5l Original inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/1fa6cb77ef544f9aa795103fd5b671a7.jpeg",
-              "price": 1.1,
+              "price": 2.2,
               "stock": 5,
               "capacity": 5,
               "expired": false
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T12:05:53.883Z",
+          "fetchedAt": "2026-11-29T12:36:49.377Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T12:05:53.883Z",
+          "fetchedAt": "2026-11-29T12:36:49.377Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T12:05:53.883Z",
+          "fetchedAt": "2026-11-29T12:36:49.377Z",
           "items": [
             {
               "lane": "2",
@@ -1666,7 +1666,7 @@
               "level": 6,
               "name": "Coca Cola 0.5l Original inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/1fa6cb77ef544f9aa795103fd5b671a7.jpeg",
-              "price": 1.75,
+              "price": 2.2,
               "stock": 5,
               "capacity": 5,
               "expired": false
