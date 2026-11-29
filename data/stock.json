@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-11-29T10:13:24.374Z",
+  "updatedAt": "2026-11-29T10:34:28.239Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T10:13:24.374Z",
+          "fetchedAt": "2026-11-29T10:34:28.239Z",
           "items": [
             {
               "lane": "1",
@@ -159,7 +159,7 @@
               "name": "MrBeast Beef Jerky Original",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/5bcdf3ec37c94f218c917fb7dd6ff76b.png",
               "price": 2.5,
-              "stock": 1,
+              "stock": 2,
               "capacity": 10,
               "expired": false
             },
@@ -224,16 +224,6 @@
               "expired": false
             },
             {
-              "lane": "36",
-              "level": 4,
-              "name": "BiFi Roll 40g",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/b22597f3c98b49c895f27b149d2130ce.jpeg",
-              "price": 1.1,
-              "stock": 4,
-              "capacity": 5,
-              "expired": true
-            },
-            {
               "lane": "37",
               "level": 4,
               "name": "Huober Minis",
@@ -279,7 +269,7 @@
               "name": "Red Bull Peach 250ml  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/dbc4ec1647874649a3fa390bcce36def.jpeg",
               "price": 2.2,
-              "stock": 2,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -316,10 +306,10 @@
             {
               "lane": "46",
               "level": 5,
-              "name": "Monster Viking Berry 0.5l inkl pfand.",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/71faada4b8714f6dad6e74fe5acb8e32.png",
+              "name": "Monster Energy Ultra Zero Zucker",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6cf33328ba4645e8a23d723e7cb05ccd.png",
               "price": 2.2,
-              "stock": 1,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
@@ -349,7 +339,7 @@
               "name": "Crodo Mojito Lemon Soda o% inkl. pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/d69e52c85f12477390877865812b5dfa.png",
               "price": 1.6,
-              "stock": 1,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -369,7 +359,7 @@
               "name": "Vio Medium 0.5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3b1a495a6d2d494ea3f0297bad302516.jpeg",
               "price": 0.8,
-              "stock": 4,
+              "stock": 2,
               "capacity": 5,
               "expired": false
             },
@@ -379,7 +369,7 @@
               "name": "Powerade Wild Cherry 0,5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/c58850aa0ecf40d9a3c1fbd61c2c2ed7.jpeg",
               "price": 1.1,
-              "stock": 2,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -389,7 +379,7 @@
               "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/bf96aa67e92b446d8e476f07af34c392.jpeg",
               "price": 2.2,
-              "stock": 3,
+              "stock": 5,
               "capacity": 5,
               "expired": false
             },
@@ -409,7 +399,7 @@
               "name": "Paulaner Spezi 330ml Cola-Orange",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7b823180fadb4333884bedab256af65a.png",
               "price": 1.6,
-              "stock": 3,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -439,7 +429,7 @@
               "name": "Coca Cola 0.5l Original inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/1fa6cb77ef544f9aa795103fd5b671a7.jpeg",
               "price": 1.1,
-              "stock": 4,
+              "stock": 5,
               "capacity": 5,
               "expired": false
             }
@@ -453,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T10:13:24.374Z",
+          "fetchedAt": "2026-11-29T10:34:28.239Z",
           "items": [
             {
               "lane": "2",
@@ -492,7 +482,7 @@
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/ed7b5378c2cf49fd89f1a9e547c0fbff.jpeg",
               "price": 2.4,
               "stock": 2,
-              "capacity": 10,
+              "capacity": 5,
               "expired": false
             },
             {
@@ -796,6 +786,16 @@
               "expired": false
             },
             {
+              "lane": "53",
+              "level": 6,
+              "name": "Monster Viking Berry 0.5l inkl pfand.",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/71faada4b8714f6dad6e74fe5acb8e32.png",
+              "price": 2.2,
+              "stock": 0,
+              "capacity": 5,
+              "expired": false
+            },
+            {
               "lane": "54",
               "level": 6,
               "name": "Sprite 330ml ink. pfand",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T10:13:24.374Z",
+          "fetchedAt": "2026-11-29T10:34:28.239Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-29T10:13:24.374Z",
+          "fetchedAt": "2026-11-29T10:34:28.239Z",
           "items": [
             {
               "lane": "2",
