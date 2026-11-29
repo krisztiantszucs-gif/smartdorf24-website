@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-11-29T14:46:27.856Z",
+  "lastRunAt": "2026-11-29T17:07:33.284Z",
   "lastRunDay": "2026-11-29",
   "active": {
     "7680800:47": {
@@ -9,12 +9,12 @@
       "name": "Smarties",
       "originalPrice": 1.3,
       "originalCostPrice": 0.78,
-      "discountPrice": 0.65,
-      "discountCostPrice": 0.65,
-      "percent": 50,
+      "discountPrice": 0.4,
+      "discountCostPrice": 0.4,
+      "percent": 70,
       "effDate": "2026-11-30",
       "startedAt": "2026-11-25T23:59:22.442Z",
-      "updatedAt": "2026-11-29T14:46:27.856Z"
+      "updatedAt": "2026-11-29T17:07:33.284Z"
     },
     "7680800:39": {
       "rtuNumber": "7680800",
@@ -27,18 +27,18 @@
       "percent": 50,
       "effDate": "2026-12-01",
       "startedAt": "2026-11-27T00:19:16.567Z",
-      "updatedAt": "2026-11-29T14:46:27.856Z"
+      "updatedAt": "2026-11-29T17:07:33.284Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002393",
+        "advertiseId": "100002396",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-11-29-5c1dc4",
+        "adName": "SD24-combined-steinsberg-2026-11-29-2dbbbb",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/e941dcd847744896b5214402c2b8fe8f.mp4",
-        "hash": "5c1dc4fd92765c13",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/61ee05d9e84e47a38a30e7bd8c4a0a6f.mp4",
+        "hash": "2dbbbb5b6fa53216",
         "segments": [
           "karamalz",
           "live",
@@ -51,8 +51,8 @@
             "lane": "47",
             "name": "Smarties",
             "old": 1.3,
-            "new": 0.65,
-            "pct": 50,
+            "new": 0.4,
+            "pct": 70,
             "until": "2026-11-30",
             "lanes": [
               "7680800:47"
@@ -113,7 +113,7 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-11-29T14:46:28.245Z"
+        "updatedAt": "2026-11-29T17:08:58.351Z"
       },
       "schiesheim": {
         "advertiseId": "100002394",
@@ -153,12 +153,12 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-11-29T14:46:28.616Z"
+        "updatedAt": "2026-11-29T17:09:03.711Z"
       }
     }
   },
   "machineAds": {},
-  "lastEveningRunDay": "2026-11-28",
+  "lastEveningRunDay": "2026-11-29",
   "lastMorningRunDay": "2026-11-29",
   "clearance": {
     "7680783:31": {
@@ -180,7 +180,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-11-29T14:46:27.856Z",
+      "updatedAt": "2026-11-29T17:07:33.284Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -203,7 +203,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2026-11-29T14:46:27.856Z"
+      "updatedAt": "2026-11-29T17:07:31.691Z"
     },
     "7680783:53": {
       "rtuNumber": "7680783",
@@ -224,7 +224,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-11-29T14:46:27.856Z"
+      "updatedAt": "2026-11-29T17:07:33.284Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-23T18:11:34.118Z",
