@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastRunAt": "2026-11-28T22:41:09.951Z",
-  "lastRunDay": "2026-11-28",
+  "lastRunAt": "2026-11-29T06:12:59.342Z",
+  "lastRunDay": "2026-11-29",
   "active": {
     "7680787:1": {
       "rtuNumber": "7680787",
@@ -14,7 +14,7 @@
       "percent": 50,
       "effDate": "2026-11-30",
       "startedAt": "2026-11-25T23:59:21.995Z",
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:57.843Z"
     },
     "7680787:51": {
       "rtuNumber": "7680787",
@@ -27,7 +27,7 @@
       "percent": 50,
       "effDate": "2026-11-30",
       "startedAt": "2026-11-25T23:59:21.995Z",
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:57.843Z"
     },
     "7680787:52": {
       "rtuNumber": "7680787",
@@ -40,7 +40,7 @@
       "percent": 50,
       "effDate": "2026-11-30",
       "startedAt": "2026-11-25T23:59:21.995Z",
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:57.843Z"
     },
     "7680787:53": {
       "rtuNumber": "7680787",
@@ -53,7 +53,7 @@
       "percent": 50,
       "effDate": "2026-11-30",
       "startedAt": "2026-11-25T23:59:21.995Z",
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:57.843Z"
     },
     "7680787:58": {
       "rtuNumber": "7680787",
@@ -66,7 +66,7 @@
       "percent": 50,
       "effDate": "2026-11-30",
       "startedAt": "2026-11-25T23:59:21.995Z",
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:57.843Z"
     },
     "7680787:59": {
       "rtuNumber": "7680787",
@@ -79,7 +79,7 @@
       "percent": 50,
       "effDate": "2026-11-30",
       "startedAt": "2026-11-25T23:59:21.995Z",
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:57.843Z"
     },
     "7680800:47": {
       "rtuNumber": "7680800",
@@ -92,7 +92,7 @@
       "percent": 50,
       "effDate": "2026-11-30",
       "startedAt": "2026-11-25T23:59:22.442Z",
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:59.342Z"
     },
     "7680787:33": {
       "rtuNumber": "7680787",
@@ -100,12 +100,12 @@
       "name": "Nutella Go",
       "originalPrice": 1.9,
       "originalCostPrice": 1.29,
-      "discountPrice": 1.5,
-      "discountCostPrice": 1.29,
-      "percent": 20,
+      "discountPrice": 0.95,
+      "discountCostPrice": 0.95,
+      "percent": 50,
       "effDate": "2026-12-01",
       "startedAt": "2026-11-27T00:19:16.135Z",
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:57.843Z"
     },
     "7680800:39": {
       "rtuNumber": "7680800",
@@ -113,23 +113,23 @@
       "name": "Haribo Pasta Penne",
       "originalPrice": 2.1,
       "originalCostPrice": 1.3,
-      "discountPrice": 1.7,
-      "discountCostPrice": 1.3,
-      "percent": 20,
+      "discountPrice": 1.05,
+      "discountCostPrice": 1.05,
+      "percent": 50,
       "effDate": "2026-12-01",
       "startedAt": "2026-11-27T00:19:16.567Z",
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:59.342Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002374",
+        "advertiseId": "100002391",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-11-28-113e43",
+        "adName": "SD24-combined-steinsberg-2026-11-29-90cf7d",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/d5449f14821d43b89380103004880f9b.mp4",
-        "hash": "113e433a5c1cc7c4",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/40d7d96b850c47b9a825fc4a7bdab7a3.mp4",
+        "hash": "90cf7d6f7963e0d1",
         "segments": [
           "karamalz",
           "live",
@@ -154,8 +154,8 @@
             "lane": "39",
             "name": "Haribo Pasta Penne",
             "old": 2.1,
-            "new": 1.7,
-            "pct": 20,
+            "new": 1.05,
+            "pct": 50,
             "until": "2026-12-01",
             "lanes": [
               "7680800:39"
@@ -217,15 +217,15 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-11-28T22:41:10.342Z"
+        "updatedAt": "2026-11-29T06:14:20.656Z"
       },
       "schiesheim": {
-        "advertiseId": "100002375",
+        "advertiseId": "100002392",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-11-28-f7961e",
+        "adName": "SD24-combined-schiesheim-2026-11-29-fdee34",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/243723f179224798a90c4e0a2efc230c.mp4",
-        "hash": "f7961e6e11782143",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6fc3eb298e964e0fab88cae08068e762.mp4",
+        "hash": "fdee3488658aa828",
         "segments": [
           "live",
           "deals",
@@ -309,8 +309,8 @@
             "lane": "33",
             "name": "Nutella Go",
             "old": 1.9,
-            "new": 1.5,
-            "pct": 20,
+            "new": 0.95,
+            "pct": 50,
             "until": "2026-12-01",
             "lanes": [
               "7680787:33"
@@ -342,13 +342,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-11-28T22:41:10.710Z"
+        "updatedAt": "2026-11-29T06:14:59.347Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-11-28",
-  "lastMorningRunDay": "2026-11-28",
+  "lastMorningRunDay": "2026-11-29",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -369,7 +369,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-11-28T22:41:09.951Z",
+      "updatedAt": "2026-11-29T06:12:59.342Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -392,7 +392,7 @@
       "endsAt": "2026-11-30",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:59.342Z"
     },
     "7680787:48": {
       "rtuNumber": "7680787",
@@ -413,7 +413,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:57.843Z"
     },
     "7680783:53": {
       "rtuNumber": "7680783",
@@ -434,7 +434,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-11-28T22:41:09.951Z"
+      "updatedAt": "2026-11-29T06:12:59.342Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-23T18:11:34.118Z",
