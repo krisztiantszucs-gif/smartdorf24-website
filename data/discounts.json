@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastRunAt": "2026-11-29T22:59:18.706Z",
-  "lastRunDay": "2026-11-29",
+  "lastRunAt": "2026-11-30T06:09:30.904Z",
+  "lastRunDay": "2026-11-30",
   "active": {
     "7680800:47": {
       "rtuNumber": "7680800",
@@ -14,7 +14,7 @@
       "percent": 70,
       "effDate": "2026-11-30",
       "startedAt": "2026-11-25T23:59:22.442Z",
-      "updatedAt": "2026-11-29T22:59:18.706Z"
+      "updatedAt": "2026-11-30T06:09:29.240Z"
     },
     "7680800:39": {
       "rtuNumber": "7680800",
@@ -27,18 +27,31 @@
       "percent": 50,
       "effDate": "2026-12-01",
       "startedAt": "2026-11-27T00:19:16.567Z",
-      "updatedAt": "2026-11-29T22:59:18.706Z"
+      "updatedAt": "2026-11-30T06:09:29.240Z"
+    },
+    "7680800:51": {
+      "rtuNumber": "7680800",
+      "lane": "51",
+      "name": "Fanta Exotic 330ml  inkl. Pfand",
+      "originalPrice": 1.6,
+      "originalCostPrice": 0.94,
+      "discountPrice": 1.3,
+      "discountCostPrice": 0.94,
+      "percent": 20,
+      "effDate": "2026-12-04",
+      "startedAt": "2026-11-30T06:09:29.240Z",
+      "updatedAt": "2026-11-30T06:09:29.240Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002396",
+        "advertiseId": "100002402",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-11-29-2dbbbb",
+        "adName": "SD24-combined-steinsberg-2026-11-30-569a2f",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/61ee05d9e84e47a38a30e7bd8c4a0a6f.mp4",
-        "hash": "2dbbbb5b6fa53216",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/57e90c61975e4295ae6f5c875899b5af.mp4",
+        "hash": "569a2fd94d1ff595",
         "segments": [
           "karamalz",
           "live",
@@ -69,9 +82,47 @@
             "lanes": [
               "7680800:39"
             ]
+          },
+          {
+            "rtuNumber": "7680800",
+            "lane": "51",
+            "name": "Fanta Exotic 330ml  inkl. Pfand",
+            "old": 1.6,
+            "new": 1.3,
+            "pct": 20,
+            "until": "2026-12-04",
+            "lanes": [
+              "7680800:51"
+            ]
           }
         ],
         "verifiedSale": [
+          {
+            "rtuNumber": "7680783",
+            "lane": "52",
+            "name": "Vio Medium 0.5l  inkl. Pfand",
+            "old": 2,
+            "new": 1.6,
+            "pct": 20,
+            "until": "2026-12-14",
+            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3b1a495a6d2d494ea3f0297bad302516.jpeg",
+            "lanes": [
+              "7680783:52"
+            ]
+          },
+          {
+            "rtuNumber": "7680783",
+            "lane": "21",
+            "name": "Milram Moin Kakao Drink 0,3% 0,5l",
+            "old": 1.1,
+            "new": 0.9,
+            "pct": 18,
+            "until": "2026-12-14",
+            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8fc9b87fc28549a4bdcb810307a395ee.jpeg",
+            "lanes": [
+              "7680783:21"
+            ]
+          },
           {
             "rtuNumber": "7680783",
             "lane": "53",
@@ -92,7 +143,7 @@
             "old": 1,
             "new": 0.9,
             "pct": 10,
-            "until": "2026-12-07",
+            "until": "2026-12-14",
             "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/b505db28b33b4d818782ee4bce3a3d96.png",
             "lanes": [
               "7680783:31"
@@ -113,15 +164,15 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-11-29T22:59:19.397Z"
+        "updatedAt": "2026-11-30T06:11:00.348Z"
       },
       "schiesheim": {
-        "advertiseId": "100002394",
+        "advertiseId": "100002403",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-11-29-3fc280",
+        "adName": "SD24-combined-schiesheim-2026-11-30-39a180",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/c2f1cf45ecb94224a3a15ffc7e2fa520.mp4",
-        "hash": "3fc2805a99618701",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/623fc5a0f8b4404bbfe9c469e62bd6b6.mp4",
+        "hash": "39a180b3400c9f14",
         "segments": [
           "live",
           "deals",
@@ -129,6 +180,32 @@
         ],
         "verifiedDeals": [],
         "verifiedSale": [
+          {
+            "rtuNumber": "7680787",
+            "lane": "58",
+            "name": "Coca Cola Zero 0.5l  inkl. Pfand",
+            "old": 2.2,
+            "new": 1.75,
+            "pct": 20,
+            "until": "2026-12-14",
+            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/2dc8c497fed34b18a855ac24d0fd9164.jpeg",
+            "lanes": [
+              "7680787:58"
+            ]
+          },
+          {
+            "rtuNumber": "7680787",
+            "lane": "54",
+            "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
+            "old": 2.2,
+            "new": 1.75,
+            "pct": 20,
+            "until": "2026-12-14",
+            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/bf96aa67e92b446d8e476f07af34c392.jpeg",
+            "lanes": [
+              "7680787:54"
+            ]
+          },
           {
             "rtuNumber": "7680787",
             "lane": "48",
@@ -153,13 +230,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-11-29T22:59:20.040Z"
+        "updatedAt": "2026-11-30T06:11:42.889Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-11-29",
-  "lastMorningRunDay": "2026-11-29",
+  "lastMorningRunDay": "2026-11-30",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -177,10 +254,10 @@
       "floorBlocked": false,
       "reason": "slow",
       "startedAt": "2026-11-09T06:01:06.429Z",
-      "endsAt": "2026-12-07",
+      "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-11-29T22:59:18.706Z",
+      "updatedAt": "2026-11-30T06:09:30.904Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -203,7 +280,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2026-11-29T22:59:18.706Z"
+      "updatedAt": "2026-11-30T06:09:27.562Z"
     },
     "7680783:53": {
       "rtuNumber": "7680783",
@@ -224,11 +301,95 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-11-29T22:59:18.706Z"
+      "updatedAt": "2026-11-30T06:09:30.904Z"
+    },
+    "7680787:58": {
+      "rtuNumber": "7680787",
+      "lane": "58",
+      "name": "Coca Cola Zero 0.5l  inkl. Pfand",
+      "cid": "100021706",
+      "originalPrice": 2.2,
+      "originalCostPrice": 1.05,
+      "clearancePrice": 1.75,
+      "clearanceCostPrice": 1.05,
+      "percent": 20,
+      "effectivePercent": 20,
+      "costFloor": 1.3,
+      "costKnown": true,
+      "floorBlocked": false,
+      "reason": "dead",
+      "startedAt": "2026-11-30T06:09:19.342Z",
+      "endsAt": "2026-12-14",
+      "stockAtStart": 5,
+      "hideFromAd": false,
+      "updatedAt": "2026-11-30T06:09:27.562Z"
+    },
+    "7680787:54": {
+      "rtuNumber": "7680787",
+      "lane": "54",
+      "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
+      "cid": "100021798",
+      "originalPrice": 2.2,
+      "originalCostPrice": 1.05,
+      "clearancePrice": 1.75,
+      "clearanceCostPrice": 1.05,
+      "percent": 20,
+      "effectivePercent": 20,
+      "costFloor": 1.3,
+      "costKnown": true,
+      "floorBlocked": false,
+      "reason": "waste",
+      "startedAt": "2026-11-30T06:09:19.342Z",
+      "endsAt": "2026-12-14",
+      "stockAtStart": 5,
+      "hideFromAd": false,
+      "updatedAt": "2026-11-30T06:09:27.562Z"
+    },
+    "7680783:52": {
+      "rtuNumber": "7680783",
+      "lane": "52",
+      "name": "Vio Medium 0.5l  inkl. Pfand",
+      "cid": "100021792",
+      "originalPrice": 2,
+      "originalCostPrice": 0.99,
+      "clearancePrice": 1.6,
+      "clearanceCostPrice": 0.99,
+      "percent": 20,
+      "effectivePercent": 20,
+      "costFloor": 1.2,
+      "costKnown": true,
+      "floorBlocked": false,
+      "reason": "dead",
+      "startedAt": "2026-11-30T06:09:19.342Z",
+      "endsAt": "2026-12-14",
+      "stockAtStart": 5,
+      "hideFromAd": false,
+      "updatedAt": "2026-11-30T06:09:30.904Z"
+    },
+    "7680783:21": {
+      "rtuNumber": "7680783",
+      "lane": "21",
+      "name": "Milram Moin Kakao Drink 0,3% 0,5l",
+      "cid": "100021867",
+      "originalPrice": 1.1,
+      "originalCostPrice": 0.65,
+      "clearancePrice": 0.9,
+      "clearanceCostPrice": 0.65,
+      "percent": 20,
+      "effectivePercent": 18,
+      "costFloor": 0.8,
+      "costKnown": true,
+      "floorBlocked": false,
+      "reason": "dead",
+      "startedAt": "2026-11-30T06:09:19.342Z",
+      "endsAt": "2026-12-14",
+      "stockAtStart": 5,
+      "hideFromAd": false,
+      "updatedAt": "2026-11-30T06:09:30.904Z"
     }
   },
-  "lastClearanceEvalAt": "2026-11-23T18:11:34.118Z",
-  "lastClearanceEvalDay": "2026-11-23",
+  "lastClearanceEvalAt": "2026-11-30T06:09:19.342Z",
+  "lastClearanceEvalDay": "2026-11-30",
   "lastLowStockGuardAt": "2026-11-20T13:11:14.559Z",
   "pendingApprovals": []
 }
