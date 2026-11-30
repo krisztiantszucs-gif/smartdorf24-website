@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-11-30T11:09:19.897Z",
+  "updatedAt": "2026-11-30T11:36:01.391Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-30T11:09:19.897Z",
+          "fetchedAt": "2026-11-30T11:36:01.391Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-30T11:09:19.897Z",
+          "fetchedAt": "2026-11-30T11:36:01.391Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-30T11:09:19.897Z",
+          "fetchedAt": "2026-11-30T11:36:01.391Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-11-30T11:09:19.897Z",
+          "fetchedAt": "2026-11-30T11:36:01.391Z",
           "items": [
             {
               "lane": "2",
@@ -1527,7 +1527,7 @@
               "name": "Red Bull The Glacier Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6d1da4a715be4fad885bdbfd39ff4936.png",
               "price": 2.2,
-              "stock": 4,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
