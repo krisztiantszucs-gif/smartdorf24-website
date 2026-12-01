@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-01T14:41:12.433Z",
+  "updatedAt": "2026-12-01T15:12:22.367Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T14:41:12.433Z",
+          "fetchedAt": "2026-12-01T15:12:22.367Z",
           "items": [
             {
               "lane": "1",
@@ -159,7 +159,7 @@
               "name": "MrBeast Beef Jerky Original",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/5bcdf3ec37c94f218c917fb7dd6ff76b.png",
               "price": 2.5,
-              "stock": 2,
+              "stock": 0,
               "capacity": 10,
               "expired": false
             },
@@ -279,7 +279,7 @@
               "name": "Red Bull Original 250ml  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/625b686852c6421fbc3cbe85a071c86c.jpeg",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T14:41:12.433Z",
+          "fetchedAt": "2026-12-01T15:12:22.367Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T14:41:12.433Z",
+          "fetchedAt": "2026-12-01T15:12:22.367Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T14:41:12.433Z",
+          "fetchedAt": "2026-12-01T15:12:22.367Z",
           "items": [
             {
               "lane": "2",
