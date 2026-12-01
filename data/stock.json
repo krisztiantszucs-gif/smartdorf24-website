@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-01T17:06:45.605Z",
+  "updatedAt": "2026-12-01T17:22:30.217Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T17:06:45.605Z",
+          "fetchedAt": "2026-12-01T17:22:30.217Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T17:06:45.605Z",
+          "fetchedAt": "2026-12-01T17:22:30.217Z",
           "items": [
             {
               "lane": "2",
@@ -801,7 +801,7 @@
               "name": "Sprite 330ml ink. pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/625e64c29f9343499912dc828dcac298.png",
               "price": 1.7,
-              "stock": 5,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T17:06:45.605Z",
+          "fetchedAt": "2026-12-01T17:22:30.217Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T17:06:45.605Z",
+          "fetchedAt": "2026-12-01T17:22:30.217Z",
           "items": [
             {
               "lane": "2",
