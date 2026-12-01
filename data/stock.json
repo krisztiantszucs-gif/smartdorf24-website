@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-01T09:44:09.562Z",
+  "updatedAt": "2026-12-01T10:15:26.977Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T09:44:09.562Z",
+          "fetchedAt": "2026-12-01T10:15:26.977Z",
           "items": [
             {
               "lane": "1",
@@ -29,7 +29,7 @@
               "name": "Choco Chip Cookies",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/369fe3b29e5f4559baee5414c67f4f14.jpeg",
               "price": 2,
-              "stock": 0,
+              "stock": 3,
               "capacity": 3,
               "expired": false
             },
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T09:44:09.562Z",
+          "fetchedAt": "2026-12-01T10:15:26.977Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T09:44:09.562Z",
+          "fetchedAt": "2026-12-01T10:15:26.977Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-01T09:44:09.562Z",
+          "fetchedAt": "2026-12-01T10:15:26.977Z",
           "items": [
             {
               "lane": "2",
