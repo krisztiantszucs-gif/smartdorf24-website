@@ -1,21 +1,8 @@
 {
   "version": 1,
-  "lastRunAt": "2026-11-30T19:15:44.178Z",
-  "lastRunDay": "2026-11-30",
+  "lastRunAt": "2026-12-01T06:07:14.424Z",
+  "lastRunDay": "2026-12-01",
   "active": {
-    "7680800:47": {
-      "rtuNumber": "7680800",
-      "lane": "47",
-      "name": "Smarties",
-      "originalPrice": 1.3,
-      "originalCostPrice": 0.78,
-      "discountPrice": 0.4,
-      "discountCostPrice": 0.4,
-      "percent": 70,
-      "effDate": "2026-11-30",
-      "startedAt": "2026-11-25T23:59:22.442Z",
-      "updatedAt": "2026-11-30T19:15:44.178Z"
-    },
     "7680800:39": {
       "rtuNumber": "7680800",
       "lane": "39",
@@ -27,7 +14,7 @@
       "percent": 70,
       "effDate": "2026-12-01",
       "startedAt": "2026-11-27T00:19:16.567Z",
-      "updatedAt": "2026-11-30T19:15:44.178Z"
+      "updatedAt": "2026-12-01T06:07:14.424Z"
     },
     "7680800:51": {
       "rtuNumber": "7680800",
@@ -40,18 +27,18 @@
       "percent": 20,
       "effDate": "2026-12-04",
       "startedAt": "2026-11-30T06:09:29.240Z",
-      "updatedAt": "2026-11-30T19:15:44.178Z"
+      "updatedAt": "2026-12-01T06:07:14.424Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002405",
+        "advertiseId": "100002409",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-11-30-325f43",
+        "adName": "SD24-combined-steinsberg-2026-12-01-2d0b07",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/5c5fe03235974a8c979961579f314732.mp4",
-        "hash": "325f433184b68208",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/edd1513986af43bd98342fbff97a7cf8.mp4",
+        "hash": "2d0b073471bd4b8b",
         "segments": [
           "karamalz",
           "live",
@@ -59,18 +46,6 @@
           "sale"
         ],
         "verifiedDeals": [
-          {
-            "rtuNumber": "7680800",
-            "lane": "47",
-            "name": "Smarties",
-            "old": 1.3,
-            "new": 0.4,
-            "pct": 70,
-            "until": "2026-11-30",
-            "lanes": [
-              "7680800:47"
-            ]
-          },
           {
             "rtuNumber": "7680800",
             "lane": "39",
@@ -164,7 +139,7 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-11-30T19:15:44.728Z"
+        "updatedAt": "2026-12-01T06:08:46.232Z"
       },
       "schiesheim": {
         "advertiseId": "100002403",
@@ -230,13 +205,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-11-30T19:15:45.274Z"
+        "updatedAt": "2026-12-01T06:08:51.760Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-11-30",
-  "lastMorningRunDay": "2026-11-30",
+  "lastMorningRunDay": "2026-12-01",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -257,7 +232,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-11-30T19:15:44.178Z",
+      "updatedAt": "2026-12-01T06:07:14.424Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -280,7 +255,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2026-11-30T19:15:44.178Z"
+      "updatedAt": "2026-12-01T06:07:12.720Z"
     },
     "7680783:53": {
       "rtuNumber": "7680783",
@@ -301,7 +276,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-11-30T19:15:44.178Z"
+      "updatedAt": "2026-12-01T06:07:14.424Z"
     },
     "7680787:58": {
       "rtuNumber": "7680787",
@@ -322,7 +297,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-11-30T19:15:44.178Z"
+      "updatedAt": "2026-12-01T06:07:12.720Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -343,7 +318,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-11-30T19:15:44.178Z"
+      "updatedAt": "2026-12-01T06:07:12.720Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -364,7 +339,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-11-30T19:15:44.178Z"
+      "updatedAt": "2026-12-01T06:07:14.424Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -385,7 +360,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-11-30T19:15:44.178Z"
+      "updatedAt": "2026-12-01T06:07:14.424Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",
