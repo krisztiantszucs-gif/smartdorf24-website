@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-02T14:24:08.725Z",
+  "lastRunAt": "2026-12-02T17:17:57.845Z",
   "lastRunDay": "2026-12-02",
   "active": {
     "7680800:51": {
@@ -14,7 +14,7 @@
       "percent": 50,
       "effDate": "2026-12-04",
       "startedAt": "2026-11-30T06:09:29.240Z",
-      "updatedAt": "2026-12-02T14:24:08.725Z"
+      "updatedAt": "2026-12-02T17:17:57.845Z"
     }
   },
   "permanentAds": {
@@ -114,7 +114,7 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-02T14:24:09.111Z"
+        "updatedAt": "2026-12-02T17:18:02.156Z"
       },
       "schiesheim": {
         "advertiseId": "100002403",
@@ -180,12 +180,12 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-02T14:24:09.513Z"
+        "updatedAt": "2026-12-02T17:18:06.434Z"
       }
     }
   },
   "machineAds": {},
-  "lastEveningRunDay": "2026-12-01",
+  "lastEveningRunDay": "2026-12-02",
   "lastMorningRunDay": "2026-12-02",
   "clearance": {
     "7680783:31": {
@@ -207,7 +207,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-02T14:24:08.725Z",
+      "updatedAt": "2026-12-02T17:17:57.845Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -230,7 +230,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2026-12-02T14:24:08.724Z"
+      "updatedAt": "2026-12-02T17:17:57.845Z"
     },
     "7680783:53": {
       "rtuNumber": "7680783",
@@ -251,7 +251,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-02T14:24:08.725Z"
+      "updatedAt": "2026-12-02T17:17:57.845Z"
     },
     "7680787:58": {
       "rtuNumber": "7680787",
@@ -272,7 +272,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-02T14:24:08.725Z"
+      "updatedAt": "2026-12-02T17:17:57.845Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -293,7 +293,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-02T14:24:08.724Z"
+      "updatedAt": "2026-12-02T17:17:57.845Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -314,7 +314,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-02T14:24:08.725Z"
+      "updatedAt": "2026-12-02T17:17:57.845Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -335,7 +335,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-02T14:24:08.725Z"
+      "updatedAt": "2026-12-02T17:17:57.845Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",
