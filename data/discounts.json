@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-01T23:21:29.247Z",
+  "lastRunAt": "2026-12-02T13:35:17.403Z",
   "lastRunDay": "2026-12-02",
   "active": {
     "7680800:51": {
@@ -14,7 +14,7 @@
       "percent": 50,
       "effDate": "2026-12-04",
       "startedAt": "2026-11-30T06:09:29.240Z",
-      "updatedAt": "2026-12-01T23:21:29.247Z"
+      "updatedAt": "2026-12-02T13:35:17.403Z"
     }
   },
   "permanentAds": {
@@ -114,7 +114,7 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-01T23:22:50.044Z"
+        "updatedAt": "2026-12-02T13:35:18.247Z"
       },
       "schiesheim": {
         "advertiseId": "100002403",
@@ -180,7 +180,7 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-01T23:22:51.420Z"
+        "updatedAt": "2026-12-02T13:35:19.093Z"
       }
     }
   },
@@ -207,7 +207,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-01T23:21:29.247Z",
+      "updatedAt": "2026-12-02T13:35:17.403Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -230,7 +230,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2026-12-01T23:21:28.629Z"
+      "updatedAt": "2026-12-02T13:35:17.403Z"
     },
     "7680783:53": {
       "rtuNumber": "7680783",
@@ -251,7 +251,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-01T23:21:29.247Z"
+      "updatedAt": "2026-12-02T13:35:17.403Z"
     },
     "7680787:58": {
       "rtuNumber": "7680787",
@@ -272,7 +272,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-01T23:21:28.629Z"
+      "updatedAt": "2026-12-02T13:35:17.403Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -293,7 +293,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-01T23:21:28.629Z"
+      "updatedAt": "2026-12-02T13:35:17.403Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -314,7 +314,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-01T23:21:29.247Z"
+      "updatedAt": "2026-12-02T13:35:17.403Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -335,7 +335,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-01T23:21:29.247Z"
+      "updatedAt": "2026-12-02T13:35:17.403Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",
