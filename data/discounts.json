@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-03T05:55:05.706Z",
+  "lastRunAt": "2026-12-03T17:08:44.257Z",
   "lastRunDay": "2026-12-03",
   "active": {
     "7680800:51": {
@@ -9,23 +9,23 @@
       "name": "Fanta Exotic 330ml  inkl. Pfand",
       "originalPrice": 1.6,
       "originalCostPrice": 0.94,
-      "discountPrice": 0.8,
-      "discountCostPrice": 0.8,
-      "percent": 50,
+      "discountPrice": 0.5,
+      "discountCostPrice": 0.5,
+      "percent": 70,
       "effDate": "2026-12-04",
       "startedAt": "2026-11-30T06:09:29.240Z",
-      "updatedAt": "2026-12-03T05:55:05.706Z"
+      "updatedAt": "2026-12-03T17:08:44.257Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002419",
+        "advertiseId": "100002434",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-02-c91ff1",
+        "adName": "SD24-combined-steinsberg-2026-12-03-dddc73",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/4d61f72d75cc49df9858d7dcc2892d69.mp4",
-        "hash": "c91ff1d82fcf4917",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/23c202130d3c4254a5bb325824e623bd.mp4",
+        "hash": "dddc730e111a2e7a",
         "segments": [
           "karamalz",
           "live",
@@ -38,8 +38,8 @@
             "lane": "51",
             "name": "Fanta Exotic 330ml  inkl. Pfand",
             "old": 1.6,
-            "new": 0.8,
-            "pct": 50,
+            "new": 0.5,
+            "pct": 70,
             "until": "2026-12-04",
             "lanes": [
               "7680800:51"
@@ -114,7 +114,7 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-03T05:55:06.258Z"
+        "updatedAt": "2026-12-03T17:10:20.870Z"
       },
       "schiesheim": {
         "advertiseId": "100002403",
@@ -180,12 +180,12 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-03T05:55:06.814Z"
+        "updatedAt": "2026-12-03T17:10:26.232Z"
       }
     }
   },
   "machineAds": {},
-  "lastEveningRunDay": "2026-12-02",
+  "lastEveningRunDay": "2026-12-03",
   "lastMorningRunDay": "2026-12-03",
   "clearance": {
     "7680783:31": {
@@ -207,7 +207,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-03T05:55:05.706Z",
+      "updatedAt": "2026-12-03T17:08:44.257Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -230,7 +230,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2026-12-03T05:55:05.706Z"
+      "updatedAt": "2026-12-03T17:08:42.558Z"
     },
     "7680783:53": {
       "rtuNumber": "7680783",
@@ -251,7 +251,7 @@
       "endsAt": "2026-12-07",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-03T05:55:05.706Z"
+      "updatedAt": "2026-12-03T17:08:44.257Z"
     },
     "7680787:58": {
       "rtuNumber": "7680787",
@@ -272,7 +272,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-03T05:55:05.706Z"
+      "updatedAt": "2026-12-03T17:08:42.558Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -293,7 +293,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-03T05:55:05.706Z"
+      "updatedAt": "2026-12-03T17:08:42.558Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -314,7 +314,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-03T05:55:05.706Z"
+      "updatedAt": "2026-12-03T17:08:44.257Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -335,7 +335,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-03T05:55:05.706Z"
+      "updatedAt": "2026-12-03T17:08:44.257Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",
