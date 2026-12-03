@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-03T17:10:35.092Z",
+  "updatedAt": "2026-12-03T17:51:27.355Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-03T17:10:35.092Z",
+          "fetchedAt": "2026-12-03T17:51:27.355Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-03T17:10:35.092Z",
+          "fetchedAt": "2026-12-03T17:51:27.355Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-03T17:10:35.092Z",
+          "fetchedAt": "2026-12-03T17:51:27.355Z",
           "items": [
             {
               "lane": "1",
@@ -1155,7 +1155,7 @@
               "name": "Kinder Bueno",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/fac86d0e04b64d659dbc777de92b21d9.jpeg",
               "price": 1.6,
-              "stock": 6,
+              "stock": 5,
               "capacity": 10,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-03T17:10:35.092Z",
+          "fetchedAt": "2026-12-03T17:51:27.355Z",
           "items": [
             {
               "lane": "2",
@@ -1467,7 +1467,7 @@
               "name": "Coca-Cola Zero Koffein",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f82151be270643b8bad735ff80fc8ada.png",
               "price": 1.7,
-              "stock": 4,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
