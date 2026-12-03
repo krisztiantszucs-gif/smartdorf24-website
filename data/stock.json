@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-02T21:35:46.698Z",
+  "updatedAt": "2026-12-03T04:29:20.139Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-02T21:35:46.698Z",
+          "fetchedAt": "2026-12-03T04:29:20.139Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-02T21:35:46.698Z",
+          "fetchedAt": "2026-12-03T04:29:20.139Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-02T21:35:46.698Z",
+          "fetchedAt": "2026-12-03T04:29:20.139Z",
           "items": [
             {
               "lane": "1",
@@ -1045,7 +1045,7 @@
               "name": "Crackzel Pretzel Pieces",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/fe511a8730aa4065bb9f5b7232ba325f.png",
               "price": 1.6,
-              "stock": 2,
+              "stock": 1,
               "capacity": 5,
               "expired": false
             },
@@ -1125,7 +1125,7 @@
               "name": "Milka Tuc",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/9f88c5fa7ec044c8ab92300767c9608b.png",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 10,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-02T21:35:46.698Z",
+          "fetchedAt": "2026-12-03T04:29:20.139Z",
           "items": [
             {
               "lane": "2",
