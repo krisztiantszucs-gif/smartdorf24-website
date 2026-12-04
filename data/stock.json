@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-04T22:59:22.087Z",
+  "updatedAt": "2026-12-04T23:40:01.196Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T22:59:22.087Z",
+          "fetchedAt": "2026-12-04T23:40:01.196Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T22:59:22.087Z",
+          "fetchedAt": "2026-12-04T23:40:01.196Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T22:59:22.087Z",
+          "fetchedAt": "2026-12-04T23:40:01.196Z",
           "items": [
             {
               "lane": "1",
@@ -1214,10 +1214,10 @@
               "level": 6,
               "name": "Fanta Exotic 330ml  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/5d38c2c02a72481abd73a42486ab6326.jpeg",
-              "price": 0.5,
+              "price": 1.6,
               "stock": 5,
               "capacity": 5,
-              "expired": false
+              "expired": true
             },
             {
               "lane": "52",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T22:59:22.087Z",
+          "fetchedAt": "2026-12-04T23:40:01.196Z",
           "items": [
             {
               "lane": "2",
