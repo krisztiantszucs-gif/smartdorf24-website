@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-04T18:19:27.407Z",
+  "updatedAt": "2026-12-04T18:35:59.114Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T18:19:27.407Z",
+          "fetchedAt": "2026-12-04T18:35:59.114Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T18:19:27.407Z",
+          "fetchedAt": "2026-12-04T18:35:59.114Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T18:19:27.407Z",
+          "fetchedAt": "2026-12-04T18:35:59.114Z",
           "items": [
             {
               "lane": "1",
@@ -1035,7 +1035,7 @@
               "name": "funny-frisch goldfischli sesam",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/9b9bd38faafe47e8b79f35eced831897.png",
               "price": 2,
-              "stock": 1,
+              "stock": 0,
               "capacity": 5,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T18:19:27.407Z",
+          "fetchedAt": "2026-12-04T18:35:59.114Z",
           "items": [
             {
               "lane": "2",
