@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-04T18:35:59.114Z",
+  "updatedAt": "2026-12-04T19:04:34.556Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T18:35:59.114Z",
+          "fetchedAt": "2026-12-04T19:04:34.556Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T18:35:59.114Z",
+          "fetchedAt": "2026-12-04T19:04:34.556Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T18:35:59.114Z",
+          "fetchedAt": "2026-12-04T19:04:34.556Z",
           "items": [
             {
               "lane": "1",
@@ -1125,7 +1125,7 @@
               "name": "Milka Tuc",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/9f88c5fa7ec044c8ab92300767c9608b.png",
               "price": 2.2,
-              "stock": 4,
+              "stock": 3,
               "capacity": 10,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T18:35:59.114Z",
+          "fetchedAt": "2026-12-04T19:04:34.556Z",
           "items": [
             {
               "lane": "2",
@@ -1547,7 +1547,7 @@
               "name": "Red Bull The Green Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/46b7d01c58eb4ae3950e67a50b4921ed.png",
               "price": 2.2,
-              "stock": 3,
+              "stock": 2,
               "capacity": 10,
               "expired": false
             },
@@ -1577,7 +1577,7 @@
               "name": "Coca-Cola Zero Sugar Holiday Creamy Vanilla",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f31375b43ee94a26ab31bc9185b0f250.png",
               "price": 1.7,
-              "stock": 4,
+              "stock": 3,
               "capacity": 10,
               "expired": false
             },
