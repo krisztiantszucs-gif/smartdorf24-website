@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-04T10:42:33.315Z",
+  "updatedAt": "2026-12-04T11:12:28.870Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T10:42:33.315Z",
+          "fetchedAt": "2026-12-04T11:12:28.870Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T10:42:33.315Z",
+          "fetchedAt": "2026-12-04T11:12:28.870Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T10:42:33.315Z",
+          "fetchedAt": "2026-12-04T11:12:28.870Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T10:42:33.315Z",
+          "fetchedAt": "2026-12-04T11:12:28.870Z",
           "items": [
             {
               "lane": "2",
@@ -1587,7 +1587,7 @@
               "name": "Vio Still 0.5l Wasser  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/0be3697fa5424cee97334b390dfe6f19.jpeg",
               "price": 2,
-              "stock": 4,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
