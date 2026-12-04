@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-04T12:41:53.823Z",
+  "updatedAt": "2026-12-04T13:35:22.747Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T12:41:53.823Z",
+          "fetchedAt": "2026-12-04T13:35:22.747Z",
           "items": [
             {
               "lane": "1",
@@ -49,7 +49,7 @@
               "name": "Pringles",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f2c516dff2bd4467bb8a1975fb2cf02a.jpeg",
               "price": 1.6,
-              "stock": 2,
+              "stock": 1,
               "capacity": 3,
               "expired": false
             },
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T12:41:53.823Z",
+          "fetchedAt": "2026-12-04T13:35:22.747Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T12:41:53.823Z",
+          "fetchedAt": "2026-12-04T13:35:22.747Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T12:41:53.823Z",
+          "fetchedAt": "2026-12-04T13:35:22.747Z",
           "items": [
             {
               "lane": "2",
