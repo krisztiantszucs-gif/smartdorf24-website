@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-04T15:42:50.558Z",
+  "updatedAt": "2026-12-04T16:08:58.632Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T15:42:50.558Z",
+          "fetchedAt": "2026-12-04T16:08:58.632Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T15:42:50.558Z",
+          "fetchedAt": "2026-12-04T16:08:58.632Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T15:42:50.558Z",
+          "fetchedAt": "2026-12-04T16:08:58.632Z",
           "items": [
             {
               "lane": "1",
@@ -925,7 +925,7 @@
               "name": "durex gefühlsecht",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8d2a974f4b2742a886b66e76d4be6888.png",
               "price": 3.6,
-              "stock": 8,
+              "stock": 7,
               "capacity": 10,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-04T15:42:50.558Z",
+          "fetchedAt": "2026-12-04T16:08:58.632Z",
           "items": [
             {
               "lane": "2",
