@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-05T14:42:09.750Z",
+  "updatedAt": "2026-12-05T14:54:53.958Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T14:42:09.750Z",
+          "fetchedAt": "2026-12-05T14:54:53.958Z",
           "items": [
             {
               "lane": "1",
@@ -49,7 +49,7 @@
               "name": "Pringles",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f2c516dff2bd4467bb8a1975fb2cf02a.jpeg",
               "price": 1.6,
-              "stock": 1,
+              "stock": 0,
               "capacity": 3,
               "expired": false
             },
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T14:42:09.750Z",
+          "fetchedAt": "2026-12-05T14:54:53.958Z",
           "items": [
             {
               "lane": "2",
@@ -631,7 +631,7 @@
               "name": "Reese's Pieces",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8d72ff0b3e214ba5b2a36d2551c60677.png",
               "price": 2.1,
-              "stock": 1,
+              "stock": 0,
               "capacity": 10,
               "expired": false
             },
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T14:42:09.750Z",
+          "fetchedAt": "2026-12-05T14:54:53.958Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T14:42:09.750Z",
+          "fetchedAt": "2026-12-05T14:54:53.958Z",
           "items": [
             {
               "lane": "2",
