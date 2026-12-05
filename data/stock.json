@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-05T13:12:33.049Z",
+  "updatedAt": "2026-12-05T13:41:37.490Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T13:12:33.049Z",
+          "fetchedAt": "2026-12-05T13:41:37.490Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T13:12:33.049Z",
+          "fetchedAt": "2026-12-05T13:41:37.490Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T13:12:33.049Z",
+          "fetchedAt": "2026-12-05T13:41:37.490Z",
           "items": [
             {
               "lane": "1",
@@ -1265,7 +1265,7 @@
               "name": "Skittles",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/9440e493398c42ac8c7e82aef9ac1a0d.jpeg",
               "price": 2.3,
-              "stock": 3,
+              "stock": 1,
               "capacity": 5,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T13:12:33.049Z",
+          "fetchedAt": "2026-12-05T13:41:37.490Z",
           "items": [
             {
               "lane": "2",
@@ -1497,7 +1497,7 @@
               "name": "Red Bull Original 250ml  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/625b686852c6421fbc3cbe85a071c86c.jpeg",
               "price": 2.2,
-              "stock": 1,
+              "stock": 0,
               "capacity": 10,
               "expired": false
             },
@@ -1547,7 +1547,7 @@
               "name": "Red Bull The Green Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/46b7d01c58eb4ae3950e67a50b4921ed.png",
               "price": 2.2,
-              "stock": 2,
+              "stock": 1,
               "capacity": 10,
               "expired": false
             },
