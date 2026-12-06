@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-06T10:18:56.815Z",
+  "updatedAt": "2026-12-06T10:46:17.829Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-06T10:18:56.815Z",
+          "fetchedAt": "2026-12-06T10:46:17.829Z",
           "items": [
             {
               "lane": "1",
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-06T10:18:56.815Z",
+          "fetchedAt": "2026-12-06T10:46:17.829Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-06T10:18:56.815Z",
+          "fetchedAt": "2026-12-06T10:46:17.829Z",
           "items": [
             {
               "lane": "1",
@@ -1070,16 +1070,6 @@
               "expired": false
             },
             {
-              "lane": "34",
-              "level": 4,
-              "name": "BiFi Roll 40g",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/b22597f3c98b49c895f27b149d2130ce.jpeg",
-              "price": 1.6,
-              "stock": 3,
-              "capacity": 10,
-              "expired": true
-            },
-            {
               "lane": "35",
               "level": 4,
               "name": "Huober Minis",
@@ -1227,7 +1217,7 @@
               "price": 1.6,
               "stock": 5,
               "capacity": 5,
-              "expired": true
+              "expired": false
             },
             {
               "lane": "52",
@@ -1319,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-06T10:18:56.815Z",
+          "fetchedAt": "2026-12-06T10:46:17.829Z",
           "items": [
             {
               "lane": "2",
