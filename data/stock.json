@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-06T14:10:14.730Z",
+  "updatedAt": "2026-12-06T14:44:03.566Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-06T14:10:14.730Z",
+          "fetchedAt": "2026-12-06T14:44:03.566Z",
           "items": [
             {
               "lane": "1",
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-06T14:10:14.730Z",
+          "fetchedAt": "2026-12-06T14:44:03.566Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-06T14:10:14.730Z",
+          "fetchedAt": "2026-12-06T14:44:03.566Z",
           "items": [
             {
               "lane": "1",
@@ -1215,7 +1215,7 @@
               "name": "Fanta Exotic 330ml  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/5d38c2c02a72481abd73a42486ab6326.jpeg",
               "price": 1.6,
-              "stock": 5,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
@@ -1245,7 +1245,7 @@
               "name": "Milka Choco Jaffa Raspberry",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/461ecc2f268049649cf5c0ec9299d829.png",
               "price": 3,
-              "stock": 1,
+              "stock": 0,
               "capacity": 5,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-06T14:10:14.730Z",
+          "fetchedAt": "2026-12-06T14:44:03.566Z",
           "items": [
             {
               "lane": "2",
