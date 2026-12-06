@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-05T16:10:31.790Z",
+  "updatedAt": "2026-12-06T10:18:56.815Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T16:10:31.790Z",
+          "fetchedAt": "2026-12-06T10:18:56.815Z",
           "items": [
             {
               "lane": "1",
@@ -49,7 +49,7 @@
               "name": "Pringles",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f2c516dff2bd4467bb8a1975fb2cf02a.jpeg",
               "price": 1.6,
-              "stock": 0,
+              "stock": 3,
               "capacity": 3,
               "expired": false
             },
@@ -108,7 +108,7 @@
               "level": 2,
               "name": "Chio Popcorn Sweet & Salty",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/838d0a6982cb4d38adf12a68da118dbd.png",
-              "price": 2.5,
+              "price": 2,
               "stock": 1,
               "capacity": 3,
               "expired": false
@@ -139,7 +139,7 @@
               "name": "Milram Moin Kakao Drink 0,3% 0,5l",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8fc9b87fc28549a4bdcb810307a395ee.jpeg",
               "price": 1.1,
-              "stock": 0,
+              "stock": 5,
               "capacity": 5,
               "expired": false
             },
@@ -221,6 +221,16 @@
               "price": 1.5,
               "stock": 6,
               "capacity": 10,
+              "expired": false
+            },
+            {
+              "lane": "36",
+              "level": 4,
+              "name": "Festive Smarties",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/50cffd2c27f24b0c9c3d07c718d595e9.png",
+              "price": 3.5,
+              "stock": 4,
+              "capacity": 5,
               "expired": false
             },
             {
@@ -328,7 +338,7 @@
               "level": 5,
               "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7bc904bb2cfd4f06acba2b827b3eba2a.jpeg",
-              "price": 2.05,
+              "price": 2,
               "stock": 4,
               "capacity": 5,
               "expired": false
@@ -443,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T16:10:31.790Z",
+          "fetchedAt": "2026-12-06T10:18:56.815Z",
           "items": [
             {
               "lane": "2",
@@ -628,11 +638,11 @@
             {
               "lane": "35",
               "level": 4,
-              "name": "Reese's Pieces",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8d72ff0b3e214ba5b2a36d2551c60677.png",
-              "price": 2.1,
-              "stock": 0,
-              "capacity": 10,
+              "name": "Kitkat Santa",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3e3c0a8f7b8c41ba98f26e3bc756480d.png",
+              "price": 3.5,
+              "stock": 2,
+              "capacity": 5,
               "expired": false
             },
             {
@@ -877,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T16:10:31.790Z",
+          "fetchedAt": "2026-12-06T10:18:56.815Z",
           "items": [
             {
               "lane": "1",
@@ -914,7 +924,7 @@
               "level": 1,
               "name": "Chio Popcorn Sweet & Salty",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/838d0a6982cb4d38adf12a68da118dbd.png",
-              "price": 2.5,
+              "price": 2,
               "stock": 1,
               "capacity": 3,
               "expired": false
@@ -1309,7 +1319,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-05T16:10:31.790Z",
+          "fetchedAt": "2026-12-06T10:18:56.815Z",
           "items": [
             {
               "lane": "2",
@@ -1537,7 +1547,7 @@
               "name": "Red Bull White Edition inkl. pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/79c994b1157f4ed49c262a18545d2314.png",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -1547,7 +1557,7 @@
               "name": "Red Bull The Green Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/46b7d01c58eb4ae3950e67a50b4921ed.png",
               "price": 2.2,
-              "stock": 1,
+              "stock": 0,
               "capacity": 10,
               "expired": false
             },
