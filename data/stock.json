@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-07T12:42:21.188Z",
+  "updatedAt": "2026-12-07T13:06:48.111Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-07T12:42:21.188Z",
+          "fetchedAt": "2026-12-07T13:06:48.111Z",
           "items": [
             {
               "lane": "1",
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-07T12:42:21.188Z",
+          "fetchedAt": "2026-12-07T13:06:48.111Z",
           "items": [
             {
               "lane": "2",
@@ -885,9 +885,9 @@
             "de": "Steinsberg Rechts",
             "en": "Steinsberg Right"
           },
-          "online": false,
-          "apiOffline": true,
-          "fetchedAt": "2026-12-07T12:42:21.188Z",
+          "online": true,
+          "apiOffline": false,
+          "fetchedAt": "2026-12-07T13:06:48.111Z",
           "items": [
             {
               "lane": "1",
@@ -1042,9 +1042,9 @@
             {
               "lane": "31",
               "level": 4,
-              "name": "funny-frisch goldfischli sesam",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/9b9bd38faafe47e8b79f35eced831897.png",
-              "price": 2,
+              "name": "Kitkat Santa",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3e3c0a8f7b8c41ba98f26e3bc756480d.png",
+              "price": 3.5,
               "stock": 0,
               "capacity": 5,
               "expired": false
@@ -1052,9 +1052,9 @@
             {
               "lane": "32",
               "level": 4,
-              "name": "Crackzel Pretzel Pieces",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/fe511a8730aa4065bb9f5b7232ba325f.png",
-              "price": 1.6,
+              "name": "Festive Smarties",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/50cffd2c27f24b0c9c3d07c718d595e9.png",
+              "price": 3.5,
               "stock": 0,
               "capacity": 5,
               "expired": false
@@ -1117,7 +1117,7 @@
               "price": 2.1,
               "stock": 2,
               "capacity": 5,
-              "expired": true
+              "expired": false
             },
             {
               "lane": "41",
@@ -1307,9 +1307,9 @@
             "de": "Steinsberg Links",
             "en": "Steinsberg Left"
           },
-          "online": false,
-          "apiOffline": true,
-          "fetchedAt": "2026-12-07T12:42:21.188Z",
+          "online": true,
+          "apiOffline": false,
+          "fetchedAt": "2026-12-07T13:06:48.111Z",
           "items": [
             {
               "lane": "2",
