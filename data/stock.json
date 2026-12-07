@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-07T12:04:29.609Z",
+  "updatedAt": "2026-12-07T12:42:21.188Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-07T12:04:29.609Z",
+          "fetchedAt": "2026-12-07T12:42:21.188Z",
           "items": [
             {
               "lane": "1",
@@ -289,7 +289,7 @@
               "name": "Red Bull Original 250ml  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/625b686852c6421fbc3cbe85a071c86c.jpeg",
               "price": 2.2,
-              "stock": 4,
+              "stock": 0,
               "capacity": 5,
               "expired": false
             },
@@ -319,7 +319,7 @@
               "name": "Monster Energy Ultra Zero Zucker",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6cf33328ba4645e8a23d723e7cb05ccd.png",
               "price": 2.2,
-              "stock": 3,
+              "stock": 2,
               "capacity": 5,
               "expired": false
             },
@@ -339,7 +339,7 @@
               "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7bc904bb2cfd4f06acba2b827b3eba2a.jpeg",
               "price": 2,
-              "stock": 4,
+              "stock": 1,
               "capacity": 5,
               "expired": false
             },
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-07T12:04:29.609Z",
+          "fetchedAt": "2026-12-07T12:42:21.188Z",
           "items": [
             {
               "lane": "2",
@@ -541,7 +541,7 @@
               "name": "Milka Choco Jaffa Raspberry",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/461ecc2f268049649cf5c0ec9299d829.png",
               "price": 3,
-              "stock": 3,
+              "stock": 1,
               "capacity": 5,
               "expired": false
             },
@@ -551,7 +551,7 @@
               "name": "Patisserie Coconut Rings",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/77724f4c64374a50bb444860bdf7d07c.png",
               "price": 2.5,
-              "stock": 2,
+              "stock": 0,
               "capacity": 5,
               "expired": false
             },
@@ -561,7 +561,7 @@
               "name": "Patisserie Apple Cakes",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/797d5c3d51e24263921077e070203df4.png",
               "price": 3,
-              "stock": 4,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
@@ -691,7 +691,7 @@
               "name": "Red Bull The Green Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/46b7d01c58eb4ae3950e67a50b4921ed.png",
               "price": 2.2,
-              "stock": 5,
+              "stock": 1,
               "capacity": 5,
               "expired": false
             },
@@ -887,7 +887,7 @@
           },
           "online": false,
           "apiOffline": true,
-          "fetchedAt": "2026-12-07T12:04:29.609Z",
+          "fetchedAt": "2026-12-07T12:42:21.188Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": false,
           "apiOffline": true,
-          "fetchedAt": "2026-12-07T12:04:29.609Z",
+          "fetchedAt": "2026-12-07T12:42:21.188Z",
           "items": [
             {
               "lane": "2",
