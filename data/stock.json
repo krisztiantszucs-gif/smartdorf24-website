@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-07T15:14:05.398Z",
+  "updatedAt": "2026-12-07T16:07:27.686Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-07T15:14:05.398Z",
+          "fetchedAt": "2026-12-07T16:07:27.686Z",
           "items": [
             {
               "lane": "1",
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-07T15:14:05.398Z",
+          "fetchedAt": "2026-12-07T16:07:27.686Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-07T15:14:05.398Z",
+          "fetchedAt": "2026-12-07T16:07:27.686Z",
           "items": [
             {
               "lane": "1",
@@ -1299,7 +1299,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-07T15:14:05.398Z",
+          "fetchedAt": "2026-12-07T16:07:27.686Z",
           "items": [
             {
               "lane": "2",
