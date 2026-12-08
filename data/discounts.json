@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-07T17:15:19.701Z",
-  "lastRunDay": "2026-12-07",
+  "lastRunAt": "2026-12-08T04:48:40.175Z",
+  "lastRunDay": "2026-12-08",
   "active": {
     "7680787:14": {
       "rtuNumber": "7680787",
@@ -9,12 +9,12 @@
       "name": "Chio Popcorn Sweet & Salty",
       "originalPrice": 2.5,
       "originalCostPrice": 1.39,
-      "discountPrice": 2,
-      "discountCostPrice": 1.39,
-      "percent": 20,
+      "discountPrice": 1.25,
+      "discountCostPrice": 1.25,
+      "percent": 50,
       "effDate": "2026-12-10",
       "startedAt": "2026-12-06T10:16:54.964Z",
-      "updatedAt": "2026-12-07T17:15:19.701Z"
+      "updatedAt": "2026-12-08T04:48:39.122Z"
     },
     "7680787:48": {
       "rtuNumber": "7680787",
@@ -22,12 +22,12 @@
       "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
       "originalPrice": 2.5,
       "originalCostPrice": 1.69,
-      "discountPrice": 2,
-      "discountCostPrice": 1.69,
-      "percent": 20,
+      "discountPrice": 1.25,
+      "discountCostPrice": 1.25,
+      "percent": 50,
       "effDate": "2026-12-10",
       "startedAt": "2026-12-06T10:16:54.964Z",
-      "updatedAt": "2026-12-07T17:15:19.701Z"
+      "updatedAt": "2026-12-08T04:48:39.122Z"
     },
     "7680800:4": {
       "rtuNumber": "7680800",
@@ -35,23 +35,23 @@
       "name": "Chio Popcorn Sweet & Salty",
       "originalPrice": 2.5,
       "originalCostPrice": 1.39,
-      "discountPrice": 2,
-      "discountCostPrice": 1.39,
-      "percent": 20,
+      "discountPrice": 1.25,
+      "discountCostPrice": 1.25,
+      "percent": 50,
       "effDate": "2026-12-10",
       "startedAt": "2026-12-06T10:16:56.119Z",
-      "updatedAt": "2026-12-07T17:15:19.701Z"
+      "updatedAt": "2026-12-08T04:48:39.688Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002458",
+        "advertiseId": "100002480",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-06-c64418",
+        "adName": "SD24-combined-steinsberg-2026-12-08-c8b087",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/a298f0a57aa848708eba094dda1bc270.mp4",
-        "hash": "c644186c3e604c78",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/792ecc6be5a54ef5bae11598dca71363.mp4",
+        "hash": "c8b087a0714f3c0f",
         "segments": [
           "karamalz",
           "live",
@@ -64,8 +64,8 @@
             "lane": "4",
             "name": "Chio Popcorn Sweet & Salty",
             "old": 2.5,
-            "new": 2,
-            "pct": 20,
+            "new": 1.25,
+            "pct": 50,
             "until": "2026-12-10",
             "lanes": [
               "7680800:4"
@@ -101,19 +101,6 @@
           },
           {
             "rtuNumber": "7680783",
-            "lane": "53",
-            "name": "Powerade Wild Cherry 0,5l  inkl. Pfand",
-            "old": 2.2,
-            "new": 1.9,
-            "pct": 14,
-            "until": "2026-12-07",
-            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/c58850aa0ecf40d9a3c1fbd61c2c2ed7.jpeg",
-            "lanes": [
-              "7680783:53"
-            ]
-          },
-          {
-            "rtuNumber": "7680783",
             "lane": "31",
             "name": "Karamalz Malzdrink Classic 0% inkl. pfand",
             "old": 1,
@@ -140,15 +127,15 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-07T17:15:23.004Z"
+        "updatedAt": "2026-12-08T04:49:56.951Z"
       },
       "schiesheim": {
-        "advertiseId": "100002459",
+        "advertiseId": "100002481",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-06-8f04ac",
+        "adName": "SD24-combined-schiesheim-2026-12-08-e31755",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/c6247a6d68dc4311af45be87b53732c9.mp4",
-        "hash": "8f04acf093de197f",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/593751990d35463fb4cd863cbf6be766.mp4",
+        "hash": "e31755037fd53546",
         "segments": [
           "live",
           "deals",
@@ -160,8 +147,8 @@
             "lane": "14",
             "name": "Chio Popcorn Sweet & Salty",
             "old": 2.5,
-            "new": 2,
-            "pct": 20,
+            "new": 1.25,
+            "pct": 50,
             "until": "2026-12-10",
             "lanes": [
               "7680787:14"
@@ -172,8 +159,8 @@
             "lane": "48",
             "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
             "old": 2.5,
-            "new": 2,
-            "pct": 20,
+            "new": 1.25,
+            "pct": 50,
             "until": "2026-12-10",
             "lanes": [
               "7680787:48"
@@ -218,13 +205,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-07T17:15:26.368Z"
+        "updatedAt": "2026-12-08T04:50:35.178Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-12-07",
-  "lastMorningRunDay": "2026-12-07",
+  "lastMorningRunDay": "2026-12-08",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -245,55 +232,9 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-07T17:15:19.701Z",
+      "updatedAt": "2026-12-08T04:48:40.175Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
-    },
-    "7680787:48": {
-      "rtuNumber": "7680787",
-      "lane": "48",
-      "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
-      "cid": "100025072",
-      "originalPrice": 2.5,
-      "originalCostPrice": 1.69,
-      "clearancePrice": 2.05,
-      "clearanceCostPrice": 1.69,
-      "percent": 20,
-      "effectivePercent": 18,
-      "costFloor": 2.05,
-      "costKnown": true,
-      "floorBlocked": false,
-      "reason": "waste",
-      "startedAt": "2026-11-23T06:10:03.613Z",
-      "endsAt": "2026-12-07",
-      "stockAtStart": 4,
-      "hideFromAd": false,
-      "updatedAt": "2026-12-07T17:15:19.701Z",
-      "suspended": true,
-      "suspendedReason": "low-stock",
-      "suspendedAt": "2026-12-07T12:42:08.156Z",
-      "suspendedStock": 1
-    },
-    "7680783:53": {
-      "rtuNumber": "7680783",
-      "lane": "53",
-      "name": "Powerade Wild Cherry 0,5l  inkl. Pfand",
-      "cid": "100021799",
-      "originalPrice": 2.2,
-      "originalCostPrice": 1.55,
-      "clearancePrice": 1.9,
-      "clearanceCostPrice": 1.55,
-      "percent": 20,
-      "effectivePercent": 14,
-      "costFloor": 1.9,
-      "costKnown": true,
-      "floorBlocked": false,
-      "reason": "dead",
-      "startedAt": "2026-11-23T06:10:03.614Z",
-      "endsAt": "2026-12-07",
-      "stockAtStart": 5,
-      "hideFromAd": false,
-      "updatedAt": "2026-12-07T17:15:19.701Z"
     },
     "7680787:58": {
       "rtuNumber": "7680787",
@@ -314,7 +255,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-07T17:15:19.701Z"
+      "updatedAt": "2026-12-08T04:48:39.122Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -335,7 +276,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-07T17:15:19.701Z"
+      "updatedAt": "2026-12-08T04:48:39.122Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -356,7 +297,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-07T17:15:19.701Z"
+      "updatedAt": "2026-12-08T04:48:40.175Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -377,7 +318,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-07T17:15:19.701Z"
+      "updatedAt": "2026-12-08T04:48:40.175Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",

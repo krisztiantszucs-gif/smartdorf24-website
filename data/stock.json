@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-08T01:54:57.325Z",
+  "updatedAt": "2026-12-08T04:50:37.197Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-08T01:54:57.325Z",
+          "fetchedAt": "2026-12-08T04:50:37.197Z",
           "items": [
             {
               "lane": "1",
@@ -108,7 +108,7 @@
               "level": 2,
               "name": "Chio Popcorn Sweet & Salty",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/838d0a6982cb4d38adf12a68da118dbd.png",
-              "price": 2,
+              "price": 1.25,
               "stock": 1,
               "capacity": 3,
               "expired": false
@@ -338,7 +338,7 @@
               "level": 5,
               "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7bc904bb2cfd4f06acba2b827b3eba2a.jpeg",
-              "price": 2,
+              "price": 1.25,
               "stock": 1,
               "capacity": 5,
               "expired": false
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-08T01:54:57.325Z",
+          "fetchedAt": "2026-12-08T04:50:37.197Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-08T01:54:57.325Z",
+          "fetchedAt": "2026-12-08T04:50:37.197Z",
           "items": [
             {
               "lane": "1",
@@ -924,7 +924,7 @@
               "level": 1,
               "name": "Chio Popcorn Sweet & Salty",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/838d0a6982cb4d38adf12a68da118dbd.png",
-              "price": 2,
+              "price": 1.25,
               "stock": 1,
               "capacity": 3,
               "expired": false
@@ -1299,7 +1299,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-08T01:54:57.325Z",
+          "fetchedAt": "2026-12-08T04:50:37.197Z",
           "items": [
             {
               "lane": "2",
@@ -1596,7 +1596,7 @@
               "level": 6,
               "name": "Powerade Wild Cherry 0,5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/c58850aa0ecf40d9a3c1fbd61c2c2ed7.jpeg",
-              "price": 1.9,
+              "price": 2.2,
               "stock": 4,
               "capacity": 5,
               "expired": false
