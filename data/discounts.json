@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-09T02:17:17.362Z",
+  "lastRunAt": "2026-12-09T17:13:46.124Z",
   "lastRunDay": "2026-12-09",
   "active": {
     "7680787:14": {
@@ -9,12 +9,12 @@
       "name": "Chio Popcorn Sweet & Salty",
       "originalPrice": 2.5,
       "originalCostPrice": 1.39,
-      "discountPrice": 1.25,
-      "discountCostPrice": 1.25,
-      "percent": 50,
+      "discountPrice": 0.75,
+      "discountCostPrice": 0.75,
+      "percent": 70,
       "effDate": "2026-12-10",
       "startedAt": "2026-12-06T10:16:54.964Z",
-      "updatedAt": "2026-12-09T02:17:17.362Z"
+      "updatedAt": "2026-12-09T17:13:44.731Z"
     },
     "7680787:48": {
       "rtuNumber": "7680787",
@@ -22,12 +22,12 @@
       "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
       "originalPrice": 2.5,
       "originalCostPrice": 1.69,
-      "discountPrice": 1.25,
-      "discountCostPrice": 1.25,
-      "percent": 50,
+      "discountPrice": 0.75,
+      "discountCostPrice": 0.75,
+      "percent": 70,
       "effDate": "2026-12-10",
       "startedAt": "2026-12-06T10:16:54.964Z",
-      "updatedAt": "2026-12-09T02:17:17.362Z"
+      "updatedAt": "2026-12-09T17:13:44.731Z"
     },
     "7680800:4": {
       "rtuNumber": "7680800",
@@ -35,23 +35,23 @@
       "name": "Chio Popcorn Sweet & Salty",
       "originalPrice": 2.5,
       "originalCostPrice": 1.39,
-      "discountPrice": 1.25,
-      "discountCostPrice": 1.25,
-      "percent": 50,
+      "discountPrice": 0.75,
+      "discountCostPrice": 0.75,
+      "percent": 70,
       "effDate": "2026-12-10",
       "startedAt": "2026-12-06T10:16:56.119Z",
-      "updatedAt": "2026-12-09T02:17:17.362Z"
+      "updatedAt": "2026-12-09T17:13:46.124Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002480",
+        "advertiseId": "100002509",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-08-c8b087",
+        "adName": "SD24-combined-steinsberg-2026-12-09-346829",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/792ecc6be5a54ef5bae11598dca71363.mp4",
-        "hash": "c8b087a0714f3c0f",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3e91a0ac4a884f93a4cfa2870bacacba.mp4",
+        "hash": "3468299114ac0627",
         "segments": [
           "karamalz",
           "live",
@@ -64,8 +64,8 @@
             "lane": "4",
             "name": "Chio Popcorn Sweet & Salty",
             "old": 2.5,
-            "new": 1.25,
-            "pct": 50,
+            "new": 0.75,
+            "pct": 70,
             "until": "2026-12-10",
             "lanes": [
               "7680800:4"
@@ -127,15 +127,15 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-09T02:17:17.671Z"
+        "updatedAt": "2026-12-09T17:15:11.925Z"
       },
       "schiesheim": {
-        "advertiseId": "100002481",
+        "advertiseId": "100002510",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-08-e31755",
+        "adName": "SD24-combined-schiesheim-2026-12-09-54d78f",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/593751990d35463fb4cd863cbf6be766.mp4",
-        "hash": "e31755037fd53546",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/267ee0e8af4f4bcebea76fc85797ea7a.mp4",
+        "hash": "54d78fbc94dacaff",
         "segments": [
           "live",
           "deals",
@@ -147,8 +147,8 @@
             "lane": "14",
             "name": "Chio Popcorn Sweet & Salty",
             "old": 2.5,
-            "new": 1.25,
-            "pct": 50,
+            "new": 0.75,
+            "pct": 70,
             "until": "2026-12-10",
             "lanes": [
               "7680787:14"
@@ -159,8 +159,8 @@
             "lane": "48",
             "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
             "old": 2.5,
-            "new": 1.25,
-            "pct": 50,
+            "new": 0.75,
+            "pct": 70,
             "until": "2026-12-10",
             "lanes": [
               "7680787:48"
@@ -205,12 +205,12 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-09T02:17:18.254Z"
+        "updatedAt": "2026-12-09T17:22:26.131Z"
       }
     }
   },
   "machineAds": {},
-  "lastEveningRunDay": "2026-12-08",
+  "lastEveningRunDay": "2026-12-09",
   "lastMorningRunDay": "2026-12-09",
   "clearance": {
     "7680783:31": {
@@ -232,7 +232,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-09T02:17:17.362Z",
+      "updatedAt": "2026-12-09T17:13:46.124Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -255,7 +255,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-09T02:17:17.362Z"
+      "updatedAt": "2026-12-09T17:13:44.731Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -276,7 +276,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-09T02:17:17.362Z"
+      "updatedAt": "2026-12-09T17:13:44.731Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -297,7 +297,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-09T02:17:17.362Z"
+      "updatedAt": "2026-12-09T17:13:46.124Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -318,7 +318,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-09T02:17:17.362Z"
+      "updatedAt": "2026-12-09T17:13:46.124Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",
