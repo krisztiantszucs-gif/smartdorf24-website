@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-09T17:13:46.124Z",
+  "lastRunAt": "2026-12-09T18:36:25.031Z",
   "lastRunDay": "2026-12-09",
   "active": {
     "7680787:14": {
@@ -14,20 +14,7 @@
       "percent": 70,
       "effDate": "2026-12-10",
       "startedAt": "2026-12-06T10:16:54.964Z",
-      "updatedAt": "2026-12-09T17:13:44.731Z"
-    },
-    "7680787:48": {
-      "rtuNumber": "7680787",
-      "lane": "48",
-      "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
-      "originalPrice": 2.5,
-      "originalCostPrice": 1.69,
-      "discountPrice": 0.75,
-      "discountCostPrice": 0.75,
-      "percent": 70,
-      "effDate": "2026-12-10",
-      "startedAt": "2026-12-06T10:16:54.964Z",
-      "updatedAt": "2026-12-09T17:13:44.731Z"
+      "updatedAt": "2026-12-09T18:36:25.031Z"
     },
     "7680800:4": {
       "rtuNumber": "7680800",
@@ -40,7 +27,7 @@
       "percent": 70,
       "effDate": "2026-12-10",
       "startedAt": "2026-12-06T10:16:56.119Z",
-      "updatedAt": "2026-12-09T17:13:46.124Z"
+      "updatedAt": "2026-12-09T18:36:25.031Z"
     }
   },
   "permanentAds": {
@@ -127,15 +114,15 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-09T17:15:11.925Z"
+        "updatedAt": "2026-12-09T18:36:25.577Z"
       },
       "schiesheim": {
-        "advertiseId": "100002510",
+        "advertiseId": "100002511",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-09-54d78f",
+        "adName": "SD24-combined-schiesheim-2026-12-09-bef977",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/267ee0e8af4f4bcebea76fc85797ea7a.mp4",
-        "hash": "54d78fbc94dacaff",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/b29c07c2ea3c4d55b23777ac617ee21a.mp4",
+        "hash": "bef97743b0c09abf",
         "segments": [
           "live",
           "deals",
@@ -152,18 +139,6 @@
             "until": "2026-12-10",
             "lanes": [
               "7680787:14"
-            ]
-          },
-          {
-            "rtuNumber": "7680787",
-            "lane": "48",
-            "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
-            "old": 2.5,
-            "new": 0.75,
-            "pct": 70,
-            "until": "2026-12-10",
-            "lanes": [
-              "7680787:48"
             ]
           }
         ],
@@ -205,7 +180,7 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-09T17:22:26.131Z"
+        "updatedAt": "2026-12-09T18:36:48.836Z"
       }
     }
   },
@@ -232,7 +207,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-09T17:13:46.124Z",
+      "updatedAt": "2026-12-09T18:36:25.031Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -255,7 +230,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-09T17:13:44.731Z"
+      "updatedAt": "2026-12-09T18:36:25.031Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -276,7 +251,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-09T17:13:44.731Z"
+      "updatedAt": "2026-12-09T18:36:25.031Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -297,7 +272,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-09T17:13:46.124Z"
+      "updatedAt": "2026-12-09T18:36:25.031Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -318,7 +293,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-09T17:13:46.124Z"
+      "updatedAt": "2026-12-09T18:36:25.031Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",
