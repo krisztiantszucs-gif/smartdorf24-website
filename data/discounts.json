@@ -1,64 +1,24 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-10T21:38:25.133Z",
-  "lastRunDay": "2026-12-10",
-  "active": {
-    "7680787:14": {
-      "rtuNumber": "7680787",
-      "lane": "14",
-      "name": "Chio Popcorn Sweet & Salty",
-      "originalPrice": 2.5,
-      "originalCostPrice": 1.39,
-      "discountPrice": 0.75,
-      "discountCostPrice": 0.75,
-      "percent": 70,
-      "effDate": "2026-12-10",
-      "startedAt": "2026-12-06T10:16:54.964Z",
-      "updatedAt": "2026-12-10T21:38:25.132Z"
-    },
-    "7680800:4": {
-      "rtuNumber": "7680800",
-      "lane": "4",
-      "name": "Chio Popcorn Sweet & Salty",
-      "originalPrice": 2.5,
-      "originalCostPrice": 1.39,
-      "discountPrice": 0.75,
-      "discountCostPrice": 0.75,
-      "percent": 70,
-      "effDate": "2026-12-10",
-      "startedAt": "2026-12-06T10:16:56.119Z",
-      "updatedAt": "2026-12-10T21:38:25.133Z"
-    }
-  },
+  "lastRunAt": "2026-12-11T06:04:34.409Z",
+  "lastRunDay": "2026-12-11",
+  "active": {},
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002509",
+        "advertiseId": "100002522",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-09-346829",
+        "adName": "SD24-combined-steinsberg-2026-12-11-f301bc",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3e91a0ac4a884f93a4cfa2870bacacba.mp4",
-        "hash": "3468299114ac0627",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/e032728d29d5471b93e8d079a54ef158.mp4",
+        "hash": "f301bc795e3cc08c",
         "segments": [
           "karamalz",
           "live",
           "deals",
           "sale"
         ],
-        "verifiedDeals": [
-          {
-            "rtuNumber": "7680800",
-            "lane": "4",
-            "name": "Chio Popcorn Sweet & Salty",
-            "old": 2.5,
-            "new": 0.75,
-            "pct": 70,
-            "until": "2026-12-10",
-            "lanes": [
-              "7680800:4"
-            ]
-          }
-        ],
+        "verifiedDeals": [],
         "verifiedSale": [
           {
             "rtuNumber": "7680783",
@@ -114,34 +74,21 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-10T21:38:25.704Z"
+        "updatedAt": "2026-12-11T06:05:36.782Z"
       },
       "schiesheim": {
-        "advertiseId": "100002512",
+        "advertiseId": "100002523",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-09-bef977",
+        "adName": "SD24-combined-schiesheim-2026-12-11-8df5ba",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f36ade58ae06473fa5dcaa6b2464dbbf.mp4",
-        "hash": "bef97743b0c09abf",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/cee6b4a867e74668874d45df49adc43c.mp4",
+        "hash": "8df5ba3040a2ce83",
         "segments": [
           "live",
           "deals",
           "sale"
         ],
-        "verifiedDeals": [
-          {
-            "rtuNumber": "7680787",
-            "lane": "14",
-            "name": "Chio Popcorn Sweet & Salty",
-            "old": 2.5,
-            "new": 0.75,
-            "pct": 70,
-            "until": "2026-12-10",
-            "lanes": [
-              "7680787:14"
-            ]
-          }
-        ],
+        "verifiedDeals": [],
         "verifiedSale": [
           {
             "rtuNumber": "7680787",
@@ -180,13 +127,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-10T21:38:26.234Z"
+        "updatedAt": "2026-12-11T06:06:01.793Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-12-10",
-  "lastMorningRunDay": "2026-12-10",
+  "lastMorningRunDay": "2026-12-11",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -207,7 +154,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-10T21:38:25.133Z",
+      "updatedAt": "2026-12-11T06:04:34.409Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -230,7 +177,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-10T21:38:25.133Z"
+      "updatedAt": "2026-12-11T06:04:33.970Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -251,7 +198,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-10T21:38:25.133Z"
+      "updatedAt": "2026-12-11T06:04:33.970Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -272,7 +219,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-10T21:38:25.133Z"
+      "updatedAt": "2026-12-11T06:04:34.409Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -293,7 +240,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-10T21:38:25.133Z"
+      "updatedAt": "2026-12-11T06:04:34.409Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",

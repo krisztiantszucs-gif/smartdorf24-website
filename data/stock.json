@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-10T21:12:47.957Z",
+  "updatedAt": "2026-12-11T06:06:03.935Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-10T21:12:47.957Z",
+          "fetchedAt": "2026-12-11T06:06:03.935Z",
           "items": [
             {
               "lane": "1",
@@ -108,10 +108,10 @@
               "level": 2,
               "name": "Chio Popcorn Sweet & Salty",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/838d0a6982cb4d38adf12a68da118dbd.png",
-              "price": 0.75,
+              "price": 2.5,
               "stock": 1,
               "capacity": 3,
-              "expired": false
+              "expired": true
             },
             {
               "lane": "15",
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-10T21:12:47.957Z",
+          "fetchedAt": "2026-12-11T06:06:03.935Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-10T21:12:47.957Z",
+          "fetchedAt": "2026-12-11T06:06:03.935Z",
           "items": [
             {
               "lane": "1",
@@ -924,10 +924,10 @@
               "level": 1,
               "name": "Chio Popcorn Sweet & Salty",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/838d0a6982cb4d38adf12a68da118dbd.png",
-              "price": 0.75,
+              "price": 2.5,
               "stock": 1,
               "capacity": 3,
-              "expired": false
+              "expired": true
             },
             {
               "lane": "5",
@@ -1299,7 +1299,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-10T21:12:47.957Z",
+          "fetchedAt": "2026-12-11T06:06:03.935Z",
           "items": [
             {
               "lane": "2",
