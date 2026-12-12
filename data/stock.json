@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-12T13:39:30.513Z",
+  "updatedAt": "2026-12-12T14:09:01.893Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-12T13:39:30.513Z",
+          "fetchedAt": "2026-12-12T14:09:01.893Z",
           "items": [
             {
               "lane": "1",
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-12T13:39:30.513Z",
+          "fetchedAt": "2026-12-12T14:09:01.893Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-12T13:39:30.513Z",
+          "fetchedAt": "2026-12-12T14:09:01.893Z",
           "items": [
             {
               "lane": "1",
@@ -1299,7 +1299,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-12T13:39:30.513Z",
+          "fetchedAt": "2026-12-12T14:09:01.893Z",
           "items": [
             {
               "lane": "2",
@@ -1337,7 +1337,7 @@
               "name": "Oreo Wafer Roll Vanilla 54g",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/45bdb2b506aa4e4f817a1fa69632e23b.jpeg",
               "price": 3,
-              "stock": 2,
+              "stock": 1,
               "capacity": 10,
               "expired": false
             },
@@ -1617,7 +1617,7 @@
               "name": "Monster Juiced Mango Loco Energy",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/65cd22d69f0e4a419dab481a4b959826.png",
               "price": 2.2,
-              "stock": 3,
+              "stock": 2,
               "capacity": 3,
               "expired": false
             },
@@ -1637,7 +1637,7 @@
               "name": "Monster Energy 0.5l inkl. pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/0403c0edf3dd4878bdafd78e709b474b.png",
               "price": 2.2,
-              "stock": 1,
+              "stock": 0,
               "capacity": 3,
               "expired": false
             },
