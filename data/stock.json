@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-13T15:43:20.245Z",
+  "updatedAt": "2026-12-13T16:10:40.757Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T15:43:20.245Z",
+          "fetchedAt": "2026-12-13T16:10:40.757Z",
           "items": [
             {
               "lane": "1",
@@ -179,7 +179,7 @@
               "name": "Capri-Sun Mystic Dragon",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/51b41b5d91cb4df480eaacc429084388.png",
               "price": 1,
-              "stock": 4,
+              "stock": 3,
               "capacity": 10,
               "expired": false
             },
@@ -379,7 +379,7 @@
               "name": "Powerade Wild Cherry 0,5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/c58850aa0ecf40d9a3c1fbd61c2c2ed7.jpeg",
               "price": 2.2,
-              "stock": 3,
+              "stock": 2,
               "capacity": 5,
               "expired": false
             },
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T15:43:20.245Z",
+          "fetchedAt": "2026-12-13T16:10:40.757Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T15:43:20.245Z",
+          "fetchedAt": "2026-12-13T16:10:40.757Z",
           "items": [
             {
               "lane": "1",
@@ -1299,7 +1299,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T15:43:20.245Z",
+          "fetchedAt": "2026-12-13T16:10:40.757Z",
           "items": [
             {
               "lane": "2",
