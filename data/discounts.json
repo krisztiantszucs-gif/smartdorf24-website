@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-13T19:39:19.841Z",
+  "lastRunAt": "2026-12-13T20:37:44.390Z",
   "lastRunDay": "2026-12-13",
   "active": {
     "7680787:22": {
@@ -14,7 +14,7 @@
       "percent": 20,
       "effDate": "2026-12-17",
       "startedAt": "2026-12-13T06:05:30.940Z",
-      "updatedAt": "2026-12-13T19:39:19.841Z"
+      "updatedAt": "2026-12-13T20:37:44.389Z"
     }
   },
   "permanentAds": {
@@ -88,7 +88,7 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-13T19:39:20.694Z"
+        "updatedAt": "2026-12-13T20:37:45.307Z"
       },
       "schiesheim": {
         "advertiseId": "100002559",
@@ -154,7 +154,7 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-13T19:39:21.533Z"
+        "updatedAt": "2026-12-13T20:37:46.159Z"
       }
     }
   },
@@ -181,7 +181,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-13T19:39:19.841Z",
+      "updatedAt": "2026-12-13T20:37:44.390Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -204,7 +204,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-13T19:39:19.841Z"
+      "updatedAt": "2026-12-13T20:37:44.389Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -225,7 +225,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-13T19:39:19.841Z"
+      "updatedAt": "2026-12-13T20:37:44.389Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -246,7 +246,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-13T19:39:19.841Z"
+      "updatedAt": "2026-12-13T20:37:44.390Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -267,7 +267,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-13T19:39:19.841Z"
+      "updatedAt": "2026-12-13T20:37:44.390Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",
