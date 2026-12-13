@@ -1,8 +1,22 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-12T21:17:03.287Z",
-  "lastRunDay": "2026-12-12",
-  "active": {},
+  "lastRunAt": "2026-12-13T06:05:30.940Z",
+  "lastRunDay": "2026-12-13",
+  "active": {
+    "7680787:22": {
+      "rtuNumber": "7680787",
+      "lane": "22",
+      "name": "Milram Moin Kakao Drink 0,3% 0,5l",
+      "originalPrice": 1.1,
+      "originalCostPrice": 0.65,
+      "discountPrice": 0.9,
+      "discountCostPrice": 0.65,
+      "percent": 20,
+      "effDate": "2026-12-17",
+      "startedAt": "2026-12-13T06:05:30.940Z",
+      "updatedAt": "2026-12-13T06:05:30.940Z"
+    }
+  },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
@@ -74,21 +88,34 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-12T21:17:04.077Z"
+        "updatedAt": "2026-12-13T06:05:31.802Z"
       },
       "schiesheim": {
-        "advertiseId": "100002523",
+        "advertiseId": "100002559",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-11-8df5ba",
+        "adName": "SD24-combined-schiesheim-2026-12-13-04c2f7",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/cee6b4a867e74668874d45df49adc43c.mp4",
-        "hash": "8df5ba3040a2ce83",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7381ed06f9eb49e8947254a10f8ba71b.mp4",
+        "hash": "04c2f7393e10068d",
         "segments": [
           "live",
           "deals",
           "sale"
         ],
-        "verifiedDeals": [],
+        "verifiedDeals": [
+          {
+            "rtuNumber": "7680787",
+            "lane": "22",
+            "name": "Milram Moin Kakao Drink 0,3% 0,5l",
+            "old": 1.1,
+            "new": 0.9,
+            "pct": 20,
+            "until": "2026-12-17",
+            "lanes": [
+              "7680787:22"
+            ]
+          }
+        ],
         "verifiedSale": [
           {
             "rtuNumber": "7680787",
@@ -127,13 +154,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-12T21:17:04.865Z"
+        "updatedAt": "2026-12-13T06:06:04.349Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-12-12",
-  "lastMorningRunDay": "2026-12-12",
+  "lastMorningRunDay": "2026-12-13",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -154,7 +181,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-12T21:17:03.287Z",
+      "updatedAt": "2026-12-13T06:05:30.940Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -177,7 +204,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-12T21:17:03.287Z"
+      "updatedAt": "2026-12-13T06:05:30.940Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -198,7 +225,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-12T21:17:03.287Z"
+      "updatedAt": "2026-12-13T06:05:30.940Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -219,7 +246,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-12T21:17:03.287Z"
+      "updatedAt": "2026-12-13T06:05:30.940Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -240,7 +267,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-12T21:17:03.287Z"
+      "updatedAt": "2026-12-13T06:05:30.940Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",

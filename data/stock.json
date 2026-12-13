@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-13T05:56:16.466Z",
+  "updatedAt": "2026-12-13T06:06:06.661Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T05:56:16.466Z",
+          "fetchedAt": "2026-12-13T06:06:06.661Z",
           "items": [
             {
               "lane": "1",
@@ -138,7 +138,7 @@
               "level": 3,
               "name": "Milram Moin Kakao Drink 0,3% 0,5l",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8fc9b87fc28549a4bdcb810307a395ee.jpeg",
-              "price": 1.1,
+              "price": 0.9,
               "stock": 5,
               "capacity": 5,
               "expired": false
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T05:56:16.466Z",
+          "fetchedAt": "2026-12-13T06:06:06.661Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T05:56:16.466Z",
+          "fetchedAt": "2026-12-13T06:06:06.661Z",
           "items": [
             {
               "lane": "1",
@@ -1299,7 +1299,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T05:56:16.466Z",
+          "fetchedAt": "2026-12-13T06:06:06.661Z",
           "items": [
             {
               "lane": "2",
