@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-13T17:43:02.970Z",
+  "updatedAt": "2026-12-13T18:12:26.245Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T17:43:02.970Z",
+          "fetchedAt": "2026-12-13T18:12:26.245Z",
           "items": [
             {
               "lane": "1",
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T17:43:02.970Z",
+          "fetchedAt": "2026-12-13T18:12:26.245Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T17:43:02.970Z",
+          "fetchedAt": "2026-12-13T18:12:26.245Z",
           "items": [
             {
               "lane": "1",
@@ -1215,7 +1215,7 @@
               "name": "Coca-Cola Zero Koffein",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f82151be270643b8bad735ff80fc8ada.png",
               "price": 1.7,
-              "stock": 3,
+              "stock": 2,
               "capacity": 10,
               "expired": false
             },
@@ -1299,7 +1299,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T17:43:02.970Z",
+          "fetchedAt": "2026-12-13T18:12:26.245Z",
           "items": [
             {
               "lane": "2",
