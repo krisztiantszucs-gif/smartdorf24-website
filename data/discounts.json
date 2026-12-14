@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-14T17:12:03.766Z",
-  "lastRunDay": "2026-12-14",
+  "lastRunAt": "2026-12-14T23:55:13.771Z",
+  "lastRunDay": "2026-12-15",
   "active": {
     "7680787:22": {
       "rtuNumber": "7680787",
@@ -9,12 +9,12 @@
       "name": "Milram Moin Kakao Drink 0,3% 0,5l",
       "originalPrice": 1.1,
       "originalCostPrice": 0.65,
-      "discountPrice": 0.9,
-      "discountCostPrice": 0.65,
-      "percent": 20,
+      "discountPrice": 0.55,
+      "discountCostPrice": 0.55,
+      "percent": 50,
       "effDate": "2026-12-17",
       "startedAt": "2026-12-13T06:05:30.940Z",
-      "updatedAt": "2026-12-14T17:12:03.766Z"
+      "updatedAt": "2026-12-14T23:55:13.413Z"
     },
     "7680783:22": {
       "rtuNumber": "7680783",
@@ -27,18 +27,18 @@
       "percent": 20,
       "effDate": "2026-12-18",
       "startedAt": "2026-12-14T06:06:27.379Z",
-      "updatedAt": "2026-12-14T17:12:03.766Z"
+      "updatedAt": "2026-12-14T23:55:13.771Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002567",
+        "advertiseId": "100002572",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-14-7f143f",
+        "adName": "SD24-combined-steinsberg-2026-12-15-2bfff4",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/50c176bb4012451c830aa77feb62fb82.mp4",
-        "hash": "7f143f2cbd095254",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/dc6a6d05a68a4275aa089fc95348a7a8.mp4",
+        "hash": "2bfff4f42687b63e",
         "segments": [
           "karamalz",
           "live",
@@ -60,32 +60,6 @@
           }
         ],
         "verifiedSale": [
-          {
-            "rtuNumber": "7680783",
-            "lane": "52",
-            "name": "Vio Medium 0.5l  inkl. Pfand",
-            "old": 2,
-            "new": 1.6,
-            "pct": 20,
-            "until": "2026-12-14",
-            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3b1a495a6d2d494ea3f0297bad302516.jpeg",
-            "lanes": [
-              "7680783:52"
-            ]
-          },
-          {
-            "rtuNumber": "7680783",
-            "lane": "21",
-            "name": "Milram Moin Kakao Drink 0,3% 0,5l",
-            "old": 1.1,
-            "new": 0.9,
-            "pct": 18,
-            "until": "2026-12-14",
-            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8fc9b87fc28549a4bdcb810307a395ee.jpeg",
-            "lanes": [
-              "7680783:21"
-            ]
-          },
           {
             "rtuNumber": "7680783",
             "lane": "31",
@@ -114,15 +88,15 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-14T17:12:04.613Z"
+        "updatedAt": "2026-12-14T23:56:02.921Z"
       },
       "schiesheim": {
-        "advertiseId": "100002559",
+        "advertiseId": "100002573",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-13-04c2f7",
+        "adName": "SD24-combined-schiesheim-2026-12-15-0e0362",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7381ed06f9eb49e8947254a10f8ba71b.mp4",
-        "hash": "04c2f7393e10068d",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/ac42afec462648a6bbdb2cb7c01ef2ee.mp4",
+        "hash": "0e036214d40a3dc7",
         "segments": [
           "live",
           "deals",
@@ -134,42 +108,15 @@
             "lane": "22",
             "name": "Milram Moin Kakao Drink 0,3% 0,5l",
             "old": 1.1,
-            "new": 0.9,
-            "pct": 20,
+            "new": 0.55,
+            "pct": 50,
             "until": "2026-12-17",
             "lanes": [
               "7680787:22"
             ]
           }
         ],
-        "verifiedSale": [
-          {
-            "rtuNumber": "7680787",
-            "lane": "58",
-            "name": "Coca Cola Zero 0.5l  inkl. Pfand",
-            "old": 2.2,
-            "new": 1.75,
-            "pct": 20,
-            "until": "2026-12-14",
-            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/2dc8c497fed34b18a855ac24d0fd9164.jpeg",
-            "lanes": [
-              "7680787:58"
-            ]
-          },
-          {
-            "rtuNumber": "7680787",
-            "lane": "54",
-            "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
-            "old": 2.2,
-            "new": 1.75,
-            "pct": 20,
-            "until": "2026-12-14",
-            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/bf96aa67e92b446d8e476f07af34c392.jpeg",
-            "lanes": [
-              "7680787:54"
-            ]
-          }
-        ],
+        "verifiedSale": [],
         "karamalzPrice": null,
         "nightGroups": [
           "100000785",
@@ -180,13 +127,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-14T17:12:05.456Z"
+        "updatedAt": "2026-12-14T23:56:18.714Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-12-14",
-  "lastMorningRunDay": "2026-12-14",
+  "lastMorningRunDay": "2026-12-15",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -207,93 +154,9 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-14T17:12:03.766Z",
+      "updatedAt": "2026-12-14T23:55:13.771Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
-    },
-    "7680787:58": {
-      "rtuNumber": "7680787",
-      "lane": "58",
-      "name": "Coca Cola Zero 0.5l  inkl. Pfand",
-      "cid": "100021706",
-      "originalPrice": 2.2,
-      "originalCostPrice": 1.05,
-      "clearancePrice": 1.75,
-      "clearanceCostPrice": 1.05,
-      "percent": 20,
-      "effectivePercent": 20,
-      "costFloor": 1.3,
-      "costKnown": true,
-      "floorBlocked": false,
-      "reason": "dead",
-      "startedAt": "2026-11-30T06:09:19.342Z",
-      "endsAt": "2026-12-14",
-      "stockAtStart": 5,
-      "hideFromAd": false,
-      "updatedAt": "2026-12-14T17:12:03.766Z"
-    },
-    "7680787:54": {
-      "rtuNumber": "7680787",
-      "lane": "54",
-      "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
-      "cid": "100021798",
-      "originalPrice": 2.2,
-      "originalCostPrice": 1.05,
-      "clearancePrice": 1.75,
-      "clearanceCostPrice": 1.05,
-      "percent": 20,
-      "effectivePercent": 20,
-      "costFloor": 1.3,
-      "costKnown": true,
-      "floorBlocked": false,
-      "reason": "waste",
-      "startedAt": "2026-11-30T06:09:19.342Z",
-      "endsAt": "2026-12-14",
-      "stockAtStart": 5,
-      "hideFromAd": false,
-      "updatedAt": "2026-12-14T17:12:03.766Z"
-    },
-    "7680783:52": {
-      "rtuNumber": "7680783",
-      "lane": "52",
-      "name": "Vio Medium 0.5l  inkl. Pfand",
-      "cid": "100021792",
-      "originalPrice": 2,
-      "originalCostPrice": 0.99,
-      "clearancePrice": 1.6,
-      "clearanceCostPrice": 0.99,
-      "percent": 20,
-      "effectivePercent": 20,
-      "costFloor": 1.2,
-      "costKnown": true,
-      "floorBlocked": false,
-      "reason": "dead",
-      "startedAt": "2026-11-30T06:09:19.342Z",
-      "endsAt": "2026-12-14",
-      "stockAtStart": 5,
-      "hideFromAd": false,
-      "updatedAt": "2026-12-14T17:12:03.766Z"
-    },
-    "7680783:21": {
-      "rtuNumber": "7680783",
-      "lane": "21",
-      "name": "Milram Moin Kakao Drink 0,3% 0,5l",
-      "cid": "100021867",
-      "originalPrice": 1.1,
-      "originalCostPrice": 0.65,
-      "clearancePrice": 0.9,
-      "clearanceCostPrice": 0.65,
-      "percent": 20,
-      "effectivePercent": 18,
-      "costFloor": 0.8,
-      "costKnown": true,
-      "floorBlocked": false,
-      "reason": "dead",
-      "startedAt": "2026-11-30T06:09:19.342Z",
-      "endsAt": "2026-12-14",
-      "stockAtStart": 5,
-      "hideFromAd": false,
-      "updatedAt": "2026-12-14T17:12:03.766Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",

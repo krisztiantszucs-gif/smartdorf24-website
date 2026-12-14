@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-14T21:13:30.619Z",
+  "updatedAt": "2026-12-14T23:56:19.485Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-14T21:13:30.619Z",
+          "fetchedAt": "2026-12-14T23:56:19.485Z",
           "items": [
             {
               "lane": "1",
@@ -138,7 +138,7 @@
               "level": 3,
               "name": "Milram Moin Kakao Drink 0,3% 0,5l",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8fc9b87fc28549a4bdcb810307a395ee.jpeg",
-              "price": 0.9,
+              "price": 0.55,
               "stock": 5,
               "capacity": 5,
               "expired": false
@@ -388,7 +388,7 @@
               "level": 6,
               "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/bf96aa67e92b446d8e476f07af34c392.jpeg",
-              "price": 1.75,
+              "price": 2.2,
               "stock": 5,
               "capacity": 5,
               "expired": false
@@ -428,7 +428,7 @@
               "level": 6,
               "name": "Coca Cola Zero 0.5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/2dc8c497fed34b18a855ac24d0fd9164.jpeg",
-              "price": 1.75,
+              "price": 2.2,
               "stock": 5,
               "capacity": 5,
               "expired": false
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-14T21:13:30.619Z",
+          "fetchedAt": "2026-12-14T23:56:19.485Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-14T21:13:30.619Z",
+          "fetchedAt": "2026-12-14T23:56:19.485Z",
           "items": [
             {
               "lane": "1",
@@ -1299,7 +1299,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-14T21:13:30.619Z",
+          "fetchedAt": "2026-12-14T23:56:19.485Z",
           "items": [
             {
               "lane": "2",
@@ -1346,7 +1346,7 @@
               "level": 3,
               "name": "Milram Moin Kakao Drink 0,3% 0,5l",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8fc9b87fc28549a4bdcb810307a395ee.jpeg",
-              "price": 0.9,
+              "price": 1.1,
               "stock": 5,
               "capacity": 5,
               "expired": false
@@ -1586,7 +1586,7 @@
               "level": 6,
               "name": "Vio Medium 0.5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3b1a495a6d2d494ea3f0297bad302516.jpeg",
-              "price": 1.6,
+              "price": 2,
               "stock": 5,
               "capacity": 5,
               "expired": false
