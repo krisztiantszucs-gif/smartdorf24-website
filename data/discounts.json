@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-13T20:37:44.390Z",
-  "lastRunDay": "2026-12-13",
+  "lastRunAt": "2026-12-14T06:06:27.379Z",
+  "lastRunDay": "2026-12-14",
   "active": {
     "7680787:22": {
       "rtuNumber": "7680787",
@@ -14,25 +14,51 @@
       "percent": 20,
       "effDate": "2026-12-17",
       "startedAt": "2026-12-13T06:05:30.940Z",
-      "updatedAt": "2026-12-13T20:37:44.389Z"
+      "updatedAt": "2026-12-14T06:06:26.931Z"
+    },
+    "7680783:22": {
+      "rtuNumber": "7680783",
+      "lane": "22",
+      "name": "Vollmilch 3.5% 0.5l",
+      "originalPrice": 1.1,
+      "originalCostPrice": 0.65,
+      "discountPrice": 0.9,
+      "discountCostPrice": 0.65,
+      "percent": 20,
+      "effDate": "2026-12-18",
+      "startedAt": "2026-12-14T06:06:27.379Z",
+      "updatedAt": "2026-12-14T06:06:27.379Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002522",
+        "advertiseId": "100002567",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-11-f301bc",
+        "adName": "SD24-combined-steinsberg-2026-12-14-7f143f",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/e032728d29d5471b93e8d079a54ef158.mp4",
-        "hash": "f301bc795e3cc08c",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/50c176bb4012451c830aa77feb62fb82.mp4",
+        "hash": "7f143f2cbd095254",
         "segments": [
           "karamalz",
           "live",
           "deals",
           "sale"
         ],
-        "verifiedDeals": [],
+        "verifiedDeals": [
+          {
+            "rtuNumber": "7680783",
+            "lane": "22",
+            "name": "Vollmilch 3.5% 0.5l",
+            "old": 1.1,
+            "new": 0.9,
+            "pct": 20,
+            "until": "2026-12-18",
+            "lanes": [
+              "7680783:22"
+            ]
+          }
+        ],
         "verifiedSale": [
           {
             "rtuNumber": "7680783",
@@ -88,7 +114,7 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-13T20:37:45.307Z"
+        "updatedAt": "2026-12-14T06:07:39.300Z"
       },
       "schiesheim": {
         "advertiseId": "100002559",
@@ -154,13 +180,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-13T20:37:46.159Z"
+        "updatedAt": "2026-12-14T06:07:40.637Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-12-13",
-  "lastMorningRunDay": "2026-12-13",
+  "lastMorningRunDay": "2026-12-14",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -181,7 +207,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-13T20:37:44.390Z",
+      "updatedAt": "2026-12-14T06:06:27.379Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -204,7 +230,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-13T20:37:44.389Z"
+      "updatedAt": "2026-12-14T06:06:26.931Z"
     },
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -225,7 +251,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-13T20:37:44.389Z"
+      "updatedAt": "2026-12-14T06:06:26.931Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -246,7 +272,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-13T20:37:44.390Z"
+      "updatedAt": "2026-12-14T06:06:27.379Z"
     },
     "7680783:21": {
       "rtuNumber": "7680783",
@@ -267,7 +293,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-13T20:37:44.390Z"
+      "updatedAt": "2026-12-14T06:06:27.379Z"
     }
   },
   "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",

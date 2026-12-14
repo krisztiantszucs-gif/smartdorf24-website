@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-13T21:37:03.653Z",
+  "updatedAt": "2026-12-14T06:07:42.645Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T21:37:03.653Z",
+          "fetchedAt": "2026-12-14T06:07:42.645Z",
           "items": [
             {
               "lane": "1",
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T21:37:03.653Z",
+          "fetchedAt": "2026-12-14T06:07:42.645Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T21:37:03.653Z",
+          "fetchedAt": "2026-12-14T06:07:42.645Z",
           "items": [
             {
               "lane": "1",
@@ -1299,7 +1299,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-13T21:37:03.653Z",
+          "fetchedAt": "2026-12-14T06:07:42.645Z",
           "items": [
             {
               "lane": "2",
@@ -1356,7 +1356,7 @@
               "level": 3,
               "name": "Vollmilch 3.5% 0.5l",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/431b28fb18b54f7ba96ac98210dc7632.jpeg",
-              "price": 1.1,
+              "price": 0.9,
               "stock": 5,
               "capacity": 5,
               "expired": false
