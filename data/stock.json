@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-15T14:08:42.468Z",
+  "updatedAt": "2026-12-15T14:42:07.232Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-15T14:08:42.468Z",
+          "fetchedAt": "2026-12-15T14:42:07.232Z",
           "items": [
             {
               "lane": "1",
@@ -453,7 +453,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-15T14:08:42.468Z",
+          "fetchedAt": "2026-12-15T14:42:07.232Z",
           "items": [
             {
               "lane": "2",
@@ -887,7 +887,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-15T14:08:42.468Z",
+          "fetchedAt": "2026-12-15T14:42:07.232Z",
           "items": [
             {
               "lane": "1",
@@ -1299,7 +1299,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-15T14:08:42.468Z",
+          "fetchedAt": "2026-12-15T14:42:07.232Z",
           "items": [
             {
               "lane": "2",
@@ -1627,7 +1627,7 @@
               "name": "Monster Energy Ultra Zero Zucker",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6cf33328ba4645e8a23d723e7cb05ccd.png",
               "price": 2.2,
-              "stock": 2,
+              "stock": 1,
               "capacity": 3,
               "expired": false
             },
