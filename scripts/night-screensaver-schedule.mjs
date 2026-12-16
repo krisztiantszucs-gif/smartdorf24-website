@@ -80,7 +80,13 @@ export function computeWindows(start = startDay) {
 const okj = (r, what) => { if (r.http !== 200 || r.json.code !== 200) throw new Error(`${what}: HTTP ${r.http} code=${r.json.code} ${r.json.msg || ""}`); return r.json; };
 async function retry(fn, what, n = 3) {
   for (let i = 1; ; i++) {
-    try { return await fn(); } catch (e) { if (i >= n) throw e; console.warn(`${what} attempt ${i} failed: ${e.message}; retrying`); await new Promise((r) => setTimeout(r, 2000 * i)); }
+    try { return await fn(); } catch (e) {
+      // fatal: account/password rejection or captcha give-up. Retrying would
+      // spend the portal's lockout attempts.
+      if (e?.fatal || i >= n) throw e;
+      console.warn(`${what} attempt ${i} failed: ${e.message}; retrying`);
+      await new Promise((r) => setTimeout(r, 2000 * i));
+    }
   }
 }
 async function groups(token) {

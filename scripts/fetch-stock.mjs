@@ -12,8 +12,8 @@
  *
  * Test hooks (env): FORCE_FAIL_RTU=7680787[,..]  STOCK_OUT=/tmp/stock.json
  */
-import { createHash } from "node:crypto";
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
+import { login } from "./lib/impressiot.mjs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -91,45 +91,12 @@ const LOCATIONS = [
   },
 ];
 
-function md5(text) {
-  return createHash("md5").update(text, "utf8").digest("hex");
-}
-
-function hashCode(str) {
-  let h = 0;
-  for (let i = 0; i < str.length; i++) {
-    h = (h << 5) - h + str.charCodeAt(i);
-    h |= 0;
-  }
-  return h;
-}
-
 function absImg(url) {
   if (!url) return "";
   if (/^https?:\/\//i.test(url)) return url;
   if (url.startsWith("//")) return "https:" + url;
   if (url.startsWith("/")) return BASE + url;
   return BASE + "/" + url;
-}
-
-async function login(username, password) {
-  const passHex = /^[a-f0-9]{32}$/i.test(password) ? password.toLowerCase() : md5(password);
-  const body = {
-    username,
-    password: passHex,
-    id: hashCode("SmartDorf24-StockFetcher/1.0"),
-  };
-  const { res, json } = await fetchJson(BASE + "/auth/login", {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(body),
-  });
-  console.log(`login HTTP ${res.status} code=${json.code} msg=${json.msg || ""}`);
-  if (!res.ok || json.code !== 200 || !json.data?.token) {
-    throw new Error(`Login failed (HTTP ${res.status}): ${json.msg || res.statusText}`);
-  }
-  // ImpressIoT expects the raw JWT in Authorization — NOT "Bearer <jwt>".
-  return String(json.data.token);
 }
 
 async function fetchMachine(auth, rtuNumber) {
@@ -276,7 +243,9 @@ async function main() {
   }
 
   console.log("Logging in to ImpressIoT…");
-  const auth = await withRetry("login", () => login(username, password));
+  // login() already refreshes a rejected captcha. Do not retry it here:
+  // a wrong password counts toward the portal's 30-minute lockout.
+  const auth = await login(username, password);
   console.log("Logged in. Fetching machines…");
 
   const prev = existsSync(OUT) ? readFileSync(OUT, "utf8") : "";

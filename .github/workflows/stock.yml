@@ -25,6 +25,15 @@ jobs:
         with:
           node-version: "20"
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements-captcha.txt
+
+      - name: Install captcha OCR
+        run: python3 -m pip install --disable-pip-version-check -r scripts/requirements-captcha.txt
+
       - name: Fetch stock from ImpressIoT
         env:
           IMPRESSIOT_USERNAME: ${{ secrets.IMPRESSIOT_USERNAME }}
