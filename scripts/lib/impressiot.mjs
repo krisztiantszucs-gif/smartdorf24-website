@@ -1,6 +1,18 @@
 import { createHash } from "node:crypto";
+import { spawn } from "node:child_process";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 
 export const BASE = "https://usa.impressiot.com";
+
+const OCR_SCRIPT = join(dirname(fileURLToPath(import.meta.url)), "captcha_ocr.py");
+// How many images to read before giving up on a batch, and how many
+// captcha submissions to make. A wrong captcha does not count toward the
+// portal's password lockout; an account/password rejection does, so that
+// path is not retried.
+const CAPTCHA_BATCH = 4;
+const CAPTCHA_POSTS = 3;
+const MAX_CAPTCHA_BATCHES = 4;
 
 export const MACHINES = [
   { rtuNumber: "7680787", serial: "SN20251212D7680787usa", locationId: "schiesheim", name: { de: "Schiesheim Rechts", en: "Schiesheim Right" } },
@@ -13,33 +25,136 @@ export function md5(text) {
   return createHash("md5").update(text, "utf8").digest("hex");
 }
 
-export function hashCode(str) {
-  let h = 0;
-  for (let i = 0; i < str.length; i++) {
-    h = (h << 5) - h + str.charCodeAt(i);
-    h |= 0;
-  }
-  return h;
+function portalDeviceId() {
+  // Same shape as the web client's getUUID(): hex with '*' separators.
+  const hex = "0123456789abcdef";
+  const chars = Array.from({ length: 36 }, () => hex[Math.floor(Math.random() * 16)]);
+  chars[14] = "4";
+  chars[19] = "8";
+  chars[8] = chars[13] = chars[18] = chars[23] = "*";
+  return chars.join("");
 }
 
-export async function login(username, password) {
-  const passHex = /^[a-f0-9]{32}$/i.test(password) ? password.toLowerCase() : md5(password);
-  const body = {
-    username,
-    password: passHex,
-    id: hashCode("SmartDorf24-StockFetcher/1.0"),
-  };
-  const res = await fetch(BASE + "/auth/login", {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(body),
+async function loginChallenge(deviceId) {
+  const url = `${BASE}/auth/loginChallenge?deviceId=${encodeURIComponent(deviceId)}`;
+  const res = await fetch(url, {
+    headers: { Accept: "application/json" },
+    signal: AbortSignal.timeout(20000),
   });
   const json = await res.json().catch(() => ({}));
-  console.log(`login HTTP ${res.status} code=${json.code} msg=${json.msg || ""}`);
-  if (!res.ok || json.code !== 200 || !json.data?.token) {
-    throw new Error(`Login failed (HTTP ${res.status}): ${json.msg || res.statusText}`);
+  const data = json.data || {};
+  const image = String(data.captchaImage || "");
+  const b64 = image.includes(",") ? image.split(",").pop() : image;
+  if (!res.ok || json.code !== 200 || !data.challengeId || !b64) {
+    throw new Error(`loginChallenge failed (HTTP ${res.status} code=${json.code}): ${json.msg || res.statusText}`);
   }
-  return String(json.data.token);
+  return { deviceId, challengeId: String(data.challengeId), image: Buffer.from(b64, "base64") };
+}
+
+function ocrCaptchas(images) {
+  const python = process.env.IMPRESSIOT_PYTHON || "python3";
+  return new Promise((resolve, reject) => {
+    const child = spawn(python, [OCR_SCRIPT], { stdio: ["pipe", "pipe", "pipe"] });
+    const out = [];
+    const err = [];
+    child.stdout.on("data", (d) => out.push(d));
+    child.stderr.on("data", (d) => err.push(d));
+    child.on("error", (e) => reject(new Error(`captcha OCR failed to start (${python}): ${e.message}`)));
+    child.stdin.on("error", () => {});
+    child.on("close", (code) => {
+      const stderr = Buffer.concat(err).toString("utf8").trim();
+      const stdout = Buffer.concat(out).toString("utf8");
+      if (code !== 0) {
+        reject(new Error(`captcha OCR exited ${code}: ${stderr || stdout.slice(0, 400)}`));
+        return;
+      }
+      const lines = stdout.split("\n").map((l) => l.trim()).filter((l) => l.startsWith("{"));
+      try {
+        const rows = lines.map((l) => JSON.parse(l));
+        if (rows.length !== images.length) {
+          reject(new Error(`captcha OCR returned ${rows.length} results for ${images.length} images`));
+          return;
+        }
+        resolve(rows);
+      } catch (e) {
+        reject(new Error(`captcha OCR returned invalid JSON: ${e.message}`));
+      }
+    });
+    for (const img of images) child.stdin.write(img.toString("base64") + "\n");
+    child.stdin.end();
+  });
+}
+
+// Portal check is case-insensitive. Submit only when both models agree,
+// so a single misread is not posted.
+function agreedCaptcha(row) {
+  const old = String(row?.old || "").trim();
+  const beta = String(row?.beta || "").trim();
+  if (!/^[A-Za-z0-9]{3,6}$/.test(old) || !/^[A-Za-z0-9]{3,6}$/.test(beta)) return "";
+  if (old.toLowerCase() !== beta.toLowerCase()) return "";
+  return beta;
+}
+
+function isCaptchaReject(msg) {
+  return /verification code|验证码/i.test(String(msg || ""));
+}
+
+function loginRejected(message) {
+  const err = new Error(message);
+  err.fatal = true;
+  return err;
+}
+
+/**
+ * Log in the way the current web portal does (xpmweb_new, Dec 2026).
+ * POST /auth/login now answers code=-1 "请更新软件" for every client.
+ * The page loads GET /auth/loginChallenge, then POST /auth/access with
+ * {challengeId, captchaCode, deviceId, username, password: md5}.
+ */
+export async function login(username, password) {
+  const passHex = /^[a-f0-9]{32}$/i.test(password) ? password.toLowerCase() : md5(password);
+  let posts = 0;
+  let batches = 0;
+  while (posts < CAPTCHA_POSTS && batches < MAX_CAPTCHA_BATCHES) {
+    batches += 1;
+    const challenges = [];
+    for (let i = 0; i < CAPTCHA_BATCH; i++) challenges.push(await loginChallenge(portalDeviceId()));
+    const reads = await ocrCaptchas(challenges.map((c) => c.image));
+    let pick = null;
+    for (let i = 0; i < challenges.length; i++) {
+      const code = agreedCaptcha(reads[i]);
+      if (code) {
+        pick = { ...challenges[i], code };
+        break;
+      }
+    }
+    if (!pick) {
+      console.log("captcha OCR models disagreed; fetching a new batch");
+      continue;
+    }
+    const res = await fetch(BASE + "/auth/access", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
+        challengeId: pick.challengeId,
+        captchaCode: pick.code,
+        deviceId: pick.deviceId,
+        username,
+        password: passHex,
+      }),
+      signal: AbortSignal.timeout(20000),
+    });
+    const json = await res.json().catch(() => ({}));
+    console.log(`login HTTP ${res.status} code=${json.code} msg=${json.msg || ""}`);
+    if (res.ok && json.code === 200 && json.data?.token) return String(json.data.token);
+    if (isCaptchaReject(json.msg)) {
+      posts += 1;
+      console.log(`captcha rejected (${posts}/${CAPTCHA_POSTS})`);
+      continue;
+    }
+    throw loginRejected(`Login failed (HTTP ${res.status}): ${json.msg || res.statusText}`);
+  }
+  throw loginRejected("Login failed: image captcha was not accepted");
 }
 
 export async function api(token, method, path, { body, params, formData } = {}) {
