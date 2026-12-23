@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-23T06:41:51.912Z",
+  "updatedAt": "2026-12-23T07:04:45.448Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-23T06:41:51.912Z",
+          "fetchedAt": "2026-12-23T07:04:45.448Z",
           "items": [
             {
               "lane": "1",
@@ -329,7 +329,7 @@
               "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7bc904bb2cfd4f06acba2b827b3eba2a.jpeg",
               "price": 2,
-              "stock": 1,
+              "stock": 0,
               "capacity": 5,
               "expired": false
             },
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-23T06:41:51.912Z",
+          "fetchedAt": "2026-12-23T07:04:45.448Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-23T06:41:51.912Z",
+          "fetchedAt": "2026-12-23T07:04:45.448Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-23T06:41:51.912Z",
+          "fetchedAt": "2026-12-23T07:04:45.448Z",
           "items": [
             {
               "lane": "2",
