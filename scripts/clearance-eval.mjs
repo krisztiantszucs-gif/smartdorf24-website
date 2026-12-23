@@ -12,7 +12,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
 import {
-  MACHINES, login, api, fetchReplenish, berlinToday, addDaysYmd, laneKey, tierPrice,
+  MACHINES, login, api, apiError, fetchReplenish, berlinToday, addDaysYmd, laneKey, tierPrice,
 } from "./lib/impressiot.mjs";
 import {
   APPROVED_SEED, CLEARANCE_DAYS, OFFLINE_RTUS, seedClearance, makeClearanceEntry,
@@ -55,14 +55,17 @@ async function pullOrders(token, daysBack = 120) {
     ownedUserId: "", rtuNumber: "", name: "", realName: "", transactionId: "",
     orderState: null, buyType: null, recommendCode: "", phone: "", cargoNumber: "",
     commodityName: "", mainTradeNo: "", plat: "", prizeState: null,
-    startDate: s, endDate: e, startDate1: new Date(s).getTime(), endDate1: new Date(e).getTime(),
+    // Same yyyy/MM/dd HH:mm:ss strings as startDate/endDate and replenishHistory.
+    // Epoch milliseconds are rejected; the portal date pickers send this string form.
+    startDate: s, endDate: e, startDate1: s, endDate1: e,
     pageSize: 200,
   };
   const all = [];
   let page = 1, total = Infinity;
   while (all.length < total && page < 60) {
-    const { http, json } = await api(token, "POST", "/order/page", { body: { ...base, page } });
-    if (http !== 200 || json.code !== 200) throw new Error(`order/page: ${json.msg}`);
+    const { http, json, text } = await api(token, "POST", "/order/page", { body: { ...base, page } });
+    if (http !== 200 || json.code !== 200) throw new Error(apiError("order/page", http, json, text));
+    if (json.data?.total == null) throw new Error(apiError("order/page", http, json, text));
     total = json.data.total;
     all.push(...(json.data.list || []));
     page++;
@@ -78,8 +81,9 @@ async function pullReplenishHistory(token) {
   const all = [];
   let page = 1, total = Infinity;
   while (all.length < total && page < 100) {
-    const { http, json } = await api(token, "POST", "/replenishHistory/page", { body: { ...base, page } });
-    if (http !== 200 || json.code !== 200) throw new Error(`replenishHistory: ${json.msg}`);
+    const { http, json, text } = await api(token, "POST", "/replenishHistory/page", { body: { ...base, page } });
+    if (http !== 200 || json.code !== 200) throw new Error(apiError("replenishHistory", http, json, text));
+    if (json.data?.total == null) throw new Error(apiError("replenishHistory", http, json, text));
     total = json.data.total;
     all.push(...(json.data.list || []));
     page++;

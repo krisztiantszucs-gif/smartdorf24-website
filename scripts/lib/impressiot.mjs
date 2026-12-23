@@ -172,8 +172,17 @@ export async function api(token, method, path, { body, params, formData } = {}) 
     opts.body = JSON.stringify(body);
   }
   const res = await fetch(url, opts);
-  const json = await res.json().catch(() => ({}));
-  return { http: res.status, json };
+  const text = await res.text();
+  let json = {};
+  try { json = JSON.parse(text); } catch {}
+  return { http: res.status, json, text };
+}
+
+/** Error text that keeps the API body when `msg` is missing (non-JSON or a foreign error shape). */
+export function apiError(label, http, json, text) {
+  const raw = String(text || "").trim() || JSON.stringify(json ?? {});
+  const clipped = raw.length > 800 ? raw.slice(0, 800) + "…" : raw;
+  return `${label}: HTTP ${http} code=${json?.code} msg=${json?.msg ?? ""} response=${clipped}`;
 }
 
 export async function fetchReplenish(token, rtuNumber) {
