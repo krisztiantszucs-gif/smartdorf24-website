@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-15T21:07:55.330Z",
+  "updatedAt": "2026-12-23T06:07:51.240Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-15T21:07:55.330Z",
+          "fetchedAt": "2026-12-23T06:07:51.240Z",
           "items": [
             {
               "lane": "1",
@@ -141,17 +141,7 @@
               "price": 0.55,
               "stock": 5,
               "capacity": 5,
-              "expired": false
-            },
-            {
-              "lane": "23",
-              "level": 3,
-              "name": "Vollmilch 3.5% 0.5l",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/431b28fb18b54f7ba96ac98210dc7632.jpeg",
-              "price": 1,
-              "stock": 5,
-              "capacity": 10,
-              "expired": false
+              "expired": true
             },
             {
               "lane": "24",
@@ -159,7 +149,7 @@
               "name": "MrBeast Beef Jerky Original",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/5bcdf3ec37c94f218c917fb7dd6ff76b.png",
               "price": 2.5,
-              "stock": 4,
+              "stock": 3,
               "capacity": 10,
               "expired": false
             },
@@ -199,7 +189,7 @@
               "name": "Nutella Go",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8a2713cdee2247cabb40c19263fec7f2.png",
               "price": 1.9,
-              "stock": 3,
+              "stock": 2,
               "capacity": 5,
               "expired": false
             },
@@ -453,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-15T21:07:55.330Z",
+          "fetchedAt": "2026-12-23T06:07:51.240Z",
           "items": [
             {
               "lane": "2",
@@ -561,7 +551,7 @@
               "name": "Patisserie Apple Cakes",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/797d5c3d51e24263921077e070203df4.png",
               "price": 3,
-              "stock": 3,
+              "stock": 2,
               "capacity": 5,
               "expired": false
             },
@@ -711,7 +701,7 @@
               "name": "Red Bull The Glacier Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6d1da4a715be4fad885bdbfd39ff4936.png",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -887,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-15T21:07:55.330Z",
+          "fetchedAt": "2026-12-23T06:07:51.240Z",
           "items": [
             {
               "lane": "1",
@@ -905,29 +895,29 @@
               "name": "Pringles",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f2c516dff2bd4467bb8a1975fb2cf02a.jpeg",
               "price": 1.6,
-              "stock": 3,
+              "stock": 1,
               "capacity": 3,
               "expired": false
             },
             {
               "lane": "3",
               "level": 1,
-              "name": "Milka Choco Brownie",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/0adb6850db1743a882b51ba63a028d16.png",
-              "price": 3,
+              "name": "Toffifee",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/47d94ef1a6c24bbd88836109ef994731.png",
+              "price": 2.5,
               "stock": 1,
-              "capacity": 3,
+              "capacity": 5,
               "expired": false
             },
             {
               "lane": "4",
               "level": 1,
-              "name": "Chio Popcorn Sweet & Salty",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/838d0a6982cb4d38adf12a68da118dbd.png",
-              "price": 2.5,
+              "name": "Mini Herzen Sterne Brezeln Zartbitter",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3b7056130fe243f191c00c33f3ad0106.png",
+              "price": 3.2,
               "stock": 1,
               "capacity": 3,
-              "expired": true
+              "expired": false
             },
             {
               "lane": "5",
@@ -942,20 +932,20 @@
             {
               "lane": "11",
               "level": 2,
-              "name": "Mini Herzen Sterne Brezeln Zartbitter",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3b7056130fe243f191c00c33f3ad0106.png",
-              "price": 3.7,
-              "stock": 2,
+              "name": "Milka Choco Brownie",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/0adb6850db1743a882b51ba63a028d16.png",
+              "price": 3,
+              "stock": 1,
               "capacity": 3,
               "expired": false
             },
             {
               "lane": "12",
               "level": 2,
-              "name": "Toffifee",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/47d94ef1a6c24bbd88836109ef994731.png",
-              "price": 2.5,
-              "stock": 1,
+              "name": "Milka White Choco Mini Stars",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6f26d615d0be40e0887483ba290c31ba.png",
+              "price": 3,
+              "stock": 2,
               "capacity": 5,
               "expired": false
             },
@@ -965,6 +955,16 @@
               "name": "Milka Choc & Choc",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f4a5470ee38d4bfa9b29ed262140d7b0.png",
               "price": 3.2,
+              "stock": 1,
+              "capacity": 5,
+              "expired": false
+            },
+            {
+              "lane": "14",
+              "level": 2,
+              "name": "Milka Sensations Cookies",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7d29fa3d86e242629a04df86d40a725e.png",
+              "price": 3,
               "stock": 2,
               "capacity": 5,
               "expired": false
@@ -985,7 +985,7 @@
               "name": "Runde Braune Lebkuchen Zartbitter",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/149cb2bb930341eba74508aacfd43b32.png",
               "price": 3,
-              "stock": 3,
+              "stock": 2,
               "capacity": 3,
               "expired": false
             },
@@ -995,7 +995,7 @@
               "name": "MrBeast Beef Jerky Original",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/5bcdf3ec37c94f218c917fb7dd6ff76b.png",
               "price": 2.5,
-              "stock": 1,
+              "stock": 0,
               "capacity": 10,
               "expired": false
             },
@@ -1075,7 +1075,7 @@
               "name": "Huober Minis",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f4aa0d77b8fd40f397c5efc8a2fb9229.png",
               "price": 1,
-              "stock": 4,
+              "stock": 2,
               "capacity": 5,
               "expired": false
             },
@@ -1085,7 +1085,7 @@
               "name": "Mikado Keks-Sticks Milchschokolade 75g",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/ed7b5378c2cf49fd89f1a9e547c0fbff.jpeg",
               "price": 2.4,
-              "stock": 4,
+              "stock": 3,
               "capacity": 10,
               "expired": false
             },
@@ -1115,7 +1115,7 @@
               "name": "Haribo Pasta Penne",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/fc3826465a294e76b32bce15829942ae.jpeg",
               "price": 2.1,
-              "stock": 2,
+              "stock": 0,
               "capacity": 5,
               "expired": false
             },
@@ -1125,7 +1125,7 @@
               "name": "Milka Tuc",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/9f88c5fa7ec044c8ab92300767c9608b.png",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 10,
               "expired": false
             },
@@ -1135,7 +1135,7 @@
               "name": "Milka Weiße Schokolade",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8730ca21a06e4d30a23705e419b12cca.png",
               "price": 2.2,
-              "stock": 4,
+              "stock": 2,
               "capacity": 10,
               "expired": false
             },
@@ -1144,7 +1144,7 @@
               "level": 5,
               "name": "Milka Lotus Biscoff",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/afc755173217466db71d334cde371200.png",
-              "price": 2.2,
+              "price": 1.8,
               "stock": 10,
               "capacity": 10,
               "expired": false
@@ -1165,7 +1165,7 @@
               "name": "Nutella Go",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8a2713cdee2247cabb40c19263fec7f2.png",
               "price": 1.9,
-              "stock": 3,
+              "stock": 2,
               "capacity": 5,
               "expired": false
             },
@@ -1177,6 +1177,16 @@
               "price": 2.5,
               "stock": 4,
               "capacity": 5,
+              "expired": false
+            },
+            {
+              "lane": "47",
+              "level": 5,
+              "name": "Ültje Erdnüsse, geröstet und gesalzen",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/119a07410be244859196a501e09d45b1.jpeg",
+              "price": 2.7,
+              "stock": 5,
+              "capacity": 10,
               "expired": false
             },
             {
@@ -1195,7 +1205,7 @@
               "name": "Nestle Lion",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/ff6d807696574fe1934323de18cceaaa.jpg",
               "price": 0.8,
-              "stock": 3,
+              "stock": 5,
               "capacity": 5,
               "expired": false
             },
@@ -1216,17 +1226,17 @@
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f82151be270643b8bad735ff80fc8ada.png",
               "price": 1.7,
               "stock": 2,
-              "capacity": 10,
+              "capacity": 5,
               "expired": false
             },
             {
               "lane": "53",
               "level": 6,
-              "name": "Gösser Natur Radler",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/db9f95f083b44270aed3a21e1c2cd532.png",
-              "price": 1.8,
-              "stock": 3,
-              "capacity": 5,
+              "name": "Monster Original Zero",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8ea5d34881ed42a0b0cf9055a3f85db9.png",
+              "price": 2.2,
+              "stock": 0,
+              "capacity": 3,
               "expired": false
             },
             {
@@ -1255,7 +1265,7 @@
               "name": "Skittles",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/9440e493398c42ac8c7e82aef9ac1a0d.jpeg",
               "price": 2.3,
-              "stock": 1,
+              "stock": 0,
               "capacity": 5,
               "expired": false
             },
@@ -1265,7 +1275,7 @@
               "name": "Reese's Pieces",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8d72ff0b3e214ba5b2a36d2551c60677.png",
               "price": 2.1,
-              "stock": 5,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
@@ -1299,14 +1309,14 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-15T21:07:55.330Z",
+          "fetchedAt": "2026-12-23T06:07:51.240Z",
           "items": [
             {
               "lane": "2",
               "level": 1,
-              "name": "ültje Erdnüsse geröstet & gesalzen",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/4f4e5edc0cce4810834688238335093c.png",
-              "price": 3,
+              "name": "Gulaschsuppe",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/17919cce2da6414aa06467cb3300a58f.png",
+              "price": 2,
               "stock": 3,
               "capacity": 3,
               "expired": false
@@ -1314,20 +1324,20 @@
             {
               "lane": "3",
               "level": 1,
-              "name": "LEGO Minecraft The Nether Lava Battle",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/ad83eeacba7c464798f25516f2700eeb.png",
-              "price": 11.5,
-              "stock": 1,
-              "capacity": 10,
+              "name": "Tomaten-Cremesuppe 400ml",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/e0de014836814a0ea39d516676d754f1.png",
+              "price": 1.7,
+              "stock": 2,
+              "capacity": 3,
               "expired": false
             },
             {
               "lane": "11",
               "level": 2,
-              "name": "Milka White Choco Mini Stars",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6f26d615d0be40e0887483ba290c31ba.png",
-              "price": 1.5,
-              "stock": 2,
+              "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7bc904bb2cfd4f06acba2b827b3eba2a.jpeg",
+              "price": 2.7,
+              "stock": 1,
               "capacity": 5,
               "expired": false
             },
@@ -1337,8 +1347,28 @@
               "name": "Oreo Wafer Roll Vanilla 54g",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/45bdb2b506aa4e4f817a1fa69632e23b.jpeg",
               "price": 3,
+              "stock": 0,
+              "capacity": 5,
+              "expired": false
+            },
+            {
+              "lane": "13",
+              "level": 2,
+              "name": "J.D. Gross Mozart Kugeln",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6c47ad6b70a74ba99f66861175a998bd.png",
+              "price": 4,
+              "stock": 3,
+              "capacity": 3,
+              "expired": false
+            },
+            {
+              "lane": "14",
+              "level": 2,
+              "name": "Heinz Beanz",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/66d16c4fbd8d4ecaa1b0d9b2a4d8154b.png",
+              "price": 2.6,
               "stock": 1,
-              "capacity": 10,
+              "capacity": 3,
               "expired": false
             },
             {
@@ -1352,21 +1382,11 @@
               "expired": false
             },
             {
-              "lane": "22",
-              "level": 3,
-              "name": "Vollmilch 3.5% 0.5l",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/431b28fb18b54f7ba96ac98210dc7632.jpeg",
-              "price": 0.9,
-              "stock": 5,
-              "capacity": 5,
-              "expired": false
-            },
-            {
               "lane": "23",
               "level": 3,
-              "name": "J.D. Gross Mozart Kugeln",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6c47ad6b70a74ba99f66861175a998bd.png",
-              "price": 4.2,
+              "name": "Milka Schokoladenmilch Original 750ml",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/0370e78f1c88461fa26da900174519e4.png",
+              "price": 3.5,
               "stock": 3,
               "capacity": 3,
               "expired": false
@@ -1374,21 +1394,21 @@
             {
               "lane": "24",
               "level": 3,
-              "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7bc904bb2cfd4f06acba2b827b3eba2a.jpeg",
-              "price": 2.7,
-              "stock": 0,
-              "capacity": 5,
+              "name": "Starbucks Caramel Macchiato 750ml",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/4d4f27c15651463f9fe8b17efc51bc45.png",
+              "price": 5,
+              "stock": 3,
+              "capacity": 3,
               "expired": false
             },
             {
               "lane": "25",
               "level": 3,
-              "name": "Milka Schokoladen Milch",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/82cbed567b1146208d8e538e594ce1e2.jpeg",
-              "price": 2.2,
-              "stock": 2,
-              "capacity": 5,
+              "name": "Starbucks Protein Coffee Caramel",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3167156fd70a4e04b4d8eadca26e7cc8.png",
+              "price": 3.5,
+              "stock": 1,
+              "capacity": 3,
               "expired": false
             },
             {
@@ -1397,7 +1417,7 @@
               "name": "Karamalz Malzdrink Classic 0% inkl. pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/b505db28b33b4d818782ee4bce3a3d96.png",
               "price": 0.9,
-              "stock": 3,
+              "stock": 2,
               "capacity": 5,
               "expired": false
             },
@@ -1417,7 +1437,7 @@
               "name": "Red Bull Peach 250ml  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/dbc4ec1647874649a3fa390bcce36def.jpeg",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -1467,7 +1487,7 @@
               "name": "Capri-Sun Mystic Dragon",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/51b41b5d91cb4df480eaacc429084388.png",
               "price": 1,
-              "stock": 3,
+              "stock": 1,
               "capacity": 5,
               "expired": false
             },
@@ -1477,7 +1497,7 @@
               "name": "Capri-Sun Fairy Drink",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/0d19a0bd2c174af5a3fdc1f611c5efcf.png",
               "price": 1,
-              "stock": 2,
+              "stock": 1,
               "capacity": 5,
               "expired": false
             },
@@ -1497,7 +1517,7 @@
               "name": "Red Bull The Winter Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/39497939be614b6aab4d64471e61a228.png",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -1517,7 +1537,7 @@
               "name": "Red Bull The Glacier Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6d1da4a715be4fad885bdbfd39ff4936.png",
               "price": 2.2,
-              "stock": 5,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
@@ -1527,7 +1547,7 @@
               "name": "Red Bull White Edition inkl. pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/79c994b1157f4ed49c262a18545d2314.png",
               "price": 2.2,
-              "stock": 5,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
@@ -1537,7 +1557,7 @@
               "name": "Red Bull The Green Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/46b7d01c58eb4ae3950e67a50b4921ed.png",
               "price": 2.2,
-              "stock": 3,
+              "stock": 0,
               "capacity": 10,
               "expired": false
             },
@@ -1547,7 +1567,7 @@
               "name": "Red Bull The Sea Blue Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/00a159fc5bfb46d6a6a88bd635404995.png",
               "price": 2.2,
-              "stock": 4,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
@@ -1557,7 +1577,7 @@
               "name": "Coca-Cola Vanilla",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/1b8fbd8cd5054008adbe3c1d42f085e9.png",
               "price": 1.7,
-              "stock": 5,
+              "stock": 4,
               "capacity": 10,
               "expired": false
             },
@@ -1567,7 +1587,7 @@
               "name": "Coca-Cola Zero Sugar Holiday Creamy Vanilla",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f31375b43ee94a26ab31bc9185b0f250.png",
               "price": 1.7,
-              "stock": 3,
+              "stock": 2,
               "capacity": 10,
               "expired": false
             },
@@ -1607,7 +1627,7 @@
               "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/bf96aa67e92b446d8e476f07af34c392.jpeg",
               "price": 2.2,
-              "stock": 4,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
@@ -1617,7 +1637,7 @@
               "name": "Monster Juiced Mango Loco Energy",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/65cd22d69f0e4a419dab481a4b959826.png",
               "price": 2.2,
-              "stock": 2,
+              "stock": 0,
               "capacity": 3,
               "expired": false
             },
@@ -1627,7 +1647,7 @@
               "name": "Monster Energy Ultra Zero Zucker",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6cf33328ba4645e8a23d723e7cb05ccd.png",
               "price": 2.2,
-              "stock": 1,
+              "stock": 0,
               "capacity": 3,
               "expired": false
             },
@@ -1637,7 +1657,7 @@
               "name": "Monster Energy 0.5l inkl. pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/0403c0edf3dd4878bdafd78e709b474b.png",
               "price": 2.2,
-              "stock": 0,
+              "stock": 1,
               "capacity": 3,
               "expired": false
             },
@@ -1647,7 +1667,7 @@
               "name": "Coca Cola Zero 0.5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/2dc8c497fed34b18a855ac24d0fd9164.jpeg",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -1657,7 +1677,7 @@
               "name": "Coca Cola 0.5l Original inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/1fa6cb77ef544f9aa795103fd5b671a7.jpeg",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             }
