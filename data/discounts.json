@@ -1,44 +1,44 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-15T17:11:11.319Z",
-  "lastRunDay": "2026-12-15",
+  "lastRunAt": "2026-12-23T06:08:34.295Z",
+  "lastRunDay": "2026-12-23",
   "active": {
-    "7680787:22": {
+    "7680787:48": {
       "rtuNumber": "7680787",
-      "lane": "22",
-      "name": "Milram Moin Kakao Drink 0,3% 0,5l",
-      "originalPrice": 1.1,
-      "originalCostPrice": 0.65,
-      "discountPrice": 0.55,
-      "discountCostPrice": 0.55,
-      "percent": 50,
-      "effDate": "2026-12-17",
-      "startedAt": "2026-12-13T06:05:30.940Z",
-      "updatedAt": "2026-12-15T17:11:11.318Z"
-    },
-    "7680783:22": {
-      "rtuNumber": "7680783",
-      "lane": "22",
-      "name": "Vollmilch 3.5% 0.5l",
-      "originalPrice": 1.1,
-      "originalCostPrice": 0.65,
-      "discountPrice": 0.9,
-      "discountCostPrice": 0.65,
+      "lane": "48",
+      "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
+      "originalPrice": 2.5,
+      "originalCostPrice": 1.69,
+      "discountPrice": 2,
+      "discountCostPrice": 1.69,
       "percent": 20,
-      "effDate": "2026-12-18",
-      "startedAt": "2026-12-14T06:06:27.379Z",
-      "updatedAt": "2026-12-15T17:11:11.318Z"
+      "effDate": "2026-12-26",
+      "startedAt": "2026-12-23T06:08:33.867Z",
+      "updatedAt": "2026-12-23T06:08:33.867Z"
+    },
+    "7680783:11": {
+      "rtuNumber": "7680783",
+      "lane": "11",
+      "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
+      "originalPrice": 2.7,
+      "originalCostPrice": 1.69,
+      "discountPrice": 2.15,
+      "discountCostPrice": 1.69,
+      "percent": 20,
+      "effDate": "2026-12-26",
+      "startedAt": "2026-12-23T06:08:34.295Z",
+      "updatedAt": "2026-12-23T06:08:34.295Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002572",
+        "advertiseId": "100002679",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-15-2bfff4",
+        "adName": "SD24-combined-steinsberg-2026-12-23-f4b255",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/dc6a6d05a68a4275aa089fc95348a7a8.mp4",
-        "hash": "2bfff4f42687b63e",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/865d87b9fe0b404cb4bd3bf2d17f074a.mp4",
+        "hash": "f4b255f2b95f5c42",
         "segments": [
           "karamalz",
           "live",
@@ -48,14 +48,14 @@
         "verifiedDeals": [
           {
             "rtuNumber": "7680783",
-            "lane": "22",
-            "name": "Vollmilch 3.5% 0.5l",
-            "old": 1.1,
-            "new": 0.9,
+            "lane": "11",
+            "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
+            "old": 2.7,
+            "new": 2.15,
             "pct": 20,
-            "until": "2026-12-18",
+            "until": "2026-12-26",
             "lanes": [
-              "7680783:22"
+              "7680783:11"
             ]
           }
         ],
@@ -88,15 +88,15 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-15T17:11:12.190Z"
+        "updatedAt": "2026-12-23T06:09:39.170Z"
       },
       "schiesheim": {
-        "advertiseId": "100002573",
+        "advertiseId": "100002680",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-15-0e0362",
+        "adName": "SD24-combined-schiesheim-2026-12-23-aab828",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/ac42afec462648a6bbdb2cb7c01ef2ee.mp4",
-        "hash": "0e036214d40a3dc7",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/5d80e0abf91642d99d1d980b2978260e.mp4",
+        "hash": "aab828a44cc7de65",
         "segments": [
           "live",
           "deals",
@@ -105,14 +105,14 @@
         "verifiedDeals": [
           {
             "rtuNumber": "7680787",
-            "lane": "22",
-            "name": "Milram Moin Kakao Drink 0,3% 0,5l",
-            "old": 1.1,
-            "new": 0.55,
-            "pct": 50,
-            "until": "2026-12-17",
+            "lane": "48",
+            "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
+            "old": 2.5,
+            "new": 2,
+            "pct": 20,
+            "until": "2026-12-26",
             "lanes": [
-              "7680787:22"
+              "7680787:48"
             ]
           }
         ],
@@ -127,13 +127,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-15T17:11:13.099Z"
+        "updatedAt": "2026-12-23T06:10:00.278Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-12-15",
-  "lastMorningRunDay": "2026-12-15",
+  "lastMorningRunDay": "2026-12-23",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -154,7 +154,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-15T17:11:11.319Z",
+      "updatedAt": "2026-12-23T06:08:34.295Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     }
