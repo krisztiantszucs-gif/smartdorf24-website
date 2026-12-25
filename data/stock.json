@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-25T15:12:13.133Z",
+  "updatedAt": "2026-12-25T15:42:07.430Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-25T15:12:13.133Z",
+          "fetchedAt": "2026-12-25T15:42:07.430Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-25T15:12:13.133Z",
+          "fetchedAt": "2026-12-25T15:42:07.430Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-25T15:12:13.133Z",
+          "fetchedAt": "2026-12-25T15:42:07.430Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-25T15:12:13.133Z",
+          "fetchedAt": "2026-12-25T15:42:07.430Z",
           "items": [
             {
               "lane": "2",
@@ -1637,7 +1637,7 @@
               "name": "Monster Juiced Mango Loco Energy",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/65cd22d69f0e4a419dab481a4b959826.png",
               "price": 2.2,
-              "stock": 0,
+              "stock": 3,
               "capacity": 3,
               "expired": false
             },
@@ -1647,7 +1647,7 @@
               "name": "Monster Energy Ultra Zero Zucker",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6cf33328ba4645e8a23d723e7cb05ccd.png",
               "price": 2.2,
-              "stock": 0,
+              "stock": 1,
               "capacity": 3,
               "expired": false
             },
@@ -1657,7 +1657,7 @@
               "name": "Monster Energy 0.5l inkl. pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/0403c0edf3dd4878bdafd78e709b474b.png",
               "price": 2.2,
-              "stock": 1,
+              "stock": 3,
               "capacity": 3,
               "expired": false
             },
