@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-25T21:52:32.348Z",
-  "lastRunDay": "2026-12-25",
+  "lastRunAt": "2026-12-26T06:06:55.515Z",
+  "lastRunDay": "2026-12-26",
   "active": {
     "7680787:48": {
       "rtuNumber": "7680787",
@@ -14,7 +14,7 @@
       "percent": 70,
       "effDate": "2026-12-26",
       "startedAt": "2026-12-23T06:08:33.867Z",
-      "updatedAt": "2026-12-25T21:52:32.348Z"
+      "updatedAt": "2026-12-26T06:06:55.515Z"
     },
     "7680783:11": {
       "rtuNumber": "7680783",
@@ -27,7 +27,20 @@
       "percent": 70,
       "effDate": "2026-12-26",
       "startedAt": "2026-12-23T06:08:34.295Z",
-      "updatedAt": "2026-12-25T21:52:32.348Z"
+      "updatedAt": "2026-12-26T06:06:55.515Z"
+    },
+    "7680787:54": {
+      "rtuNumber": "7680787",
+      "lane": "54",
+      "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
+      "originalPrice": 2.2,
+      "originalCostPrice": 1.05,
+      "discountPrice": 1.75,
+      "discountCostPrice": 1.05,
+      "percent": 20,
+      "effDate": "2026-12-30",
+      "startedAt": "2026-12-26T06:06:55.515Z",
+      "updatedAt": "2026-12-26T06:06:55.515Z"
     }
   },
   "permanentAds": {
@@ -88,15 +101,15 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-25T21:52:32.736Z"
+        "updatedAt": "2026-12-26T06:06:56.393Z"
       },
       "schiesheim": {
-        "advertiseId": "100002694",
+        "advertiseId": "100002701",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-25-e65f84",
+        "adName": "SD24-combined-schiesheim-2026-12-26-435085",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3fc3e4fcac4041e785b96c61499b705e.mp4",
-        "hash": "e65f8464f542aab1",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/c0f17dfed0c74b8dac93aaf6c42ac8e5.mp4",
+        "hash": "43508563b979a89a",
         "segments": [
           "live",
           "deals",
@@ -114,6 +127,18 @@
             "lanes": [
               "7680787:48"
             ]
+          },
+          {
+            "rtuNumber": "7680787",
+            "lane": "54",
+            "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
+            "old": 2.2,
+            "new": 1.75,
+            "pct": 20,
+            "until": "2026-12-30",
+            "lanes": [
+              "7680787:54"
+            ]
           }
         ],
         "verifiedSale": [],
@@ -127,13 +152,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-25T21:52:33.097Z"
+        "updatedAt": "2026-12-26T06:07:16.737Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-12-25",
-  "lastMorningRunDay": "2026-12-25",
+  "lastMorningRunDay": "2026-12-26",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -154,7 +179,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-25T21:52:32.348Z",
+      "updatedAt": "2026-12-26T06:06:55.515Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     }
