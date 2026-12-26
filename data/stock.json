@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-26T14:08:47.295Z",
+  "updatedAt": "2026-12-26T15:14:04.633Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-26T14:08:47.295Z",
+          "fetchedAt": "2026-12-26T15:14:04.633Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-26T14:08:47.295Z",
+          "fetchedAt": "2026-12-26T15:14:04.633Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-26T14:08:47.295Z",
+          "fetchedAt": "2026-12-26T15:14:04.633Z",
           "items": [
             {
               "lane": "1",
@@ -1215,7 +1215,7 @@
               "name": "Fanta Exotic 330ml  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/5d38c2c02a72481abd73a42486ab6326.jpeg",
               "price": 1.6,
-              "stock": 3,
+              "stock": 2,
               "capacity": 5,
               "expired": false
             },
@@ -1265,7 +1265,7 @@
               "name": "Haribo Fruity Penguins Sauer",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f53393f551a2423cba50176923091057.png",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 10,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-26T14:08:47.295Z",
+          "fetchedAt": "2026-12-26T15:14:04.633Z",
           "items": [
             {
               "lane": "2",
