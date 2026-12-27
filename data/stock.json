@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-27T16:35:30.220Z",
+  "updatedAt": "2026-12-27T17:12:18.508Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T16:35:30.220Z",
+          "fetchedAt": "2026-12-27T17:12:18.508Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T16:35:30.220Z",
+          "fetchedAt": "2026-12-27T17:12:18.508Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T16:35:30.220Z",
+          "fetchedAt": "2026-12-27T17:12:18.508Z",
           "items": [
             {
               "lane": "1",
@@ -955,7 +955,7 @@
               "name": "Milka Choc & Choc",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f4a5470ee38d4bfa9b29ed262140d7b0.png",
               "price": 3.2,
-              "stock": 1,
+              "stock": 0,
               "capacity": 5,
               "expired": false
             },
@@ -1135,7 +1135,7 @@
               "name": "Milka Weiße Schokolade",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8730ca21a06e4d30a23705e419b12cca.png",
               "price": 2.2,
-              "stock": 1,
+              "stock": 0,
               "capacity": 10,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T16:35:30.220Z",
+          "fetchedAt": "2026-12-27T17:12:18.508Z",
           "items": [
             {
               "lane": "2",
@@ -1487,7 +1487,7 @@
               "name": "Capri-Sun Mystic Dragon",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/51b41b5d91cb4df480eaacc429084388.png",
               "price": 1,
-              "stock": 1,
+              "stock": 0,
               "capacity": 5,
               "expired": false
             },
@@ -1677,7 +1677,7 @@
               "name": "Coca Cola 0.5l Original inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/1fa6cb77ef544f9aa795103fd5b671a7.jpeg",
               "price": 2.2,
-              "stock": 4,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             }
