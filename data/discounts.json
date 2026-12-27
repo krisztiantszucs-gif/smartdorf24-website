@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-27T17:12:13.582Z",
+  "lastRunAt": "2026-12-27T20:26:03.723Z",
   "lastRunDay": "2026-12-27",
   "active": {
     "7680787:54": {
@@ -14,7 +14,7 @@
       "percent": 20,
       "effDate": "2026-12-30",
       "startedAt": "2026-12-26T06:06:55.515Z",
-      "updatedAt": "2026-12-27T17:12:13.581Z"
+      "updatedAt": "2026-12-27T20:26:03.723Z"
     },
     "7680783:54": {
       "rtuNumber": "7680783",
@@ -27,7 +27,7 @@
       "percent": 20,
       "effDate": "2026-12-31",
       "startedAt": "2026-12-27T06:13:41.412Z",
-      "updatedAt": "2026-12-27T17:12:13.582Z"
+      "updatedAt": "2026-12-27T20:26:03.723Z"
     }
   },
   "permanentAds": {
@@ -88,7 +88,7 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-27T17:12:14.429Z"
+        "updatedAt": "2026-12-27T20:26:04.827Z"
       },
       "schiesheim": {
         "advertiseId": "100002707",
@@ -127,7 +127,7 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-27T17:12:15.263Z"
+        "updatedAt": "2026-12-27T20:26:05.756Z"
       }
     }
   },
@@ -154,7 +154,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-27T17:12:13.582Z",
+      "updatedAt": "2026-12-27T20:26:03.723Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     }
