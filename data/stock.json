@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-27T13:12:51.260Z",
+  "updatedAt": "2026-12-27T13:39:18.425Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T13:12:51.260Z",
+          "fetchedAt": "2026-12-27T13:39:18.425Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T13:12:51.260Z",
+          "fetchedAt": "2026-12-27T13:39:18.425Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T13:12:51.260Z",
+          "fetchedAt": "2026-12-27T13:39:18.425Z",
           "items": [
             {
               "lane": "1",
@@ -1155,7 +1155,7 @@
               "name": "Kinder Bueno",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/fac86d0e04b64d659dbc777de92b21d9.jpeg",
               "price": 1.6,
-              "stock": 5,
+              "stock": 4,
               "capacity": 10,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T13:12:51.260Z",
+          "fetchedAt": "2026-12-27T13:39:18.425Z",
           "items": [
             {
               "lane": "2",
