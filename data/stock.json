@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-27T13:39:18.425Z",
+  "updatedAt": "2026-12-27T14:10:36.708Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T13:39:18.425Z",
+          "fetchedAt": "2026-12-27T14:10:36.708Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T13:39:18.425Z",
+          "fetchedAt": "2026-12-27T14:10:36.708Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T13:39:18.425Z",
+          "fetchedAt": "2026-12-27T14:10:36.708Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T13:39:18.425Z",
+          "fetchedAt": "2026-12-27T14:10:36.708Z",
           "items": [
             {
               "lane": "2",
@@ -1557,7 +1557,7 @@
               "name": "Red Bull Cherry Edition Zero",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/60c5a44b9bea4609af7da87ce364ab6a.jpg",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
@@ -1567,7 +1567,7 @@
               "name": "Red Bull The Sea Blue Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/00a159fc5bfb46d6a6a88bd635404995.png",
               "price": 2.2,
-              "stock": 5,
+              "stock": 4,
               "capacity": 5,
               "expired": false
             },
