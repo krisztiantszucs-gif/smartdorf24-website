@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-27T15:42:34.722Z",
+  "updatedAt": "2026-12-27T16:35:30.220Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T15:42:34.722Z",
+          "fetchedAt": "2026-12-27T16:35:30.220Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T15:42:34.722Z",
+          "fetchedAt": "2026-12-27T16:35:30.220Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T15:42:34.722Z",
+          "fetchedAt": "2026-12-27T16:35:30.220Z",
           "items": [
             {
               "lane": "1",
@@ -1135,7 +1135,7 @@
               "name": "Milka Weiße Schokolade",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8730ca21a06e4d30a23705e419b12cca.png",
               "price": 2.2,
-              "stock": 2,
+              "stock": 1,
               "capacity": 10,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T15:42:34.722Z",
+          "fetchedAt": "2026-12-27T16:35:30.220Z",
           "items": [
             {
               "lane": "2",
