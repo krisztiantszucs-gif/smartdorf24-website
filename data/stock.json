@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-27T21:17:46.140Z",
+  "updatedAt": "2026-12-27T23:32:06.507Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T21:17:46.140Z",
+          "fetchedAt": "2026-12-27T23:32:06.507Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T21:17:46.140Z",
+          "fetchedAt": "2026-12-27T23:32:06.507Z",
           "items": [
             {
               "lane": "2",
@@ -681,7 +681,7 @@
               "name": "Red Bull The Green Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/46b7d01c58eb4ae3950e67a50b4921ed.png",
               "price": 2.2,
-              "stock": 1,
+              "stock": 0,
               "capacity": 5,
               "expired": false
             },
@@ -701,7 +701,7 @@
               "name": "Red Bull The Glacier Edition",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6d1da4a715be4fad885bdbfd39ff4936.png",
               "price": 2.2,
-              "stock": 4,
+              "stock": 3,
               "capacity": 5,
               "expired": false
             },
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T21:17:46.140Z",
+          "fetchedAt": "2026-12-27T23:32:06.507Z",
           "items": [
             {
               "lane": "1",
@@ -1125,7 +1125,7 @@
               "name": "Milka Tuc",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/9f88c5fa7ec044c8ab92300767c9608b.png",
               "price": 2.2,
-              "stock": 4,
+              "stock": 3,
               "capacity": 10,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-27T21:17:46.140Z",
+          "fetchedAt": "2026-12-27T23:32:06.507Z",
           "items": [
             {
               "lane": "2",
