@@ -1,34 +1,8 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-26T20:40:55.642Z",
-  "lastRunDay": "2026-12-26",
+  "lastRunAt": "2026-12-27T06:13:41.412Z",
+  "lastRunDay": "2026-12-27",
   "active": {
-    "7680787:48": {
-      "rtuNumber": "7680787",
-      "lane": "48",
-      "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
-      "originalPrice": 2.5,
-      "originalCostPrice": 1.69,
-      "discountPrice": 0.75,
-      "discountCostPrice": 0.75,
-      "percent": 70,
-      "effDate": "2026-12-26",
-      "startedAt": "2026-12-23T06:08:33.867Z",
-      "updatedAt": "2026-12-26T20:40:55.642Z"
-    },
-    "7680783:11": {
-      "rtuNumber": "7680783",
-      "lane": "11",
-      "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
-      "originalPrice": 2.7,
-      "originalCostPrice": 1.69,
-      "discountPrice": 0.8,
-      "discountCostPrice": 0.8,
-      "percent": 70,
-      "effDate": "2026-12-26",
-      "startedAt": "2026-12-23T06:08:34.295Z",
-      "updatedAt": "2026-12-26T20:40:55.642Z"
-    },
     "7680787:54": {
       "rtuNumber": "7680787",
       "lane": "54",
@@ -40,18 +14,31 @@
       "percent": 20,
       "effDate": "2026-12-30",
       "startedAt": "2026-12-26T06:06:55.515Z",
-      "updatedAt": "2026-12-26T20:40:55.642Z"
+      "updatedAt": "2026-12-27T06:13:40.991Z"
+    },
+    "7680783:54": {
+      "rtuNumber": "7680783",
+      "lane": "54",
+      "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
+      "originalPrice": 2.2,
+      "originalCostPrice": 1.05,
+      "discountPrice": 1.75,
+      "discountCostPrice": 1.05,
+      "percent": 20,
+      "effDate": "2026-12-31",
+      "startedAt": "2026-12-27T06:13:41.412Z",
+      "updatedAt": "2026-12-27T06:13:41.412Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002693",
+        "advertiseId": "100002706",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-25-d7d96d",
+        "adName": "SD24-combined-steinsberg-2026-12-27-25b3f9",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/98e00d3e55af444f815d0418cf70a5bb.mp4",
-        "hash": "d7d96d3736f66057",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/b5973b6b77d14d498b73fa384e85624c.mp4",
+        "hash": "25b3f95bfc2965a2",
         "segments": [
           "karamalz",
           "live",
@@ -61,14 +48,14 @@
         "verifiedDeals": [
           {
             "rtuNumber": "7680783",
-            "lane": "11",
-            "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
-            "old": 2.7,
-            "new": 0.8,
-            "pct": 70,
-            "until": "2026-12-26",
+            "lane": "54",
+            "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
+            "old": 2.2,
+            "new": 1.75,
+            "pct": 20,
+            "until": "2026-12-31",
             "lanes": [
-              "7680783:11"
+              "7680783:54"
             ]
           }
         ],
@@ -101,33 +88,21 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-26T20:40:56.020Z"
+        "updatedAt": "2026-12-27T06:14:38.841Z"
       },
       "schiesheim": {
-        "advertiseId": "100002701",
+        "advertiseId": "100002707",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-26-435085",
+        "adName": "SD24-combined-schiesheim-2026-12-27-af4707",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/c0f17dfed0c74b8dac93aaf6c42ac8e5.mp4",
-        "hash": "43508563b979a89a",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/d463de6992164dc280a1b6848a791e86.mp4",
+        "hash": "af470714f347bbeb",
         "segments": [
           "live",
           "deals",
           "sale"
         ],
         "verifiedDeals": [
-          {
-            "rtuNumber": "7680787",
-            "lane": "48",
-            "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
-            "old": 2.5,
-            "new": 0.75,
-            "pct": 70,
-            "until": "2026-12-26",
-            "lanes": [
-              "7680787:48"
-            ]
-          },
           {
             "rtuNumber": "7680787",
             "lane": "54",
@@ -152,13 +127,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-26T20:40:56.369Z"
+        "updatedAt": "2026-12-27T06:14:57.337Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-12-26",
-  "lastMorningRunDay": "2026-12-26",
+  "lastMorningRunDay": "2026-12-27",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -179,7 +154,7 @@
       "endsAt": "2026-12-14",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-26T20:40:55.642Z",
+      "updatedAt": "2026-12-27T06:13:41.412Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     }
