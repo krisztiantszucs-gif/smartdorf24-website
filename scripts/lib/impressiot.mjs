@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { spawn } from "node:child_process";
+import { existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -52,7 +53,8 @@ async function loginChallenge(deviceId) {
 }
 
 function ocrCaptchas(images) {
-  const python = process.env.IMPRESSIOT_PYTHON || "python3";
+  const venvPython = "/home/box/agent-data/smartdorf24/captcha-venv/bin/python";
+  const python = process.env.IMPRESSIOT_PYTHON || (existsSync(venvPython) ? venvPython : "python3");
   return new Promise((resolve, reject) => {
     const child = spawn(python, [OCR_SCRIPT], { stdio: ["pipe", "pipe", "pipe"] });
     const out = [];
