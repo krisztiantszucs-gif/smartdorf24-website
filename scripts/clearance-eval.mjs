@@ -51,21 +51,23 @@ async function pullOrders(token, daysBack = 120) {
   };
   // Use broad window like the panel
   const s = "2025/01/01 00:00:00", e = "2027/12/31 23:59:59";
+  // xpmweb_new order list (v75) loads rows with POST /order/headAndOrders.
+  // POST /order/page is still in the bundle as an unused loadData(), and the
+  // live API returns HTTP 404 for that path. Dates are yyyy/MM/dd HH:mm:ss.
   const base = {
     ownedUserId: "", rtuNumber: "", name: "", realName: "", transactionId: "",
-    orderState: null, buyType: null, recommendCode: "", phone: "", cargoNumber: "",
-    commodityName: "", mainTradeNo: "", plat: "", prizeState: null,
-    // Same yyyy/MM/dd HH:mm:ss strings as startDate/endDate and replenishHistory.
-    // Epoch milliseconds are rejected; the portal date pickers send this string form.
-    startDate: s, endDate: e, startDate1: s, endDate1: e,
+    orderState: null, buyType: null, recommendCode: "", openId: "", cargoNumber: "",
+    commodityName: "", mainTradeNo: "", plat: "", rtuType: "", country: "",
+    prizeState: null,
+    startDate: s, endDate: e,
     pageSize: 200,
   };
   const all = [];
   let page = 1, total = Infinity;
   while (all.length < total && page < 60) {
-    const { http, json, text } = await api(token, "POST", "/order/page", { body: { ...base, page } });
-    if (http !== 200 || json.code !== 200) throw new Error(apiError("order/page", http, json, text));
-    if (json.data?.total == null) throw new Error(apiError("order/page", http, json, text));
+    const { http, json, text } = await api(token, "POST", "/order/headAndOrders", { body: { ...base, page } });
+    if (http !== 200 || json.code !== 200) throw new Error(apiError("order/headAndOrders", http, json, text));
+    if (json.data?.total == null) throw new Error(apiError("order/headAndOrders", http, json, text));
     total = json.data.total;
     all.push(...(json.data.list || []));
     page++;
@@ -74,8 +76,10 @@ async function pullOrders(token, daysBack = 120) {
 }
 
 async function pullReplenishHistory(token) {
+  // Portal replenish history: POST /replenishHistory/page with these fields
+  // plus page/pageSize. Dates are yyyy/MM/dd HH:mm:ss. Response is data.list/total.
   const base = {
-    rtuNumber: "", cargoNumber: "", commodityName: "",
+    rtuNumber: "", cargoNumber: "", commodityName: "", time: "",
     startDate: "2025/01/01 00:00:00", endDate: "2027/12/31 23:59:59", pageSize: 500,
   };
   const all = [];
