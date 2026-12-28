@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-28T17:39:22.477Z",
+  "updatedAt": "2026-12-28T18:38:17.278Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-28T17:39:22.477Z",
+          "fetchedAt": "2026-12-28T18:38:17.278Z",
           "items": [
             {
               "lane": "1",
@@ -141,7 +141,7 @@
               "price": 1.1,
               "stock": 5,
               "capacity": 5,
-              "expired": true
+              "expired": false
             },
             {
               "lane": "24",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-28T17:39:22.477Z",
+          "fetchedAt": "2026-12-28T18:38:17.278Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-28T17:39:22.477Z",
+          "fetchedAt": "2026-12-28T18:38:17.278Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-28T17:39:22.477Z",
+          "fetchedAt": "2026-12-28T18:38:17.278Z",
           "items": [
             {
               "lane": "2",
@@ -1332,26 +1332,6 @@
               "expired": false
             },
             {
-              "lane": "11",
-              "level": 2,
-              "name": "Starbucks Frappuccino Caramel Eiskaffee 250ml",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/7bc904bb2cfd4f06acba2b827b3eba2a.jpeg",
-              "price": 2.7,
-              "stock": 1,
-              "capacity": 5,
-              "expired": true
-            },
-            {
-              "lane": "12",
-              "level": 2,
-              "name": "Oreo Wafer Roll Vanilla 54g",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/45bdb2b506aa4e4f817a1fa69632e23b.jpeg",
-              "price": 3,
-              "stock": 0,
-              "capacity": 5,
-              "expired": false
-            },
-            {
               "lane": "13",
               "level": 2,
               "name": "J.D. Gross Mozart Kugeln",
@@ -1369,6 +1349,16 @@
               "price": 2.6,
               "stock": 1,
               "capacity": 3,
+              "expired": false
+            },
+            {
+              "lane": "15",
+              "level": 2,
+              "name": "Capri Sun MultiVitamin 200ml",
+              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6baacaaf2c06466f9267459c0a57a83f.jpeg",
+              "price": 1,
+              "stock": 0,
+              "capacity": 10,
               "expired": false
             },
             {
