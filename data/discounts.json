@@ -14,7 +14,7 @@
       "percent": 50,
       "effDate": "2026-12-30",
       "startedAt": "2026-12-26T06:06:55.515Z",
-      "updatedAt": "2026-12-28T17:06:30.052Z"
+      "updatedAt": "2026-12-28T18:49:17.665Z"
     },
     "7680783:54": {
       "rtuNumber": "7680783",
@@ -27,7 +27,7 @@
       "percent": 20,
       "effDate": "2026-12-31",
       "startedAt": "2026-12-27T06:13:41.412Z",
-      "updatedAt": "2026-12-28T17:06:30.052Z"
+      "updatedAt": "2026-12-28T18:49:18.951Z"
     },
     "7680787:15": {
       "rtuNumber": "7680787",
@@ -40,7 +40,7 @@
       "percent": 20,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.055Z",
-      "updatedAt": "2026-12-28T17:06:30.052Z"
+      "updatedAt": "2026-12-28T18:49:17.665Z"
     },
     "7680787:38": {
       "rtuNumber": "7680787",
@@ -53,7 +53,7 @@
       "percent": 20,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.055Z",
-      "updatedAt": "2026-12-28T17:06:30.052Z"
+      "updatedAt": "2026-12-28T18:49:17.665Z"
     },
     "7680800:38": {
       "rtuNumber": "7680800",
@@ -66,7 +66,7 @@
       "percent": 20,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.550Z",
-      "updatedAt": "2026-12-28T17:06:30.052Z"
+      "updatedAt": "2026-12-28T18:49:18.344Z"
     },
     "7680800:58": {
       "rtuNumber": "7680800",
@@ -79,7 +79,7 @@
       "percent": 20,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.550Z",
-      "updatedAt": "2026-12-28T17:06:30.052Z"
+      "updatedAt": "2026-12-28T18:49:18.344Z"
     }
   },
   "permanentAds": {
@@ -251,16 +251,121 @@
       "floorBlocked": false,
       "reason": "slow",
       "startedAt": "2026-11-09T06:01:06.429Z",
-      "endsAt": "2026-12-14",
+      "endsAt": "2027-01-11",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-28T17:06:30.052Z",
+      "updatedAt": "2026-12-28T18:49:18.951Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
+    },
+    "7680787:58": {
+      "rtuNumber": "7680787",
+      "lane": "58",
+      "name": "Coca Cola Zero 0.5l  inkl. Pfand",
+      "cid": "100021706",
+      "originalPrice": 2.2,
+      "originalCostPrice": 1.05,
+      "clearancePrice": 1.75,
+      "clearanceCostPrice": 1.05,
+      "percent": 20,
+      "effectivePercent": 20,
+      "costFloor": 1.3,
+      "costKnown": true,
+      "floorBlocked": false,
+      "reason": "dead",
+      "startedAt": "2026-12-28T18:49:14.142Z",
+      "endsAt": "2027-01-11",
+      "stockAtStart": 5,
+      "hideFromAd": false,
+      "updatedAt": "2026-12-28T18:49:17.665Z"
+    },
+    "7680787:59": {
+      "rtuNumber": "7680787",
+      "lane": "59",
+      "name": "Coca Cola 0.5l Original inkl. Pfand",
+      "cid": "100021704",
+      "originalPrice": 2.2,
+      "originalCostPrice": 1.05,
+      "clearancePrice": 1.75,
+      "clearanceCostPrice": 1.05,
+      "percent": 20,
+      "effectivePercent": 20,
+      "costFloor": 1.3,
+      "costKnown": true,
+      "floorBlocked": false,
+      "reason": "dead",
+      "startedAt": "2026-12-28T18:49:14.142Z",
+      "endsAt": "2027-01-11",
+      "stockAtStart": 5,
+      "hideFromAd": false,
+      "updatedAt": "2026-12-28T18:49:17.665Z"
+    },
+    "7680800:46": {
+      "rtuNumber": "7680800",
+      "lane": "46",
+      "name": "Kinder Schokolade 100g",
+      "cid": "100021807",
+      "originalPrice": 2.5,
+      "originalCostPrice": 1.39,
+      "clearancePrice": 2,
+      "clearanceCostPrice": 1.39,
+      "percent": 20,
+      "effectivePercent": 20,
+      "costFloor": 1.7,
+      "costKnown": true,
+      "floorBlocked": false,
+      "reason": "dead",
+      "startedAt": "2026-12-28T18:49:14.143Z",
+      "endsAt": "2027-01-11",
+      "stockAtStart": 4,
+      "hideFromAd": false,
+      "updatedAt": "2026-12-28T18:49:18.344Z"
+    },
+    "7680783:52": {
+      "rtuNumber": "7680783",
+      "lane": "52",
+      "name": "Vio Medium 0.5l  inkl. Pfand",
+      "cid": "100021792",
+      "originalPrice": 2,
+      "originalCostPrice": 0.99,
+      "clearancePrice": 1.6,
+      "clearanceCostPrice": 0.99,
+      "percent": 20,
+      "effectivePercent": 20,
+      "costFloor": 1.2,
+      "costKnown": true,
+      "floorBlocked": false,
+      "reason": "dead",
+      "startedAt": "2026-12-28T18:49:14.143Z",
+      "endsAt": "2027-01-11",
+      "stockAtStart": 5,
+      "hideFromAd": false,
+      "updatedAt": "2026-12-28T18:49:18.951Z"
+    },
+    "7680800:59": {
+      "rtuNumber": "7680800",
+      "lane": "59",
+      "name": "Snickers",
+      "cid": "100022634",
+      "originalPrice": 1.3,
+      "originalCostPrice": 0.79,
+      "clearancePrice": 1.05,
+      "clearanceCostPrice": 0.79,
+      "percent": 20,
+      "effectivePercent": 19,
+      "costFloor": 0.95,
+      "costKnown": true,
+      "floorBlocked": false,
+      "reason": "dead",
+      "startedAt": "2026-12-28T18:49:14.143Z",
+      "endsAt": "2027-01-11",
+      "stockAtStart": 5,
+      "hideFromAd": false,
+      "updatedAt": "2026-12-28T18:49:18.344Z"
     }
   },
-  "lastClearanceEvalAt": "2026-11-30T19:15:42.411Z",
-  "lastClearanceEvalDay": "2026-11-30",
-  "lastLowStockGuardAt": "2026-12-07T12:42:08.156Z",
+  "lastClearanceEvalAt": "2026-12-28T18:49:14.143Z",
+  "lastClearanceEvalDay": "2026-12-28",
+  "lastLowStockGuardAt": "2026-12-28T18:49:18.951Z",
   "pendingApprovals": []
 }
