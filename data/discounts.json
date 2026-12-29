@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-28T17:06:30.052Z",
-  "lastRunDay": "2026-12-28",
+  "lastRunAt": "2026-12-29T00:29:16.024Z",
+  "lastRunDay": "2026-12-29",
   "active": {
     "7680787:54": {
       "rtuNumber": "7680787",
@@ -14,7 +14,7 @@
       "percent": 50,
       "effDate": "2026-12-30",
       "startedAt": "2026-12-26T06:06:55.515Z",
-      "updatedAt": "2026-12-28T18:49:17.665Z"
+      "updatedAt": "2026-12-29T00:29:15.782Z"
     },
     "7680783:54": {
       "rtuNumber": "7680783",
@@ -22,12 +22,12 @@
       "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
       "originalPrice": 2.2,
       "originalCostPrice": 1.05,
-      "discountPrice": 1.75,
+      "discountPrice": 1.1,
       "discountCostPrice": 1.05,
-      "percent": 20,
+      "percent": 50,
       "effDate": "2026-12-31",
       "startedAt": "2026-12-27T06:13:41.412Z",
-      "updatedAt": "2026-12-28T18:49:18.951Z"
+      "updatedAt": "2026-12-29T00:29:16.024Z"
     },
     "7680787:15": {
       "rtuNumber": "7680787",
@@ -40,7 +40,7 @@
       "percent": 20,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.055Z",
-      "updatedAt": "2026-12-28T18:49:17.665Z"
+      "updatedAt": "2026-12-29T00:29:15.782Z"
     },
     "7680787:38": {
       "rtuNumber": "7680787",
@@ -53,7 +53,7 @@
       "percent": 20,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.055Z",
-      "updatedAt": "2026-12-28T18:49:17.665Z"
+      "updatedAt": "2026-12-29T00:29:15.782Z"
     },
     "7680800:38": {
       "rtuNumber": "7680800",
@@ -66,7 +66,7 @@
       "percent": 20,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.550Z",
-      "updatedAt": "2026-12-28T18:49:18.344Z"
+      "updatedAt": "2026-12-29T00:29:15.783Z"
     },
     "7680800:58": {
       "rtuNumber": "7680800",
@@ -79,18 +79,18 @@
       "percent": 20,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.550Z",
-      "updatedAt": "2026-12-28T18:49:18.344Z"
+      "updatedAt": "2026-12-29T00:29:15.783Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002708",
+        "advertiseId": "100002714",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-28-2aa7e0",
+        "adName": "SD24-combined-steinsberg-2026-12-29-0b5948",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/d2c410ed3a084ce8ac7579612f8a3a71.mp4",
-        "hash": "2aa7e081165dd16c",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/ebda484e937c4f0db484a7c7ecdbe378.mp4",
+        "hash": "0b59489cadb686e0",
         "segments": [
           "karamalz",
           "live",
@@ -103,8 +103,8 @@
             "lane": "54",
             "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
             "old": 2.2,
-            "new": 1.75,
-            "pct": 20,
+            "new": 1.1,
+            "pct": 50,
             "until": "2026-12-31",
             "lanes": [
               "7680783:54"
@@ -137,13 +137,52 @@
         ],
         "verifiedSale": [
           {
+            "rtuNumber": "7680800",
+            "lane": "46",
+            "name": "Kinder Schokolade 100g",
+            "old": 2.5,
+            "new": 2,
+            "pct": 20,
+            "until": "2027-01-11",
+            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3f50b805073545368488b956fa847e33.jpeg",
+            "lanes": [
+              "7680800:46"
+            ]
+          },
+          {
+            "rtuNumber": "7680783",
+            "lane": "52",
+            "name": "Vio Medium 0.5l  inkl. Pfand",
+            "old": 2,
+            "new": 1.6,
+            "pct": 20,
+            "until": "2027-01-11",
+            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3b1a495a6d2d494ea3f0297bad302516.jpeg",
+            "lanes": [
+              "7680783:52"
+            ]
+          },
+          {
+            "rtuNumber": "7680800",
+            "lane": "59",
+            "name": "Snickers",
+            "old": 1.3,
+            "new": 1.05,
+            "pct": 19,
+            "until": "2027-01-11",
+            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/ae29a5ec902b457e96ef0922c721afa2.jpeg",
+            "lanes": [
+              "7680800:59"
+            ]
+          },
+          {
             "rtuNumber": "7680783",
             "lane": "31",
             "name": "Karamalz Malzdrink Classic 0% inkl. pfand",
             "old": 1,
             "new": 0.9,
             "pct": 10,
-            "until": "2026-12-14",
+            "until": "2027-01-11",
             "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/b505db28b33b4d818782ee4bce3a3d96.png",
             "lanes": [
               "7680783:31"
@@ -164,15 +203,15 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-28T17:06:30.912Z"
+        "updatedAt": "2026-12-29T00:30:38.535Z"
       },
       "schiesheim": {
-        "advertiseId": "100002709",
+        "advertiseId": "100002715",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-28-c86304",
+        "adName": "SD24-combined-schiesheim-2026-12-29-bf60dd",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/65f820d835984a67a4cf1dcae6b2d217.mp4",
-        "hash": "c863046f097af638",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f8fb6d4936e649bbba71ba7f2aab5953.mp4",
+        "hash": "bf60dd6a72cdc05d",
         "segments": [
           "live",
           "deals",
@@ -216,7 +255,34 @@
             ]
           }
         ],
-        "verifiedSale": [],
+        "verifiedSale": [
+          {
+            "rtuNumber": "7680787",
+            "lane": "59",
+            "name": "Coca Cola 0.5l Original inkl. Pfand",
+            "old": 2.2,
+            "new": 1.75,
+            "pct": 20,
+            "until": "2027-01-11",
+            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/1fa6cb77ef544f9aa795103fd5b671a7.jpeg",
+            "lanes": [
+              "7680787:59"
+            ]
+          },
+          {
+            "rtuNumber": "7680787",
+            "lane": "58",
+            "name": "Coca Cola Zero 0.5l  inkl. Pfand",
+            "old": 2.2,
+            "new": 1.75,
+            "pct": 20,
+            "until": "2027-01-11",
+            "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/2dc8c497fed34b18a855ac24d0fd9164.jpeg",
+            "lanes": [
+              "7680787:58"
+            ]
+          }
+        ],
         "karamalzPrice": null,
         "nightGroups": [
           "100000785",
@@ -227,13 +293,13 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-28T17:06:31.776Z"
+        "updatedAt": "2026-12-29T00:31:15.135Z"
       }
     }
   },
   "machineAds": {},
   "lastEveningRunDay": "2026-12-28",
-  "lastMorningRunDay": "2026-12-28",
+  "lastMorningRunDay": "2026-12-29",
   "clearance": {
     "7680783:31": {
       "rtuNumber": "7680783",
@@ -254,7 +320,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-28T18:49:18.951Z",
+      "updatedAt": "2026-12-29T00:29:16.024Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -277,7 +343,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-28T18:49:17.665Z"
+      "updatedAt": "2026-12-29T00:29:15.783Z"
     },
     "7680787:59": {
       "rtuNumber": "7680787",
@@ -298,7 +364,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-28T18:49:17.665Z"
+      "updatedAt": "2026-12-29T00:29:15.783Z"
     },
     "7680800:46": {
       "rtuNumber": "7680800",
@@ -319,7 +385,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2026-12-28T18:49:18.344Z"
+      "updatedAt": "2026-12-29T00:29:15.783Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -340,7 +406,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-28T18:49:18.951Z"
+      "updatedAt": "2026-12-29T00:29:16.024Z"
     },
     "7680800:59": {
       "rtuNumber": "7680800",
@@ -361,7 +427,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-28T18:49:18.344Z"
+      "updatedAt": "2026-12-29T00:29:15.783Z"
     }
   },
   "lastClearanceEvalAt": "2026-12-28T18:49:14.143Z",
