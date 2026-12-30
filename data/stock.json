@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-30T16:16:08.390Z",
+  "updatedAt": "2026-12-30T17:10:57.997Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-30T16:16:08.390Z",
+          "fetchedAt": "2026-12-30T17:10:57.997Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-30T16:16:08.390Z",
+          "fetchedAt": "2026-12-30T17:10:57.997Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-30T16:16:08.390Z",
+          "fetchedAt": "2026-12-30T17:10:57.997Z",
           "items": [
             {
               "lane": "1",
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-30T16:16:08.390Z",
+          "fetchedAt": "2026-12-30T17:10:57.997Z",
           "items": [
             {
               "lane": "2",
@@ -1616,7 +1616,7 @@
               "level": 6,
               "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/bf96aa67e92b446d8e476f07af34c392.jpeg",
-              "price": 1.1,
+              "price": 0.65,
               "stock": 3,
               "capacity": 5,
               "expired": false

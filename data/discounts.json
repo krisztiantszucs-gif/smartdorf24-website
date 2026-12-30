@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-30T13:47:31.600Z",
+  "lastRunAt": "2026-12-30T17:09:34.919Z",
   "lastRunDay": "2026-12-30",
   "active": {
     "7680787:54": {
@@ -14,7 +14,7 @@
       "percent": 70,
       "effDate": "2026-12-30",
       "startedAt": "2026-12-26T06:06:55.515Z",
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.477Z"
     },
     "7680783:54": {
       "rtuNumber": "7680783",
@@ -22,12 +22,12 @@
       "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
       "originalPrice": 2.2,
       "originalCostPrice": 1.05,
-      "discountPrice": 1.1,
-      "discountCostPrice": 1.05,
-      "percent": 50,
+      "discountPrice": 0.65,
+      "discountCostPrice": 0.65,
+      "percent": 70,
       "effDate": "2026-12-31",
       "startedAt": "2026-12-27T06:13:41.412Z",
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.919Z"
     },
     "7680787:15": {
       "rtuNumber": "7680787",
@@ -40,7 +40,7 @@
       "percent": 50,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.055Z",
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.477Z"
     },
     "7680787:38": {
       "rtuNumber": "7680787",
@@ -53,7 +53,7 @@
       "percent": 50,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.055Z",
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.477Z"
     },
     "7680800:38": {
       "rtuNumber": "7680800",
@@ -66,7 +66,7 @@
       "percent": 50,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.550Z",
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.477Z"
     },
     "7680800:58": {
       "rtuNumber": "7680800",
@@ -79,18 +79,18 @@
       "percent": 50,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.550Z",
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.477Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002726",
+        "advertiseId": "100002730",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-30-a0dd3d",
+        "adName": "SD24-combined-steinsberg-2026-12-30-48e020",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/e8691f26d3b949028600716bc179bafb.mp4",
-        "hash": "a0dd3d40b3b87b78",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/d7496715a08b46918954652bfd67b423.mp4",
+        "hash": "48e020b90583d7cb",
         "segments": [
           "karamalz",
           "live",
@@ -103,8 +103,8 @@
             "lane": "54",
             "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
             "old": 2.2,
-            "new": 1.1,
-            "pct": 50,
+            "new": 0.65,
+            "pct": 70,
             "until": "2026-12-31",
             "lanes": [
               "7680783:54"
@@ -203,7 +203,7 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-30T13:47:31.986Z"
+        "updatedAt": "2026-12-30T17:10:53.516Z"
       },
       "schiesheim": {
         "advertiseId": "100002727",
@@ -293,12 +293,12 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-30T13:47:32.368Z"
+        "updatedAt": "2026-12-30T17:10:54.884Z"
       }
     }
   },
   "machineAds": {},
-  "lastEveningRunDay": "2026-12-29",
+  "lastEveningRunDay": "2026-12-30",
   "lastMorningRunDay": "2026-12-30",
   "clearance": {
     "7680783:31": {
@@ -320,7 +320,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-30T13:47:31.600Z",
+      "updatedAt": "2026-12-30T17:09:34.919Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -343,7 +343,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.477Z"
     },
     "7680787:59": {
       "rtuNumber": "7680787",
@@ -364,7 +364,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.477Z"
     },
     "7680800:46": {
       "rtuNumber": "7680800",
@@ -385,7 +385,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.477Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -406,7 +406,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.919Z"
     },
     "7680800:59": {
       "rtuNumber": "7680800",
@@ -427,7 +427,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-30T13:47:31.600Z"
+      "updatedAt": "2026-12-30T17:09:34.477Z"
     }
   },
   "lastClearanceEvalAt": "2026-12-28T18:49:14.143Z",
