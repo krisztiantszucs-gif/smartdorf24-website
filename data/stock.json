@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-30T12:27:21.227Z",
+  "updatedAt": "2026-12-30T13:14:48.744Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-30T12:27:21.227Z",
+          "fetchedAt": "2026-12-30T13:14:48.744Z",
           "items": [
             {
               "lane": "1",
@@ -443,7 +443,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-30T12:27:21.227Z",
+          "fetchedAt": "2026-12-30T13:14:48.744Z",
           "items": [
             {
               "lane": "2",
@@ -877,7 +877,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-30T12:27:21.227Z",
+          "fetchedAt": "2026-12-30T13:14:48.744Z",
           "items": [
             {
               "lane": "1",
@@ -935,7 +935,7 @@
               "name": "Milka Choco Brownie",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/0adb6850db1743a882b51ba63a028d16.png",
               "price": 3,
-              "stock": 2,
+              "stock": 1,
               "capacity": 3,
               "expired": false
             },
@@ -1235,7 +1235,7 @@
               "name": "Monster Original Zero",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/8ea5d34881ed42a0b0cf9055a3f85db9.png",
               "price": 2.2,
-              "stock": 1,
+              "stock": 0,
               "capacity": 3,
               "expired": false
             },
@@ -1309,7 +1309,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2026-12-30T12:27:21.227Z",
+          "fetchedAt": "2026-12-30T13:14:48.744Z",
           "items": [
             {
               "lane": "2",
