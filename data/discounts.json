@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-31T13:59:47.508Z",
+  "lastRunAt": "2026-12-31T17:14:36.467Z",
   "lastRunDay": "2026-12-31",
   "active": {
     "7680783:54": {
@@ -14,7 +14,7 @@
       "percent": 70,
       "effDate": "2026-12-31",
       "startedAt": "2026-12-27T06:13:41.412Z",
-      "updatedAt": "2026-12-31T13:59:47.508Z"
+      "updatedAt": "2026-12-31T17:14:36.467Z"
     },
     "7680787:15": {
       "rtuNumber": "7680787",
@@ -22,12 +22,12 @@
       "name": "Doritos Bits Honey BBQ",
       "originalPrice": 2,
       "originalCostPrice": 1.19,
-      "discountPrice": 1,
-      "discountCostPrice": 1,
-      "percent": 50,
+      "discountPrice": 0.6,
+      "discountCostPrice": 0.6,
+      "percent": 70,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.055Z",
-      "updatedAt": "2026-12-31T13:59:47.508Z"
+      "updatedAt": "2026-12-31T17:14:35.904Z"
     },
     "7680787:38": {
       "rtuNumber": "7680787",
@@ -35,12 +35,12 @@
       "name": "Mikado Keks-Sticks Milchschokolade 75g",
       "originalPrice": 2.4,
       "originalCostPrice": 1.49,
-      "discountPrice": 1.2,
-      "discountCostPrice": 1.2,
-      "percent": 50,
+      "discountPrice": 0.7,
+      "discountCostPrice": 0.7,
+      "percent": 70,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.055Z",
-      "updatedAt": "2026-12-31T13:59:47.508Z"
+      "updatedAt": "2026-12-31T17:14:35.904Z"
     },
     "7680800:38": {
       "rtuNumber": "7680800",
@@ -48,12 +48,12 @@
       "name": "Haribo Pico Balla Sauer",
       "originalPrice": 2.2,
       "originalCostPrice": 1,
-      "discountPrice": 1.1,
-      "discountCostPrice": 1,
-      "percent": 50,
+      "discountPrice": 0.65,
+      "discountCostPrice": 0.65,
+      "percent": 70,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.550Z",
-      "updatedAt": "2026-12-31T13:59:47.508Z"
+      "updatedAt": "2026-12-31T17:14:36.467Z"
     },
     "7680800:58": {
       "rtuNumber": "7680800",
@@ -61,23 +61,23 @@
       "name": "Haribo Happy Cola",
       "originalPrice": 2.2,
       "originalCostPrice": 1.29,
-      "discountPrice": 1.1,
-      "discountCostPrice": 1.1,
-      "percent": 50,
+      "discountPrice": 0.65,
+      "discountCostPrice": 0.65,
+      "percent": 70,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.550Z",
-      "updatedAt": "2026-12-31T13:59:47.508Z"
+      "updatedAt": "2026-12-31T17:14:36.467Z"
     }
   },
   "permanentAds": {
     "combinedByLocation": {
       "steinsberg": {
-        "advertiseId": "100002730",
+        "advertiseId": "100002738",
         "advertiseGroupItemId": "100001203",
-        "adName": "SD24-combined-steinsberg-2026-12-30-48e020",
+        "adName": "SD24-combined-steinsberg-2026-12-31-f1bc01",
         "groupName": "SD24-combined-steinsberg",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/d7496715a08b46918954652bfd67b423.mp4",
-        "hash": "48e020b90583d7cb",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/75a90c41849e4d03bf5b3f5c1cdcfc9a.mp4",
+        "hash": "f1bc0146e9c88751",
         "segments": [
           "karamalz",
           "live",
@@ -102,8 +102,8 @@
             "lane": "58",
             "name": "Haribo Happy Cola",
             "old": 2.2,
-            "new": 1.1,
-            "pct": 50,
+            "new": 0.65,
+            "pct": 70,
             "until": "2027-01-01",
             "lanes": [
               "7680800:58"
@@ -114,8 +114,8 @@
             "lane": "38",
             "name": "Haribo Pico Balla Sauer",
             "old": 2.2,
-            "new": 1.1,
-            "pct": 50,
+            "new": 0.65,
+            "pct": 70,
             "until": "2027-01-01",
             "lanes": [
               "7680800:38"
@@ -190,15 +190,15 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-31T13:59:47.883Z"
+        "updatedAt": "2026-12-31T17:15:54.107Z"
       },
       "schiesheim": {
-        "advertiseId": "100002732",
+        "advertiseId": "100002739",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-31-25dc5f",
+        "adName": "SD24-combined-schiesheim-2026-12-31-be3698",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/528e834c0ee64f0195c3ad2e45814cf5.mp4",
-        "hash": "25dc5fe18759af74",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3816d3d82cbe4888822d7a9374fb7b64.mp4",
+        "hash": "be36980a007e5f25",
         "segments": [
           "live",
           "deals",
@@ -210,8 +210,8 @@
             "lane": "15",
             "name": "Doritos Bits Honey BBQ",
             "old": 2,
-            "new": 1,
-            "pct": 50,
+            "new": 0.6,
+            "pct": 70,
             "until": "2027-01-01",
             "lanes": [
               "7680787:15"
@@ -222,8 +222,8 @@
             "lane": "38",
             "name": "Mikado Keks-Sticks Milchschokolade 75g",
             "old": 2.4,
-            "new": 1.2,
-            "pct": 50,
+            "new": 0.7,
+            "pct": 70,
             "until": "2027-01-01",
             "lanes": [
               "7680787:38"
@@ -268,12 +268,12 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2026-12-31T13:59:48.235Z"
+        "updatedAt": "2026-12-31T17:16:27.922Z"
       }
     }
   },
   "machineAds": {},
-  "lastEveningRunDay": "2026-12-30",
+  "lastEveningRunDay": "2026-12-31",
   "lastMorningRunDay": "2026-12-31",
   "clearance": {
     "7680783:31": {
@@ -295,7 +295,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2026-12-31T13:59:47.508Z",
+      "updatedAt": "2026-12-31T17:14:36.467Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -318,7 +318,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-31T13:59:47.508Z"
+      "updatedAt": "2026-12-31T17:14:35.904Z"
     },
     "7680787:59": {
       "rtuNumber": "7680787",
@@ -339,7 +339,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-31T13:59:47.508Z"
+      "updatedAt": "2026-12-31T17:14:35.904Z"
     },
     "7680800:46": {
       "rtuNumber": "7680800",
@@ -360,7 +360,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2026-12-31T13:59:47.508Z"
+      "updatedAt": "2026-12-31T17:14:36.467Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -381,7 +381,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-31T13:59:47.508Z"
+      "updatedAt": "2026-12-31T17:14:36.467Z"
     },
     "7680800:59": {
       "rtuNumber": "7680800",
@@ -402,7 +402,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2026-12-31T13:59:47.508Z"
+      "updatedAt": "2026-12-31T17:14:36.467Z"
     }
   },
   "lastClearanceEvalAt": "2026-12-28T18:49:14.143Z",
