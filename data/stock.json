@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2027-01-01T13:11:14.029Z",
+  "updatedAt": "2027-01-01T13:35:11.906Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T13:11:14.029Z",
+          "fetchedAt": "2027-01-01T13:35:11.906Z",
           "items": [
             {
               "lane": "1",
@@ -71,16 +71,6 @@
               "price": 3.5,
               "stock": 5,
               "capacity": 10,
-              "expired": false
-            },
-            {
-              "lane": "11",
-              "level": 2,
-              "name": "Milka Choc & Choc",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f4a5470ee38d4bfa9b29ed262140d7b0.png",
-              "price": 3.2,
-              "stock": 2,
-              "capacity": 5,
               "expired": false
             },
             {
@@ -433,7 +423,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T13:11:14.029Z",
+          "fetchedAt": "2027-01-01T13:35:11.906Z",
           "items": [
             {
               "lane": "2",
@@ -857,7 +847,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T13:11:14.029Z",
+          "fetchedAt": "2027-01-01T13:35:11.906Z",
           "items": [
             {
               "lane": "1",
@@ -1289,7 +1279,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T13:11:14.029Z",
+          "fetchedAt": "2027-01-01T13:35:11.906Z",
           "items": [
             {
               "lane": "2",
