@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2027-01-01T19:42:03.882Z",
+  "updatedAt": "2027-01-01T20:42:49.630Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T19:42:03.882Z",
+          "fetchedAt": "2027-01-01T20:42:49.630Z",
           "items": [
             {
               "lane": "1",
@@ -423,7 +423,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T19:42:03.882Z",
+          "fetchedAt": "2027-01-01T20:42:49.630Z",
           "items": [
             {
               "lane": "2",
@@ -847,7 +847,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T19:42:03.882Z",
+          "fetchedAt": "2027-01-01T20:42:49.630Z",
           "items": [
             {
               "lane": "1",
@@ -1279,7 +1279,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T19:42:03.882Z",
+          "fetchedAt": "2027-01-01T20:42:49.630Z",
           "items": [
             {
               "lane": "2",
@@ -1607,7 +1607,7 @@
               "name": "Monster Juiced Mango Loco Energy",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/65cd22d69f0e4a419dab481a4b959826.png",
               "price": 2.2,
-              "stock": 3,
+              "stock": 2,
               "capacity": 3,
               "expired": false
             },
