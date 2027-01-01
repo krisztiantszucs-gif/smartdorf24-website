@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2027-01-01T12:06:02.405Z",
+  "updatedAt": "2027-01-01T13:11:14.029Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T12:06:02.405Z",
+          "fetchedAt": "2027-01-01T13:11:14.029Z",
           "items": [
             {
               "lane": "1",
@@ -102,16 +102,6 @@
               "stock": 3,
               "capacity": 3,
               "expired": false
-            },
-            {
-              "lane": "14",
-              "level": 2,
-              "name": "Chio Popcorn Sweet & Salty",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/838d0a6982cb4d38adf12a68da118dbd.png",
-              "price": 2.5,
-              "stock": 1,
-              "capacity": 3,
-              "expired": true
             },
             {
               "lane": "15",
@@ -443,7 +433,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T12:06:02.405Z",
+          "fetchedAt": "2027-01-01T13:11:14.029Z",
           "items": [
             {
               "lane": "2",
@@ -766,16 +756,6 @@
               "expired": false
             },
             {
-              "lane": "51",
-              "level": 6,
-              "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/bf96aa67e92b446d8e476f07af34c392.jpeg",
-              "price": 2.2,
-              "stock": 4,
-              "capacity": 5,
-              "expired": false
-            },
-            {
               "lane": "52",
               "level": 6,
               "name": "Coca Cola 0.5l Original inkl. Pfand",
@@ -877,7 +857,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T12:06:02.405Z",
+          "fetchedAt": "2027-01-01T13:11:14.029Z",
           "items": [
             {
               "lane": "1",
@@ -974,7 +954,7 @@
               "level": 2,
               "name": "Sport",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/19ed1a7d28ba4323b2117da96de7bcb0.png",
-              "price": 1.5,
+              "price": 1,
               "stock": 6,
               "capacity": 10,
               "expired": false
@@ -1004,7 +984,7 @@
               "level": 3,
               "name": "Patisserie Coconut Rings",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/77724f4c64374a50bb444860bdf7d07c.png",
-              "price": 2.6,
+              "price": 2,
               "stock": 2,
               "capacity": 5,
               "expired": false
@@ -1034,7 +1014,7 @@
               "level": 4,
               "name": "Kitkat Santa",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3e3c0a8f7b8c41ba98f26e3bc756480d.png",
-              "price": 3.5,
+              "price": 2.5,
               "stock": 4,
               "capacity": 5,
               "expired": false
@@ -1044,7 +1024,7 @@
               "level": 4,
               "name": "Festive Smarties",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/50cffd2c27f24b0c9c3d07c718d595e9.png",
-              "price": 3.5,
+              "price": 2.5,
               "stock": 5,
               "capacity": 5,
               "expired": false
@@ -1064,7 +1044,7 @@
               "level": 4,
               "name": "Mentos Bubble Fresh",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/f75a9f89bebd49d1879263b4ea67b6ff.png",
-              "price": 3.2,
+              "price": 3,
               "stock": 3,
               "capacity": 5,
               "expired": false
@@ -1144,7 +1124,7 @@
               "level": 5,
               "name": "Milka Lotus Biscoff",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/afc755173217466db71d334cde371200.png",
-              "price": 1.8,
+              "price": 1.5,
               "stock": 10,
               "capacity": 10,
               "expired": false
@@ -1309,7 +1289,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T12:06:02.405Z",
+          "fetchedAt": "2027-01-01T13:11:14.029Z",
           "items": [
             {
               "lane": "2",
@@ -1610,16 +1590,6 @@
               "stock": 4,
               "capacity": 5,
               "expired": false
-            },
-            {
-              "lane": "54",
-              "level": 6,
-              "name": "Lift Apfelschorle 0,5l  inkl. Pfand",
-              "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/bf96aa67e92b446d8e476f07af34c392.jpeg",
-              "price": 2.2,
-              "stock": 3,
-              "capacity": 5,
-              "expired": true
             },
             {
               "lane": "55",
