@@ -1,21 +1,8 @@
 {
   "version": 1,
-  "lastRunAt": "2027-01-01T13:19:39.105Z",
+  "lastRunAt": "2027-01-01T14:38:22.527Z",
   "lastRunDay": "2027-01-01",
   "active": {
-    "7680787:15": {
-      "rtuNumber": "7680787",
-      "lane": "15",
-      "name": "Doritos Bits Honey BBQ",
-      "originalPrice": 2,
-      "originalCostPrice": 1.19,
-      "discountPrice": 0.6,
-      "discountCostPrice": 0.6,
-      "percent": 70,
-      "effDate": "2027-01-01",
-      "startedAt": "2026-12-28T06:10:45.055Z",
-      "updatedAt": "2027-01-01T13:19:39.104Z"
-    },
     "7680787:38": {
       "rtuNumber": "7680787",
       "lane": "38",
@@ -27,7 +14,7 @@
       "percent": 70,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.055Z",
-      "updatedAt": "2027-01-01T13:19:39.104Z"
+      "updatedAt": "2027-01-01T14:38:22.527Z"
     },
     "7680800:38": {
       "rtuNumber": "7680800",
@@ -40,7 +27,7 @@
       "percent": 70,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.550Z",
-      "updatedAt": "2027-01-01T13:19:39.104Z"
+      "updatedAt": "2027-01-01T14:38:22.527Z"
     },
     "7680800:58": {
       "rtuNumber": "7680800",
@@ -53,7 +40,7 @@
       "percent": 70,
       "effDate": "2027-01-01",
       "startedAt": "2026-12-28T06:10:45.550Z",
-      "updatedAt": "2027-01-01T13:19:39.105Z"
+      "updatedAt": "2027-01-01T14:38:22.527Z"
     }
   },
   "permanentAds": {
@@ -165,33 +152,21 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2027-01-01T13:19:39.944Z"
+        "updatedAt": "2027-01-01T14:38:23.361Z"
       },
       "schiesheim": {
-        "advertiseId": "100002739",
+        "advertiseId": "100002741",
         "advertiseGroupItemId": "100001204",
-        "adName": "SD24-combined-schiesheim-2026-12-31-be3698",
+        "adName": "SD24-combined-schiesheim-2027-01-01-c3c9bd",
         "groupName": "SD24-combined-schiesheim",
-        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3816d3d82cbe4888822d7a9374fb7b64.mp4",
-        "hash": "be36980a007e5f25",
+        "url": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/a0d8955455eb4589b328de982624c6d0.mp4",
+        "hash": "c3c9bd47e2bf1483",
         "segments": [
           "live",
           "deals",
           "sale"
         ],
         "verifiedDeals": [
-          {
-            "rtuNumber": "7680787",
-            "lane": "15",
-            "name": "Doritos Bits Honey BBQ",
-            "old": 2,
-            "new": 0.6,
-            "pct": 70,
-            "until": "2027-01-01",
-            "lanes": [
-              "7680787:15"
-            ]
-          },
           {
             "rtuNumber": "7680787",
             "lane": "38",
@@ -243,7 +218,7 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2027-01-01T13:19:40.783Z"
+        "updatedAt": "2027-01-01T14:39:01.764Z"
       }
     }
   },
@@ -270,7 +245,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2027-01-01T13:19:39.105Z",
+      "updatedAt": "2027-01-01T14:38:22.527Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -293,7 +268,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2027-01-01T13:19:39.104Z"
+      "updatedAt": "2027-01-01T14:38:22.527Z"
     },
     "7680787:59": {
       "rtuNumber": "7680787",
@@ -314,7 +289,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2027-01-01T13:19:39.104Z"
+      "updatedAt": "2027-01-01T14:38:22.527Z"
     },
     "7680800:46": {
       "rtuNumber": "7680800",
@@ -335,7 +310,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2027-01-01T13:19:39.105Z"
+      "updatedAt": "2027-01-01T14:38:22.527Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -356,7 +331,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2027-01-01T13:19:39.105Z"
+      "updatedAt": "2027-01-01T14:38:22.527Z"
     },
     "7680800:59": {
       "rtuNumber": "7680800",
@@ -377,7 +352,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2027-01-01T13:19:39.105Z"
+      "updatedAt": "2027-01-01T14:38:22.527Z"
     }
   },
   "lastClearanceEvalAt": "2026-12-28T18:49:14.143Z",
