@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2027-01-02T14:40:42.124Z",
+  "updatedAt": "2027-01-02T15:09:15.187Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-02T14:40:42.124Z",
+          "fetchedAt": "2027-01-02T15:09:15.187Z",
           "items": [
             {
               "lane": "1",
@@ -423,7 +423,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-02T14:40:42.124Z",
+          "fetchedAt": "2027-01-02T15:09:15.187Z",
           "items": [
             {
               "lane": "2",
@@ -847,7 +847,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-02T14:40:42.124Z",
+          "fetchedAt": "2027-01-02T15:09:15.187Z",
           "items": [
             {
               "lane": "1",
@@ -1279,7 +1279,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-02T14:40:42.124Z",
+          "fetchedAt": "2027-01-02T15:09:15.187Z",
           "items": [
             {
               "lane": "2",
@@ -1347,7 +1347,7 @@
               "name": "Capri Sun MultiVitamin 200ml",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/6baacaaf2c06466f9267459c0a57a83f.jpeg",
               "price": 1,
-              "stock": 2,
+              "stock": 1,
               "capacity": 10,
               "expired": false
             },
