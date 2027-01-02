@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2027-01-02T13:10:41.310Z",
+  "lastRunAt": "2027-01-02T17:04:21.214Z",
   "lastRunDay": "2027-01-02",
   "active": {},
   "permanentAds": {
@@ -87,7 +87,7 @@
           "7680783"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2027-01-02T13:10:41.628Z"
+        "updatedAt": "2027-01-02T17:04:22.061Z"
       },
       "schiesheim": {
         "advertiseId": "100002744",
@@ -140,12 +140,12 @@
           "7680782"
         ],
         "previousAdvertiseId": null,
-        "updatedAt": "2027-01-02T13:10:41.928Z"
+        "updatedAt": "2027-01-02T17:04:22.897Z"
       }
     }
   },
   "machineAds": {},
-  "lastEveningRunDay": "2027-01-01",
+  "lastEveningRunDay": "2027-01-02",
   "lastMorningRunDay": "2027-01-02",
   "clearance": {
     "7680783:31": {
@@ -167,7 +167,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 2,
       "hideFromAd": false,
-      "updatedAt": "2027-01-02T13:10:41.310Z",
+      "updatedAt": "2027-01-02T17:04:21.214Z",
       "pinned": true,
       "pinnedReason": "Karamalz manual exception (Krisztian 2026-11-09)"
     },
@@ -190,7 +190,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2027-01-02T13:10:41.310Z"
+      "updatedAt": "2027-01-02T17:04:21.214Z"
     },
     "7680787:59": {
       "rtuNumber": "7680787",
@@ -211,7 +211,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2027-01-02T13:10:41.310Z"
+      "updatedAt": "2027-01-02T17:04:21.214Z"
     },
     "7680800:46": {
       "rtuNumber": "7680800",
@@ -232,7 +232,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 4,
       "hideFromAd": false,
-      "updatedAt": "2027-01-02T13:10:41.310Z"
+      "updatedAt": "2027-01-02T17:04:21.214Z"
     },
     "7680783:52": {
       "rtuNumber": "7680783",
@@ -253,7 +253,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2027-01-02T13:10:41.310Z"
+      "updatedAt": "2027-01-02T17:04:21.214Z"
     },
     "7680800:59": {
       "rtuNumber": "7680800",
@@ -274,7 +274,7 @@
       "endsAt": "2027-01-11",
       "stockAtStart": 5,
       "hideFromAd": false,
-      "updatedAt": "2027-01-02T13:10:41.310Z"
+      "updatedAt": "2027-01-02T17:04:21.214Z"
     }
   },
   "lastClearanceEvalAt": "2026-12-28T18:49:14.143Z",
