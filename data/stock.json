@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updatedAt": "2027-01-01T22:36:24.486Z",
+  "updatedAt": "2027-01-02T00:30:06.366Z",
   "note": "Live data from ImpressIoT (public fields only).",
   "locations": [
     {
@@ -21,7 +21,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T22:36:24.486Z",
+          "fetchedAt": "2027-01-02T00:30:06.366Z",
           "items": [
             {
               "lane": "1",
@@ -59,7 +59,7 @@
               "name": "Chocolate Santa Claus",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/fede636636b94c11aa0ba6e442c6d9fd.png",
               "price": 3,
-              "stock": 3,
+              "stock": 2,
               "capacity": 3,
               "expired": false
             },
@@ -129,7 +129,7 @@
               "name": "MrBeast Beef Jerky Original",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/5bcdf3ec37c94f218c917fb7dd6ff76b.png",
               "price": 2.5,
-              "stock": 3,
+              "stock": 2,
               "capacity": 10,
               "expired": false
             },
@@ -139,7 +139,7 @@
               "name": "Milka LU",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/3830c0a5e93d4f08bd8f8e543c07615c.png",
               "price": 2.2,
-              "stock": 2,
+              "stock": 1,
               "capacity": 8,
               "expired": false
             },
@@ -189,7 +189,7 @@
               "name": "Sport Kapuciner",
               "image": "https://impress-usa.oss-us-west-1.aliyuncs.com/yximage/9ea3981e806f47a29f6f18c5dfc3958b.png",
               "price": 1.5,
-              "stock": 6,
+              "stock": 5,
               "capacity": 10,
               "expired": false
             },
@@ -221,7 +221,7 @@
               "price": 0.7,
               "stock": 3,
               "capacity": 10,
-              "expired": false
+              "expired": true
             },
             {
               "lane": "39",
@@ -423,7 +423,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T22:36:24.486Z",
+          "fetchedAt": "2027-01-02T00:30:06.366Z",
           "items": [
             {
               "lane": "2",
@@ -847,7 +847,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T22:36:24.486Z",
+          "fetchedAt": "2027-01-02T00:30:06.366Z",
           "items": [
             {
               "lane": "1",
@@ -1077,7 +1077,7 @@
               "price": 0.65,
               "stock": 3,
               "capacity": 5,
-              "expired": false
+              "expired": true
             },
             {
               "lane": "39",
@@ -1257,7 +1257,7 @@
               "price": 0.65,
               "stock": 1,
               "capacity": 5,
-              "expired": false
+              "expired": true
             },
             {
               "lane": "59",
@@ -1279,7 +1279,7 @@
           },
           "online": true,
           "apiOffline": false,
-          "fetchedAt": "2027-01-01T22:36:24.486Z",
+          "fetchedAt": "2027-01-02T00:30:06.366Z",
           "items": [
             {
               "lane": "2",
